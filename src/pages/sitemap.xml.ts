@@ -1,0 +1,38 @@
+import type { APIRoute } from 'astro';
+import { LANGS, SITE, localPath, type Lang } from '../consts';
+import { LEGACY_PAGES, legacyUrl } from '../lib/legacy';
+import { alternatesOf, entryLang, entryUrl, published } from '../lib/content';
+
+type Url = { loc: string; lastmod: string; priority: number; alternates: Partial<Record<Lang, string>> };
+
+export const GET: APIRoute = async () => {
+  const urls: Url[] = [];
+  for (const [name, page] of Object.entries(LEGACY_PAGES)) {
+    const alternates = Object.fromEntries(page.langs.map((l) => [l, legacyUrl(name, l)]));
+    for (const l of page.langs) urls.push({ loc: legacyUrl(name, l), lastmod: page.lastmod, priority: page.priority, alternates });
+  }
+  for (const name of ['guides', 'tools', 'pages'] as const) {
+    const all = await published(name);
+    for (const e of all.filter((x) => !x.data.draft)) {
+      urls.push({ loc: entryUrl(name, e), lastmod: e.data.updated.toISOString().slice(0, 10), priority: name === 'guides' ? 0.7 : name === 'tools' ? 0.9 : 0.4, alternates: alternatesOf(name, all, e.data.key) });
+    }
+    if (name !== 'pages' && all.some((x) => !x.data.draft)) {
+      const live = all.filter((x) => !x.data.draft);
+      const langs = LANGS.filter((l) => live.some((g) => entryLang(g) === l));
+      const alternates = Object.fromEntries(langs.map((l) => [l, localPath(l, `/${name}/`)]));
+      for (const l of langs) {
+        const last = live.filter((g) => entryLang(g) === l).map((g) => +g.data.updated).sort().pop()!;
+        urls.push({ loc: localPath(l, `/${name}/`), lastmod: new Date(last).toISOString().slice(0, 10), priority: 0.8, alternates });
+      }
+    }
+  }
+  const body = urls.map((u) => {
+    const alts = Object.keys(u.alternates).length > 1
+      ? [...Object.entries(u.alternates).map(([l, p]) => `    <xhtml:link rel="alternate" hreflang="${l}" href="${SITE + p}"/>`),
+         `    <xhtml:link rel="alternate" hreflang="x-default" href="${SITE + (u.alternates.en ?? u.loc)}"/>`].join('\n') + '\n'
+      : '';
+    return `  <url>\n    <loc>${SITE + u.loc}</loc>\n${alts}    <lastmod>${u.lastmod}</lastmod>\n    <priority>${u.priority.toFixed(1)}</priority>\n  </url>`;
+  }).join('\n');
+  return new Response(`<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${body}\n</urlset>\n`,
+    { headers: { 'Content-Type': 'application/xml; charset=utf-8' } });
+};

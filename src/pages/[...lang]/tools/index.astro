@@ -1,0 +1,30 @@
+---
+import Base from '../../../layouts/Base.astro';
+import AppCta from '../../../components/AppCta.astro';
+import { LANGS, localPath, type Lang } from '../../../consts';
+import { t } from '../../../lib/i18n';
+import { entryLang, entryUrl, published } from '../../../lib/content';
+
+/* Le hub n'existe que dans les langues qui ont au moins un outil publié. */
+export async function getStaticPaths() {
+  const all = await published('tools');
+  const langs = LANGS.filter((l) => all.some((x) => entryLang(x) === l));
+  return langs.map((lang) => ({
+    params: { lang: lang === 'en' ? undefined : lang },
+    props: { lang, langs, tools: all.filter((x) => entryLang(x) === lang) },
+  }));
+}
+const { lang, langs, tools } = Astro.props as { lang: Lang; langs: Lang[]; tools: any[] };
+const alternates = Object.fromEntries(langs.map((l) => [l, localPath(l, '/tools/')]));
+---
+<Base lang={lang} title={t(lang, 'c.tools.title')} description={t(lang, 'c.tools.lead')} path={localPath(lang, '/tools/')} alternates={alternates}>
+  <header class="phead"><div class="wrap">
+    <span class="eyebrow">{t(lang, 'c.tools')}</span>
+    <h1>{t(lang, 'c.tools.h1')}</h1>
+    <p class="lead">{t(lang, 'c.tools.lead')}</p>
+  </div></header>
+  <div class="cards">
+    {tools.map((x) => <a href={entryUrl('tools', x)}><h2>{x.data.h1 ?? x.data.title}</h2><p>{x.data.card}</p></a>)}
+  </div>
+  <AppCta lang={lang} />
+</Base>

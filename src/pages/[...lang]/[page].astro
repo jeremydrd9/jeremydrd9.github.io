@@ -1,0 +1,22 @@
+---
+import { render } from 'astro:content';
+import Article from '../../layouts/Article.astro';
+import { alternatesOf, entryLang, entrySlug, entryUrl, published } from '../../lib/content';
+
+/* Pages de confiance (méthodologie) : src/content/pages/<langue>/<slug>.md */
+export async function getStaticPaths() {
+  const all = await published('pages');
+  return all.map((entry) => {
+    const lang = entryLang(entry);
+    return { params: { lang: lang === 'en' ? undefined : lang, page: entrySlug(entry) }, props: { entry, all } };
+  });
+}
+const { entry, all } = Astro.props;
+const d = entry.data;
+const { Content } = await render(entry);
+---
+<Article lang={entryLang(entry)} path={entryUrl('pages', entry)} alternates={alternatesOf('pages', all, d.key)}
+  title={d.title} description={d.description} h1={d.h1 ?? d.title} lead={d.lead} published={d.published} updated={d.updated}
+  crumbs={[]} kind="page">
+  <Content />
+</Article>

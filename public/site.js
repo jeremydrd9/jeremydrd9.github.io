@@ -33,7 +33,7 @@
     $$('img[data-shot]').forEach(function (img) {
       var name = img.dataset.shot;
       var l = have.indexOf(name) >= 0 ? lang : 'en';
-      var src = 'assets/app/' + l + '/' + name + '.jpg';
+      var src = '/assets/app/' + l + '/' + name + '.jpg';
       if (img.getAttribute('src') !== src) img.setAttribute('src', src);
     });
   }
@@ -221,47 +221,30 @@
     }
   }
 
-  /* ── Langues ── */
-  var I18N = window.ACNETRACK_I18N || {};
-  var AGE_WORD = { en: '', fr: ' ans', de: ' Jahre' };
-  var langBtn = $('langBtn'), langMenu = $('langMenu'), langLabel = $('langLabel');
+  /* ── Langues ──
+     Chaque langue a sa propre page (/, /fr/, /de/), fabriquée au build : ici on ne fait que naviguer.
+     Les boutons portent data-href (URL de la page dans leur langue). */
+  var LANGS = ['en', 'fr', 'de'];
+  var lang = html.lang || 'en';
+  var langBtn = $('langBtn'), langMenu = $('langMenu');
   var setMenu = function (o) { langMenu.classList.toggle('open', o); langBtn.setAttribute('aria-expanded', o); };
   langBtn.addEventListener('click', function (e) { e.stopPropagation(); setMenu(!langMenu.classList.contains('open')); });
   document.addEventListener('click', function () { setMenu(false); });
   addEventListener('keydown', function (e) { if (e.key === 'Escape') setMenu(false); });
-
-  var PG = document.body.dataset.page ? document.body.dataset.page + '.' : '';
-  var defaults = {}; defaults[PG + 'meta.title'] = document.title; defaults[PG + 'meta.description'] = (document.querySelector('meta[name=description]') || {}).content || '';
-  $$('[data-i18n],[data-i18n-html]').forEach(function (el) {
-    var k = el.dataset.i18n || el.dataset.i18nHtml;
-    if (!(k in defaults)) defaults[k] = el.dataset.i18n ? el.textContent : el.innerHTML;
-  });
-  function applyLang(lang) {
-    var dict = I18N[lang] || {};
-    $$('[data-i18n]').forEach(function (el) { var k = el.dataset.i18n, v = dict[k] != null ? dict[k] : defaults[k]; if (v != null) el.textContent = v; });
-    $$('[data-i18n-html]').forEach(function (el) { var k = el.dataset.i18nHtml, v = dict[k] != null ? dict[k] : defaults[k]; if (v != null) el.innerHTML = v; });
-    $$('[data-age]').forEach(function (el) { el.textContent = '· ' + el.dataset.age + (AGE_WORD[lang] || ''); });
-    html.lang = lang;
-    langLabel.textContent = lang.toUpperCase();
-    $$('[data-lang]').forEach(function (b) { b.setAttribute('aria-current', b.dataset.lang === lang ? 'true' : 'false'); });
-    document.title = dict[PG + 'meta.title'] || defaults[PG + 'meta.title'];
-    var m = document.querySelector('meta[name=description]'); if (m) m.content = dict[PG + 'meta.description'] || defaults[PG + 'meta.description'];
-    applyShots(lang);
-    $$('a[data-mail]').forEach(function (a) {
-      var k = a.dataset.mail, sub = dict[k + '.s'] || a.dataset.subject, body = dict[k + '.b'] || a.dataset.body;
-      a.href = 'mailto:contact@acne-track.com?subject=' + encodeURIComponent(sub) + '&body=' + encodeURIComponent(body);
-    });
-    try { localStorage.setItem('lang', lang); } catch (e) { /* navigation privée */ }
-  }
+  var hrefFor = function (l) { var b = document.querySelector('[data-lang="' + l + '"]'); return b && b.dataset.href; };
+  var store = function (l) { try { localStorage.setItem('lang', l); } catch (e) { /* navigation privée */ } };
   $$('[data-lang]').forEach(function (b) {
-    b.addEventListener('click', function () {
-      applyLang(b.dataset.lang); setMenu(false);
-      var u = new URL(location.href); if (b.dataset.lang === 'en') u.searchParams.delete('lang'); else u.searchParams.set('lang', b.dataset.lang);
-      history.replaceState(null, '', u);
-    });
+    b.addEventListener('click', function () { store(b.dataset.lang); if (b.dataset.lang !== lang) location.href = b.dataset.href + location.hash; else setMenu(false); });
   });
-  var wanted = new URL(location.href).searchParams.get('lang');
-  if (!wanted) { try { wanted = localStorage.getItem('lang'); } catch (e) { /* navigation privée */ } }
-  if (!wanted) { var nl = (navigator.language || 'en').slice(0, 2).toLowerCase(); if (I18N[nl]) wanted = nl; }
-  applyLang(wanted && I18N[wanted] ? wanted : 'en');
+  applyShots(lang);
+
+  /* Anciens liens ?lang=fr, puis langue choisie ou langue du navigateur : seulement depuis la page anglaise,
+     pour qu'un lien direct vers /fr/ ou /de/ reste dans sa langue. */
+  var u = new URL(location.href), wanted = u.searchParams.get('lang');
+  if (wanted && LANGS.indexOf(wanted) >= 0) store(wanted);
+  else { try { wanted = localStorage.getItem('lang'); } catch (e) { wanted = null; } }
+  if (!wanted) wanted = (navigator.language || 'en').slice(0, 2).toLowerCase();
+  if (lang === 'en' && wanted !== 'en' && LANGS.indexOf(wanted) >= 0 && hrefFor(wanted) && hrefFor(wanted) !== location.pathname) {
+    location.replace(hrefFor(wanted) + location.hash);
+  }
 })();

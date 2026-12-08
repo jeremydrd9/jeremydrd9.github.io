@@ -1,0 +1,24 @@
+---
+import type { Lang } from '../../consts';
+import { INGREDIENTS } from './ingredients';
+import { tier } from './match';
+import { STRINGS } from './strings';
+interface Props { lang: Lang }
+const s = STRINGS[Astro.props.lang];
+const rows = [...INGREDIENTS].sort((a, b) => b.r - a.r || a.n.localeCompare(b.n));
+---
+<h2 id="list">{s.tableH}</h2>
+<p>{s.tableP}</p>
+<input class="tbl-filter" type="search" placeholder={s.filter} aria-label={s.filter} id="tblFilter">
+<table class="ing-table" id="ingTable">
+  <thead><tr><th>{s.thName}</th><th>{s.thAlso}</th><th>{s.thRating}</th></tr></thead>
+  <tbody>
+    {rows.map((i) => <tr><td><strong>{i.n}</strong></td><td>{(i.a ?? []).join(', ')}</td><td><span class={'rate rate-' + tier(i.r)}>{i.x ?? i.r}/5</span>{i.s && <sup>{i.s === 'F84' ? ' 3' : ' 4'}</sup>}</td></tr>)}
+  </tbody>
+</table>
+<p class="tbl-note">{s.tableNote}</p>
+<script>
+  const f = document.getElementById('tblFilter') as HTMLInputElement;
+  const trs = [...document.querySelectorAll<HTMLTableRowElement>('#ingTable tbody tr')];
+  f.addEventListener('input', () => { const q = f.value.trim().toLowerCase(); for (const tr of trs) tr.hidden = !!q && !tr.textContent!.toLowerCase().includes(q); });
+</script>

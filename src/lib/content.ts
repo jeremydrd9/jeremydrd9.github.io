@@ -1,0 +1,36 @@
+import { getCollection, type CollectionEntry } from 'astro:content';
+import { LANGS, localPath, type Lang } from '../consts';
+
+type Name = 'guides' | 'tools' | 'pages';
+export const entryLang = (e: { id: string }) => e.id.split('/')[0] as Lang;
+export const entrySlug = (e: { id: string }) => e.id.split('/').slice(1).join('/');
+
+/** Entrées publiées (les brouillons ne sortent qu'en développement). */
+export async function published<N extends Name>(name: N): Promise<CollectionEntry<N>[]> {
+  const all = await getCollection(name);
+  return all.filter((e) => import.meta.env.DEV || !e.data.draft);
+}
+
+export function entryUrl(name: Name, e: { id: string }): string {
+  const slug = entrySlug(e);
+  return localPath(entryLang(e), name === 'pages' ? `/${slug}/` : `/${name}/${slug}/`);
+}
+
+/** URL de la même page dans chaque langue où elle existe. */
+export function alternatesOf(name: Name, all: { id: string; data: { key: string } }[], key: string): Partial<Record<Lang, string>> {
+  const out: Partial<Record<Lang, string>> = {};
+  for (const l of LANGS) {
+    const e = all.find((x) => x.data.key === key && entryLang(x) === l);
+    if (e) out[l] = entryUrl(name, e);
+  }
+  return out;
+}
+
+/** Liens ajoutés au pied de page : guides et outils, s'il y en a dans la langue. */
+export async function footerLinks(lang: Lang) {
+  const [guides, tools] = [await published('guides'), await published('tools')];
+  return {
+    guides: guides.some((g) => entryLang(g) === lang) ? localPath(lang, '/guides/') : null,
+    tools: tools.some((x) => entryLang(x) === lang) ? localPath(lang, '/tools/') : null,
+  };
+}

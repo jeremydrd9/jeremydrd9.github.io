@@ -1,0 +1,34 @@
+---
+import { render } from 'astro:content';
+import Article from '../../../layouts/Article.astro';
+import Comedogenic from '../../../tools/comedogenic/Checker.astro';
+import ComedogenicTable from '../../../tools/comedogenic/Table.astro';
+import { localPath } from '../../../consts';
+import { t } from '../../../lib/i18n';
+import { alternatesOf, entryLang, entrySlug, entryUrl, published } from '../../../lib/content';
+
+/* Un outil = un texte (src/content/tools/<langue>/<slug>.md) + un composant interactif (src/tools/<tool>/). */
+export async function getStaticPaths() {
+  const all = await published('tools');
+  return all.map((entry) => {
+    const lang = entryLang(entry);
+    return { params: { lang: lang === 'en' ? undefined : lang, slug: entrySlug(entry) }, props: { entry, all } };
+  });
+}
+const { entry, all } = Astro.props;
+const lang = entryLang(entry);
+const d = entry.data;
+const { Content } = await render(entry);
+const related = d.related
+  .map((key) => all.find((x) => x.data.key === key && entryLang(x) === lang))
+  .filter((x) => !!x)
+  .map((x) => ({ title: x!.data.h1 ?? x!.data.title, url: entryUrl('tools', x!) }));
+---
+<Article lang={lang} path={entryUrl('tools', entry)} alternates={alternatesOf('tools', all, d.key)} kind="tool"
+  title={d.title} description={d.description} h1={d.h1 ?? d.title} lead={d.lead} published={d.published} updated={d.updated}
+  crumbs={[{ name: t(lang, 'c.tools'), url: localPath(lang, '/tools/') }]}
+  sources={d.sources} faq={d.faq} related={related} disclaimer={t(lang, 'c.tool.disclaimer')}>
+  {d.tool === 'comedogenic' && <Comedogenic slot="tool" lang={lang} />}
+  <Content />
+  {d.tool === 'comedogenic' && <ComedogenicTable lang={lang} />}
+</Article>

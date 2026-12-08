@@ -1,0 +1,49 @@
+import { defineCollection } from 'astro:content';
+import { glob } from 'astro/loaders';
+import { z } from 'astro/zod';
+
+/* Un fichier par page et par langue : src/content/<collection>/<langue>/<slug>.md
+   `key` relie les traductions d'une même page (les slugs peuvent différer d'une langue à l'autre). */
+const base = {
+  title: z.string().max(65),
+  description: z.string().min(70).max(165),
+  h1: z.string().optional(),
+  key: z.string(),
+  published: z.coerce.date(),
+  updated: z.coerce.date(),
+  draft: z.boolean().default(false),
+};
+
+const guides = defineCollection({
+  loader: glob({ pattern: '*/*.md', base: './src/content/guides' }),
+  schema: z.object({
+    ...base,
+    lead: z.string(),
+    cluster: z.string().optional(),
+    reviewer: z.object({ name: z.string(), credentials: z.string(), url: z.string().url().optional() }).optional(),
+    sources: z.array(z.object({ title: z.string(), publisher: z.string(), url: z.string().url() })).min(2),
+    faq: z.array(z.object({ q: z.string(), a: z.string() })).default([]),
+    related: z.array(z.string()).default([]),
+  }),
+});
+
+/* Outils : le texte est ici, le composant interactif est choisi par `tool` (src/tools/<tool>/). */
+const tools = defineCollection({
+  loader: glob({ pattern: '*/*.md', base: './src/content/tools' }),
+  schema: z.object({
+    ...base,
+    lead: z.string(),
+    tool: z.enum(['comedogenic']),
+    card: z.string().max(140),
+    sources: z.array(z.object({ title: z.string(), publisher: z.string(), url: z.string().url() })).min(2),
+    faq: z.array(z.object({ q: z.string(), a: z.string() })).min(3),
+    related: z.array(z.string()).default([]),
+  }),
+});
+
+const pages = defineCollection({
+  loader: glob({ pattern: '*/*.md', base: './src/content/pages' }),
+  schema: z.object({ ...base, lead: z.string().optional() }),
+});
+
+export const collections = { guides, tools, pages };

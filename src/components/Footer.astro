@@ -1,0 +1,45 @@
+---
+import { LANGS, LANG_NAMES, localPath, type Lang } from '../consts';
+import { t } from '../lib/i18n';
+import { legacyUrl } from '../lib/legacy';
+import { footerLinks } from '../lib/content';
+interface Props { lang: Lang; alternates: Partial<Record<Lang, string>> }
+const { lang, alternates } = Astro.props;
+const home = localPath(lang, '/');
+const extra = await footerLinks(lang);
+---
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div class="foot-brand">
+        <a href={home} class="brand"><img src="/assets/Logo_Acnetrack.webp" alt="" width="28" height="28">AcneTrack</a>
+        <p class="about">{t(lang, 'foot.about')}</p>
+      </div>
+      <div><h5>{t(lang, 'foot.product')}</h5><ul>
+        <li><a href={home + '#how'}>{t(lang, 'nav.how')}</a></li>
+        <li><a href={home + '#plan'}>{t(lang, 'plan.eyebrow')}</a></li>
+        <li><a href={home + '#tools'}>{t(lang, 'nav.tools')}</a></li>
+        <li><a href={legacyUrl('technology', lang)}>{t(lang, 'foot.techpage')}</a></li>
+        {extra.tools && <li><a href={extra.tools}>{t(lang, 'c.tools')}</a></li>}
+        {extra.guides && <li><a href={extra.guides}>{t(lang, 'c.guides')}</a></li>}
+        <li><a href={home + '#faq'}>{t(lang, 'nav.faq')}</a></li>
+      </ul></div>
+      <div><h5>{t(lang, 'foot.company')}</h5><ul>
+        <li><a href={legacyUrl('about', lang)}>{t(lang, 'foot.aboutpage')}</a></li>
+        <li><a href={legacyUrl('careers', lang)}>{t(lang, 'foot.careers')}</a></li>
+        <li><a href="mailto:contact@acne-track.com">{t(lang, 'foot.contact')}</a></li>
+      </ul></div>
+      <div><h5>{t(lang, 'foot.legal')}</h5><ul>
+        <li><a href="/privacy.html">{t(lang, 'foot.privacy')}</a></li>
+        <li><a href="/terms.html">{t(lang, 'foot.terms')}</a></li>
+      </ul></div>
+      <div><h5>{t(lang, 'foot.languages')}</h5><ul>
+        {LANGS.map((l) => <li><button type="button" data-lang={l} data-href={alternates[l] ?? localPath(l, '/')} aria-current={l === lang ? 'true' : 'false'}>{LANG_NAMES[l]}</button></li>)}
+      </ul></div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Bsr Labs · AcneTrack</span>
+      <span>{t(lang, 'foot.disc')}</span>
+    </div>
+  </div>
+</footer>

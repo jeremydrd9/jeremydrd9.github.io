@@ -1,0 +1,29 @@
+---
+import { render } from 'astro:content';
+import Article from '../../../layouts/Article.astro';
+import { localPath } from '../../../consts';
+import { t } from '../../../lib/i18n';
+import { alternatesOf, entryLang, entrySlug, entryUrl, published } from '../../../lib/content';
+
+export async function getStaticPaths() {
+  const all = await published('guides');
+  return all.map((entry) => {
+    const lang = entryLang(entry);
+    return { params: { lang: lang === 'en' ? undefined : lang, slug: entrySlug(entry) }, props: { entry, all } };
+  });
+}
+const { entry, all } = Astro.props;
+const lang = entryLang(entry);
+const d = entry.data;
+const { Content } = await render(entry);
+const related = d.related
+  .map((key) => all.find((g) => g.data.key === key && entryLang(g) === lang))
+  .filter((g) => !!g)
+  .map((g) => ({ title: g!.data.h1 ?? g!.data.title, url: entryUrl('guides', g!) }));
+---
+<Article lang={lang} path={entryUrl('guides', entry)} alternates={alternatesOf('guides', all, d.key)}
+  title={d.title} description={d.description} h1={d.h1 ?? d.title} lead={d.lead} published={d.published} updated={d.updated}
+  crumbs={[{ name: t(lang, 'c.guides'), url: localPath(lang, '/guides/') }]}
+  reviewer={d.reviewer} sources={d.sources} faq={d.faq} related={related}>
+  <Content />
+</Article>

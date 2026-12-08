@@ -1,0 +1,56 @@
+---
+import { LANGS, OG_IMAGE, OG_LOCALE, SITE, type Lang } from '../consts';
+import Nav from '../components/Nav.astro';
+import Footer from '../components/Footer.astro';
+interface Props {
+  lang: Lang; title: string; description: string; path: string;
+  /** URL de cette page dans chaque langue où elle existe (dont la langue courante). */
+  alternates: Partial<Record<Lang, string>>;
+  ogType?: string; noindex?: boolean; jsonLd?: object[];
+}
+const { lang, title, description, path, alternates, ogType = 'website', noindex = false, jsonLd = [] } = Astro.props;
+const url = SITE + path;
+const langs = LANGS.filter((l) => alternates[l]);
+---
+<!DOCTYPE html>
+<html lang={lang}>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>{title}</title>
+  <meta name="description" content={description}>
+  <link rel="canonical" href={url}>
+  <meta name="robots" content={noindex ? 'noindex, follow' : 'index, follow, max-image-preview:large, max-snippet:-1'}>
+  <meta name="author" content="Bsr Labs">
+  <meta name="theme-color" content="#FBF8F4">
+  {langs.length > 1 && langs.map((l) => <link rel="alternate" hreflang={l} href={SITE + alternates[l]}>)}
+  {langs.length > 1 && <link rel="alternate" hreflang="x-default" href={SITE + (alternates.en ?? path)}>}
+  <meta property="og:type" content={ogType}>
+  <meta property="og:url" content={url}>
+  <meta property="og:title" content={title}>
+  <meta property="og:description" content={description}>
+  <meta property="og:site_name" content="AcneTrack">
+  <meta property="og:locale" content={OG_LOCALE[lang]}>
+  <meta property="og:image" content={OG_IMAGE}>
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="apple-itunes-app" content="app-id=6743371480">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="/assets/favicon-512.png">
+  <link rel="apple-touch-icon" href="/assets/favicon-512.png">
+  {jsonLd.map((d) => <script type="application/ld+json" set:html={JSON.stringify(d)} />)}
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&family=Manrope:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="/site.css?v=32">
+  <link rel="stylesheet" href="/content.css?v=3">
+</head>
+<body data-page="content">
+<Nav lang={lang} alternates={alternates} />
+<main>
+  <slot />
+</main>
+<Footer lang={lang} alternates={alternates} />
+<script is:inline src="/site.js?v=24" defer></script>
+<script is:inline src="/analytics.js?v=1" defer></script>
+</body>
+</html>
