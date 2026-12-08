@@ -7,6 +7,8 @@ import Mix from '../../../tools/mix/Checker.astro';
 import MixTable from '../../../tools/mix/Table.astro';
 import ComedogenicTable from '../../../tools/comedogenic/Table.astro';
 import { localPath } from '../../../consts';
+import { find, rating, topicUrl, topicsIn } from '../../../programmatic/ingredients';
+import { pairLabel, pairUrl, pairsIn } from '../../../programmatic/pairs';
 import { t } from '../../../lib/i18n';
 import { alternatesOf, entryLang, entrySlug, entryUrl, published } from '../../../lib/content';
 
@@ -22,6 +24,7 @@ const { entry, all } = Astro.props;
 const lang = entryLang(entry);
 const d = entry.data;
 const { Content } = await render(entry);
+const cap = (x: string) => x.charAt(0).toUpperCase() + x.slice(1);
 const related = d.related
   .map((key) => all.find((x) => x.data.key === key && entryLang(x) === lang))
   .filter((x) => !!x)
@@ -37,4 +40,12 @@ const related = d.related
   <Content />
   {d.tool === 'comedogenic' && <ComedogenicTable lang={lang} />}
   {d.tool === 'mix' && <MixTable lang={lang} />}
+  {d.tool === 'comedogenic' && topicsIn(lang).length > 0 && <>
+    <h2>{t(lang, 'c.pop.ing')}</h2>
+    <ul class="poplinks">{topicsIn(lang).map((x) => <li><a href={topicUrl(x, lang)}>{cap(x[lang]!.n)} · {rating(find(x.id))}</a></li>)}</ul>
+  </>}
+  {d.tool === 'mix' && pairsIn(lang).length > 0 && <>
+    <h2>{t(lang, 'c.pop.mix')}</h2>
+    <ul class="poplinks">{pairsIn(lang).map((x) => <li><a href={pairUrl(x, lang)}>{cap(pairLabel(x, lang))}</a></li>)}</ul>
+  </>}
 </Article>

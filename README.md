@@ -16,6 +16,7 @@ npm run build    # contrôle qualité puis construction dans dist/
 - `src/tools/comedogenic/` : vérificateur d'ingrédients comédogènes. `ingredients.ts` = la base (une note n'entre que si elle vient d'une étude publiée), `match.ts` = le rapprochement des noms INCI, `strings.ts` = textes de l'interface.
 - `src/tools/fungal/` : vérificateur « acné fongique » (Malassezia). `rules.ts` = règles par famille d'ingrédients, avec le niveau de preuve.
 - `src/tools/mix/` : « Peut-on mélanger ces actifs ? ». `rules.ts` = une règle par paire d'actifs avec son niveau de preuve (notice, essai, laboratoire, aucune source), `strings.ts` = les textes en 3 langues. Pas de liste INCI : des cases à cocher.
+- `src/programmatic/` : pages générées à partir des bases des outils. `ingredients.ts` = pages « Tel ingrédient est-il comédogène ? » (`/ingredients/<slug>/`), `pairs.ts` = pages « Peut-on utiliser A et B ensemble ? » (`/mix/<slug>/`). Une page n'existe dans une langue que si la recherche y existe. Rythme : petits lots, on mesure l'indexation avant d'en ajouter.
 - `src/tools/inci.ts`, `ui.ts`, `InciForm.astro` : socle commun des outils qui lisent une liste d'ingrédients.
 - `src/content/pages/<langue>/<slug>.md` : pages de confiance (méthodologie, à venir).
 - `src/layouts/Article.astro` : gabarit des guides (fil d'Ariane, FAQ, sources, données structurées, bloc app).

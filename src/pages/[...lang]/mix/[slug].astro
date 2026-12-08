@@ -1,0 +1,135 @@
+---
+import Article from '../../../layouts/Article.astro';
+import { localPath, type Lang } from '../../../consts';
+import { t } from '../../../lib/i18n';
+import { entryLang, entryUrl, published } from '../../../lib/content';
+import { ACTIVES, pair, type Id } from '../../../tools/mix/rules';
+import { STRINGS } from '../../../tools/mix/strings';
+import { GENERAL_SOURCES, NAMES, PAIRS, PUBLISHED, RULE_SOURCES, alternates, findPair, pairLabel, pairUrl, pairsIn, type Pair } from '../../../programmatic/pairs';
+
+/* Une page par paire d'actifs et par langue où la recherche existe. Le verdict vient des règles de l'outil. */
+export async function getStaticPaths() {
+  const tools = await published('tools');
+  return PAIRS.flatMap((p) => p.langs.map((lang) => ({
+    params: { lang: lang === 'en' ? undefined : lang, slug: pairUrl(p, lang).split('/').filter(Boolean).pop() },
+    props: { p, lang, tools },
+  })));
+}
+const { p, lang, tools } = Astro.props as { p: Pair; lang: Lang; tools: any[] };
+const S = STRINGS[lang];
+const rule = pair(p.a, p.b)!, level = rule.level, proof = rule.proof;
+const a = NAMES[lang][p.a]!, b = NAMES[lang][p.b]!;
+const cap = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
+const A = cap(a), B = lang === 'en' ? b.replace(/\b[a-z]/g, (c) => c.toUpperCase()) : b;
+const toolEntry = (l: Lang) => tools.find((y) => y.data.key === 'mix-checker' && entryLang(y) === l);
+const toolUrl = toolEntry(lang) ? entryUrl('tools', toolEntry(lang)) : localPath(lang, '/tools/');
+const allSources = toolEntry('en').data.sources as { title: string; publisher: string; url: string }[];
+const sources = [...(RULE_SOURCES[rule.id] ?? []), ...GENERAL_SOURCES].map((frag) => allSources.find((s) => s.url.includes(frag))).filter(Boolean) as typeof allSources;
+const CLS = { split: 'rate-mid', care: 'rate-low', ok: 'rate-ok', nodata: '' } as const;
+const others = (id: Id) => ACTIVES.filter((x) => x !== id && x !== (id === p.a ? p.b : p.a)).map((x) => ({ x, r: pair(id, x), pg: findPair(id, x) }))
+  .filter((o) => o.r && o.r.id !== 'base').slice(0, 7);
+
+const T = {
+  en: {
+    title: `${A.replace(/\b[a-z]/g, (c) => c.toUpperCase())} and ${B}: Can You Use Them Together?`,
+    h1: `Can you use ${a} and ${b} together?`,
+    desc: `Can you use ${a} and ${b} together? What published studies and product labels actually show, and how to fit both into your routine.`,
+    lead: { ok: 'Yes. This pair has been used together in a study or in an approved product.', split: 'Yes, but at different times of day. Here is why, and where that advice comes from.',
+      care: 'Yes, with care. Expect more dryness or irritation than with one of them alone.', nodata: 'Probably, but nobody has tested it properly. We found no published study on this pair that settles the question.' }[level],
+    hProof: 'How strong is the evidence?',
+    proof: { label: 'This comes from an official product label or a treatment guideline. It is the most reliable kind of source we use.',
+      trial: 'This comes from a study on people. Most of these studies are small, and many were paid for by the brand that sells the product.',
+      lab: 'This comes from lab tests only: mixtures in a dish, not products on skin. It shows what can happen chemically, not what happens on your face.',
+      opinion: 'This comes from a drug reference book, not from a study. Treat it as a caution, not as a proven effect.',
+      none: 'We searched the medical literature and found nothing on this pair. The confident rules you read elsewhere are opinions. No study does not mean the pair is bad: it means nobody knows.' }[proof],
+    hUse: `How to use ${a} and ${b}`,
+    use: { split: 'Use one in the morning and the other in the evening, in the order described above. That is the pattern used in the studies.',
+      care: 'You can use both. Start the second one a few times a week, and add a moisturizer. If your skin gets red, tight or flaky, go back to one at a time, which is what product labels advise.',
+      ok: 'You can use both in the same routine. If your skin gets dry, add a moisturizer.',
+      nodata: 'Nothing published says you cannot. If your skin is comfortable with both, there is no evidence-based reason to change. If it stings or peels, use them at different times of day or on different days. That is common sense, not a finding.' }[level],
+    hOther: 'Other combinations', withL: (x: string) => `With ${x}`, thA: 'Active', thV: 'Verdict',
+    pTool: 'To check a whole routine at once, tick your actives in the', toolLink: 'mixing checker',
+    q2: `Should you use ${a} and ${b} at the same time of day?`,
+    a2: { split: 'The sources point to using them at different times: one in the morning, the other in the evening.', care: 'You can, but if irritation appears, separate them or go back to one at a time.',
+      ok: 'You can. They have been used together in the same routine.', nodata: 'No study answers that. Using one in the morning and the other in the evening is a common habit, not a finding.' }[level],
+    q3: 'Where does this answer come from?', crumb: 'Can I mix these actives?',
+  },
+  fr: {
+    title: `${A} et ${b} : peut-on les associer ?`,
+    h1: `Peut-on utiliser ${a} et ${b} ensemble ?`,
+    desc: `Peut-on utiliser ${a} et ${b} ensemble ? Ce que montrent vraiment les études et les notices, et comment utiliser les deux.`,
+    lead: { ok: 'Oui. Cette paire a été utilisée ensemble dans une étude ou dans un produit autorisé.', split: "Oui, mais à des moments différents de la journée. Voici pourquoi, et d'où vient ce conseil.",
+      care: "Oui, avec précaution. Attends-toi à plus de sécheresse ou d'irritation qu'avec un seul des deux.", nodata: "Probablement, mais personne ne l'a vraiment testé. Nous n'avons trouvé aucune étude publiée sur cette paire qui tranche la question." }[level],
+    hProof: 'Quelle est la solidité de la preuve ?',
+    proof: { label: "Cela vient d'une notice officielle ou d'une recommandation de traitement. C'est le type de source le plus fiable que nous utilisons.",
+      trial: "Cela vient d'une étude sur des personnes. La plupart de ces études sont petites, et beaucoup ont été payées par la marque qui vend le produit.",
+      lab: "Cela vient uniquement de tests en laboratoire : des mélanges dans un récipient, pas des produits sur la peau. Cela montre ce qui peut se passer chimiquement, pas ce qui se passe sur ton visage.",
+      opinion: "Cela vient d'un ouvrage de référence sur les médicaments, pas d'une étude. Prends-le comme une mise en garde, pas comme un effet démontré.",
+      none: "Nous avons cherché dans la littérature médicale et n'avons rien trouvé sur cette paire. Les règles affirmées ailleurs avec assurance sont des opinions. Aucune étude ne veut pas dire que la paire est mauvaise : cela veut dire que personne ne sait." }[proof],
+    hUse: `Comment utiliser ${a} et ${b}`,
+    use: { split: "Utilise l'un le matin et l'autre le soir, dans l'ordre décrit plus haut. C'est le schéma utilisé dans les études.",
+      care: "Tu peux utiliser les deux. Commence le second quelques fois par semaine, et ajoute une crème hydratante. Si ta peau rougit, tire ou pèle, reviens à un seul à la fois : c'est ce que conseillent les notices.",
+      ok: 'Tu peux utiliser les deux dans la même routine. Si ta peau se dessèche, ajoute une crème hydratante.',
+      nodata: "Rien de publié ne dit que c'est interdit. Si ta peau supporte bien les deux, aucune preuve ne justifie de changer. Si ça pique ou que ça pèle, utilise-les à des moments différents de la journée ou des jours différents. C'est du bon sens, pas un résultat d'étude." }[level],
+    hOther: 'Autres associations', withL: (x: string) => `Avec ${x === 'acide salicylique' || x === 'acide glycolique' || x === 'adapalène' ? "l'" + x : x === 'vitamine C' || x === 'niacinamide' || x === 'trétinoïne' ? 'la ' + x : 'le ' + x}`, thA: 'Actif', thV: 'Verdict',
+    pTool: "Pour vérifier toute une routine d'un coup, coche tes actifs dans l'outil", toolLink: '« Peut-on mélanger ces actifs ? »',
+    q2: `Faut-il utiliser ${a} et ${b} au même moment de la journée ?`,
+    a2: { split: "Les sources vont dans le sens de moments différents : l'un le matin, l'autre le soir.", care: "Tu peux, mais si une irritation apparaît, sépare-les ou reviens à un seul à la fois.",
+      ok: 'Tu peux. Ils ont été utilisés ensemble dans la même routine.', nodata: "Aucune étude ne répond à cette question. Mettre l'un le matin et l'autre le soir est une habitude courante, pas un résultat d'étude." }[level],
+    q3: "D'où vient cette réponse ?", crumb: 'Peut-on mélanger ces actifs ?',
+  },
+  de: {
+    title: `${A} und ${b}: zusammen verwenden?`,
+    h1: `Kann man ${a} und ${b} zusammen verwenden?`,
+    desc: `Kann man ${a} und ${b} zusammen verwenden? Was Studien und Fachinformationen wirklich zeigen und wie du beide verwendest.`,
+    lead: { ok: 'Ja. Dieses Paar wurde in einer Studie oder in einem zugelassenen Produkt zusammen verwendet.', split: 'Ja, aber zu unterschiedlichen Tageszeiten. Hier steht, warum, und woher dieser Rat stammt.',
+      care: 'Ja, mit Vorsicht. Rechne mit mehr Trockenheit oder Reizung als bei nur einem der beiden.', nodata: 'Wahrscheinlich, aber niemand hat es richtig getestet. Wir haben keine veröffentlichte Studie zu diesem Paar gefunden, die die Frage klärt.' }[level],
+    hProof: 'Wie gut ist das belegt?',
+    proof: { label: 'Das stammt aus einer offiziellen Fachinformation oder einer Behandlungsleitlinie. Das ist die verlässlichste Art von Quelle, die wir nutzen.',
+      trial: 'Das stammt aus einer Studie an Menschen. Die meisten dieser Studien sind klein, und viele wurden von der Marke bezahlt, die das Produkt verkauft.',
+      lab: 'Das stammt nur aus Labortests: Mischungen im Gefäß, keine Produkte auf der Haut. Es zeigt, was chemisch passieren kann, nicht was in deinem Gesicht passiert.',
+      opinion: 'Das stammt aus einem Arzneimittel-Nachschlagewerk, nicht aus einer Studie. Sieh es als Warnhinweis, nicht als belegte Wirkung.',
+      none: 'Wir haben die medizinische Literatur durchsucht und zu diesem Paar nichts gefunden. Die selbstsicheren Regeln anderswo sind Meinungen. Keine Studie heißt nicht, dass das Paar schlecht ist: Es heißt, dass es niemand weiß.' }[proof],
+    hUse: `So verwendest du ${a} und ${b}`,
+    use: { split: 'Nimm das eine morgens und das andere abends, in der oben beschriebenen Reihenfolge. So wurde es in den Studien gemacht.',
+      care: 'Du kannst beide verwenden. Beginne mit dem zweiten ein paar Mal pro Woche und nimm eine Feuchtigkeitscreme dazu. Wird deine Haut rot, spannt oder schuppt sie, geh zurück zu einem Mittel zur gleichen Zeit. Das raten auch die Packungshinweise.',
+      ok: 'Du kannst beide in derselben Routine verwenden. Wird deine Haut trocken, nimm eine Feuchtigkeitscreme dazu.',
+      nodata: 'Nichts Veröffentlichtes spricht dagegen. Verträgt deine Haut beide gut, gibt es keinen belegten Grund, etwas zu ändern. Brennt oder schuppt sie, nimm sie zu unterschiedlichen Tageszeiten oder an verschiedenen Tagen. Das ist gesunder Menschenverstand, kein Studienergebnis.' }[level],
+    hOther: 'Weitere Kombinationen', withL: (x: string) => `Mit ${x}`, thA: 'Wirkstoff', thV: 'Urteil',
+    pTool: 'Um eine ganze Routine auf einmal zu prüfen, kreuze deine Wirkstoffe an im Tool', toolLink: '„Welche Wirkstoffe darf ich kombinieren?“',
+    q2: `Sollte man ${a} und ${b} zur gleichen Tageszeit verwenden?`,
+    a2: { split: 'Die Quellen sprechen für unterschiedliche Zeiten: das eine morgens, das andere abends.', care: 'Du kannst, aber wenn die Haut gereizt reagiert, trenne sie oder geh zurück zu einem Mittel zur gleichen Zeit.',
+      ok: 'Du kannst. Sie wurden zusammen in derselben Routine verwendet.', nodata: 'Darauf antwortet keine Studie. Das eine morgens und das andere abends zu nehmen ist eine verbreitete Gewohnheit, kein Studienergebnis.' }[level],
+    q3: 'Woher stammt diese Antwort?', crumb: 'Welche Wirkstoffe darf ich kombinieren?',
+  },
+}[lang];
+const verdictText = S['p_' + rule.id];
+const faq = [{ q: T.h1, a: T.lead + ' ' + verdictText }, { q: T.q2, a: T.a2 }, { q: T.q3, a: T.proof }];
+const date = new Date(PUBLISHED);
+const rest = pairsIn(lang).filter((x) => x !== p);
+---
+<Article lang={lang} path={pairUrl(p, lang)} alternates={alternates(p)} kind="guide"
+  title={T.title} description={T.desc} h1={T.h1} lead={T.lead} published={date} updated={date}
+  crumbs={[{ name: t(lang, 'c.tools'), url: localPath(lang, '/tools/') }, { name: T.crumb, url: toolUrl }]}
+  sources={sources} faq={faq} disclaimer={t(lang, 'c.tool.disclaimer')}
+  related={rest.slice(0, 6).map((x) => ({ title: cap(pairLabel(x, lang)), url: pairUrl(x, lang) }))}>
+  <div class="factcard is-text">
+    <span class={'rate ' + CLS[level]}>{S[level]}</span>
+    <p>{verdictText}</p>
+    <span class="factcard-s">{S['e_' + proof]}</span>
+  </div>
+
+  <h2>{T.hProof}</h2>
+  <p>{T.proof}</p>
+
+  <h2>{T.hUse}</h2>
+  <p>{T.use}</p>
+
+  <h2>{T.hOther}</h2>
+  {[p.a, p.b].map((id) => others(id).length > 0 && <>
+    <h3>{T.withL(NAMES[lang][id]!)}</h3>
+    <table class="cmp-table"><thead><tr><th>{T.thA}</th><th>{T.thV}</th></tr></thead>
+      <tbody>{others(id).map((o) => <tr><td>{o.pg && o.pg.langs.includes(lang) ? <a href={pairUrl(o.pg, lang)}>{S['a_' + o.x]}</a> : S['a_' + o.x]}</td><td><span class={'rate ' + CLS[o.r!.level]}>{S[o.r!.level]}</span></td></tr>)}</tbody></table>
+  </>)}
+  <p>{T.pTool} <a href={toolUrl}>{T.toolLink}</a>.</p>
+</Article>

@@ -1,0 +1,206 @@
+---
+import Article from '../../../layouts/Article.astro';
+import { localPath, type Lang } from '../../../consts';
+import { t } from '../../../lib/i18n';
+import { entryLang, entryUrl, published } from '../../../lib/content';
+import { classify } from '../../../tools/fungal/rules';
+import { INGREDIENTS } from '../../../tools/comedogenic/ingredients';
+import { OILS, PUBLISHED, SOURCES, STUDY, TOPICS, alternates, find, isOil, rating, tierOf, topicUrl, topicsIn, type Topic } from '../../../programmatic/ingredients';
+
+/* Une page par ingrédient et par langue où la recherche existe. Les chiffres viennent de la base du vérificateur. */
+export async function getStaticPaths() {
+  const tools = await published('tools');
+  return TOPICS.flatMap((topic) => (['en', 'fr', 'de'] as Lang[]).filter((l) => topic[l]).map((lang) => ({
+    params: { lang: lang === 'en' ? undefined : lang, slug: topic[lang]!.slug },
+    props: { topic, lang, tools },
+  })));
+}
+const { topic, lang, tools } = Astro.props as { topic: Topic; lang: Lang; tools: any[] };
+const ing = find(topic.id), loc = topic[lang]!;
+const tr = tierOf(ing), rate = ing.x ?? String(ing.r), study = STUDY[String(ing.s)];
+const cap = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
+const n = loc.n, N = cap(n);
+const sub = lang === 'fr' ? loc.sub! : N;            // sujet de phrase
+const e = loc.f ? 'e' : '', il = loc.f ? 'elle' : 'il';
+const deSub = (loc.sub ?? '').replace(/^Le /, 'du ').replace(/^La /, 'de la ').replace(/^L'/, "de l'");
+const inci = [ing.n, ...(ing.a ?? [])];
+const toolUrl = (key: string) => { const x = tools.find((y) => y.data.key === key && entryLang(y) === lang); return x ? entryUrl('tools', x) : localPath(lang, '/tools/'); };
+const checker = toolUrl('comedogenic-checker'), fungalUrl = toolUrl('fungal-checker');
+const group = isOil(topic.id) ? OILS : INGREDIENTS;
+const lower = group.filter((i) => i.r < ing.r), same = group.filter((i) => i.r === ing.r && i.n !== ing.n), higher = group.filter((i) => i.r > ing.r);
+const page = (id: string) => { const x = TOPICS.find((y) => y.id === id); return x && x[lang] ? topicUrl(x, lang) : null; };
+const others = topicsIn(lang).filter((x) => x.id !== topic.id);
+const fungal = classify(inci.find((x) => /oil|butter/i.test(x)) ?? ing.n);
+const CLS = { high: 'rate-high', mid: 'rate-mid', low: 'rate-low', ok: 'rate-ok' } as const;
+
+const T = {
+  en: {
+    title: `Is ${N.replace(/\b\w/g, (c) => c.toUpperCase())} Comedogenic? Rating ${rate}/5`,
+    h1: `Is ${n} comedogenic?`,
+    desc: `${N} is rated ${rate} out of 5 for pore clogging in published lab tests. What the number means, its limits, and what to do with acne-prone skin.`,
+    lead: { high: `Yes. ${N} scored ${rate} out of 5 in the main published lab test, a clear pore-clogging result. Here is what that number does and does not tell you.`,
+      mid: `Moderately. ${N} scored ${rate} out of 5 in published lab tests, a borderline result. Here is what that number does and does not tell you.`,
+      low: `Only slightly. ${N} scored ${rate} out of 5 in published lab tests, a low result. Here is what that number does and does not tell you.`,
+      ok: `No, not in lab tests. ${N} scored ${rate} out of 5 in the main published study. Here is what that number does and does not tell you.` }[tr],
+    tier: { high: 'High', mid: 'Moderate', low: 'Low to moderate', ok: 'Low' }[tr],
+    cardL: 'Comedogenic rating', cardS: `Source: ${study}, rabbit ear test`,
+    hMean: `What ${rate} out of 5 means`,
+    pMean: 'The scale goes from 0 to 5. It comes from laboratory tests in which an ingredient was applied repeatedly and the blocked pores were counted.',
+    rows: [['0 to 1', 'Did not clog pores in testing'], ['2', 'Slight effect'], ['3', 'Moderate effect'], ['4 to 5', 'Strong effect']], thR: 'Rating', thM: 'What it means',
+    pRange: 'The study gives a range because the result changed with the supplier or the grade of the raw material. We go by the top of the range.',
+    pFulton: 'The author of the main study counted only 4 and 5 as a clear positive, and called 2 and 3 borderline.',
+    hCmp: 'How it compares',
+    pCmp: isOil(topic.id) ? `Among the ${OILS.length} oils and butters with a published rating, ${lower.length} score lower than ${n}, ${same.length} score the same and ${higher.length} score higher.`
+      : `Among the ${INGREDIENTS.length} ingredients with a published rating, ${lower.length} score lower than ${n}, ${same.length} score the same and ${higher.length} score higher.`,
+    lowerL: 'Rated lower', higherL: 'Rated higher', thI: 'Ingredient',
+    hAvoid: `Should you avoid ${n}?`,
+    pAvoid: { high: `If you break out easily, ${n} is a reasonable suspect. It matters most in products that stay on the skin (moisturiser, sunscreen, foundation, hair oil that touches your forehead) and when it sits in the first five ingredients, where it makes up a real share of the formula. In a cleanser that you rinse off after a few seconds, it matters much less.`,
+      mid: `A moderate rating is a weak signal. Pay attention to ${n} when it sits near the top of the list of a product that stays on your skin. Lower in the list, or in a product you rinse off, it is rarely the problem.`,
+      low: `For most people, no. A low rating is rarely a concern. If you break out with a product that contains ${n}, look at the other ingredients first.`,
+      ok: `Based on the published tests, no. If you break out with a product that contains ${n}, the cause is more likely another ingredient, or not the product at all.` }[tr],
+    pKeep: 'If your skin is fine with a product, a rating is not a reason to stop using it.',
+    hLimits: 'The limits of this number',
+    limits: [['The test was done on rabbit ears, not on human faces.', 'The rabbit ear reacts faster and more strongly than human skin. The researchers said themselves that it overestimates the risk.'],
+      ['The ingredient was tested pure or at a high dose.', 'In a finished product the dose is often much lower. When finished products containing rated ingredients were tested on human skin, several did not clog pores at all.'],
+      ['Skin is personal.', 'A rating tells you where to look first. It does not tell you what will happen on your face.']],
+    hFungal: 'And fungal acne?',
+    pFungal: { feed: `That is a separate question. In lab cultures, plant oils and butters feed Malassezia, the yeast behind fungal acne, whatever their pore-clogging rating. It only matters if you have that condition.`,
+      mixed: `That is a separate question. In lab cultures, this kind of ingredient fed only some species of Malassezia, the yeast behind fungal acne. The evidence is mixed.`,
+      safe: `That is a separate question. In lab cultures, this kind of ingredient did not feed Malassezia, the yeast behind fungal acne.`,
+      untested: `That is a separate question. ${N} is often described as safe for fungal acne, but we found no published study that tested it on Malassezia.` },
+    fungalLink: 'Fungal acne safe ingredient checker',
+    hLabel: 'How to spot it on a label', pLabel: 'On an ingredient list it can appear as:', pCheck: 'To check a whole product at once, paste its ingredient list into the', checkLink: 'pore-clogging ingredient checker',
+    faq: [[`Is ${n} comedogenic?`, { high: `Yes, in lab tests. ${N} scored ${rate} out of 5, which counts as a strong pore-clogging result.`, mid: `Moderately. ${N} scored ${rate} out of 5, a borderline result.`, low: `Only slightly. ${N} scored ${rate} out of 5, a low result.`, ok: `Not in lab tests. ${N} scored ${rate} out of 5.` }[tr] + ' The rating comes from a rabbit ear test, which overestimates the risk on human skin.'],
+      [`Is ${n} bad for acne-prone skin?`, { high: `It is a reasonable suspect if you break out, mainly in leave-on products where it is one of the first five ingredients. Some people use it without any problem.`, mid: `It can be, when it sits high in the list of a leave-on product. Lower in the list it is rarely the cause.`, low: `Rarely. A low rating is not a concern for most people.`, ok: `The published tests give no reason to think so.` }[tr]],
+      [`What is the comedogenic rating of ${n}?`, `${rate} out of 5, from ${study}. The scale runs from 0 (did not clog pores) to 5 (strong effect).`]],
+    more: 'Other ingredients',
+  },
+  fr: {
+    title: `${N} : comédogène ? Note ${rate}/5`,
+    h1: `${sub} est-${il} comédogène ?`,
+    desc: `${sub} est noté${e} ${rate} sur 5 pour l'obstruction des pores dans les tests publiés. Ce que veut dire ce chiffre, ses limites et quoi en faire.`,
+    lead: { high: `Oui. ${sub} a obtenu ${rate} sur 5 dans le principal test publié, un résultat nettement comédogène. Voici ce que ce chiffre dit, et ce qu'il ne dit pas.`,
+      mid: `Modérément. ${sub} a obtenu ${rate} sur 5 dans les tests publiés, un résultat intermédiaire. Voici ce que ce chiffre dit, et ce qu'il ne dit pas.`,
+      low: `Très peu. ${sub} a obtenu ${rate} sur 5 dans les tests publiés, un résultat faible. Voici ce que ce chiffre dit, et ce qu'il ne dit pas.`,
+      ok: `Non, pas dans les tests. ${sub} a obtenu ${rate} sur 5 dans la principale étude publiée. Voici ce que ce chiffre dit, et ce qu'il ne dit pas.` }[tr],
+    tier: { high: 'Élevé', mid: 'Modéré', low: 'Faible à modéré', ok: 'Faible' }[tr],
+    cardL: 'Indice de comédogénicité', cardS: `Source : ${study}, test sur oreille de lapin`,
+    hMean: `Ce que veut dire ${rate} sur 5`,
+    pMean: "L'échelle va de 0 à 5. Elle vient de tests en laboratoire où un ingrédient était appliqué de façon répétée, puis les pores bouchés étaient comptés.",
+    rows: [['0 à 1', "N'a pas bouché les pores pendant le test"], ['2', 'Effet léger'], ['3', 'Effet modéré'], ['4 à 5', 'Effet fort']], thR: 'Note', thM: 'Ce que ça veut dire',
+    pRange: "L'étude donne une fourchette parce que le résultat changeait selon le fournisseur ou la qualité de la matière première. Nous retenons le haut de la fourchette.",
+    pFulton: "L'auteur de la principale étude ne comptait que 4 et 5 comme un résultat clairement positif, et qualifiait 2 et 3 de limites.",
+    hCmp: 'Par rapport aux autres',
+    pCmp: isOil(topic.id) ? `Parmi les ${OILS.length} huiles et beurres qui ont une note publiée, ${lower.length} ont une note plus basse, ${same.length} la même note et ${higher.length} une note plus haute.`
+      : `Parmi les ${INGREDIENTS.length} ingrédients qui ont une note publiée, ${lower.length} ont une note plus basse, ${same.length} la même note et ${higher.length} une note plus haute.`,
+    lowerL: 'Notes plus basses', higherL: 'Notes plus hautes', thI: 'Ingrédient',
+    hAvoid: 'Faut-il l’éviter ?',
+    pAvoid: { high: `Si tu fais facilement des boutons, c'est un suspect sérieux. Ça compte surtout dans les produits qui restent sur la peau (crème, protection solaire, fond de teint, huile capillaire qui touche le front) et quand l'ingrédient fait partie des cinq premiers de la liste : il représente alors une vraie part de la formule. Dans un nettoyant rincé en quelques secondes, ça compte beaucoup moins.`,
+      mid: `Une note modérée est un signal faible. Fais-y attention quand l'ingrédient est en haut de la liste d'un produit qui reste sur la peau. Plus bas dans la liste, ou dans un produit rincé, c'est rarement lui le problème.`,
+      low: `Pour la plupart des gens, non. Une note faible pose rarement problème. Si tu fais des boutons avec un produit qui en contient, regarde d'abord les autres ingrédients.`,
+      ok: `D'après les tests publiés, non. Si tu fais des boutons avec un produit qui en contient, la cause est plus probablement un autre ingrédient, ou pas le produit du tout.` }[tr],
+    pKeep: "Si ta peau va bien avec un produit, une note n'est pas une raison d'arrêter de l'utiliser.",
+    hLimits: 'Les limites de ce chiffre',
+    limits: [['Le test a été fait sur des oreilles de lapin, pas sur des visages.', "L'oreille de lapin réagit plus vite et plus fort que la peau humaine. Les chercheurs disaient eux-mêmes que ce test surestime le risque."],
+      ["L'ingrédient a été testé pur ou à forte dose.", "Dans un produit fini, la dose est souvent bien plus faible. Quand des produits finis contenant des ingrédients notés ont été testés sur la peau humaine, plusieurs n'ont bouché aucun pore."],
+      ['Chaque peau est différente.', "Une note te dit où regarder en premier. Elle ne dit pas ce qui se passera sur ton visage."]],
+    hFungal: "Et l'acné fongique ?",
+    pFungal: { feed: "C'est une autre question. En laboratoire, les huiles et beurres végétaux nourrissent Malassezia, la levure de l'acné fongique, quelle que soit leur note de comédogénicité. Ça ne compte que si tu as ce problème.",
+      mixed: "C'est une autre question. En laboratoire, ce type d'ingrédient n'a nourri que certaines espèces de Malassezia, la levure de l'acné fongique. Les résultats sont mitigés.",
+      safe: "C'est une autre question. En laboratoire, ce type d'ingrédient n'a pas nourri Malassezia, la levure de l'acné fongique.",
+      untested: `C'est une autre question. ${sub} est souvent présenté${e} comme sans risque pour l'acné fongique, mais nous n'avons trouvé aucune étude publiée qui l'a testé${e} sur Malassezia.` },
+    fungalLink: 'Vérificateur acné fongique',
+    hLabel: "Comment le repérer sur une étiquette", pLabel: "Dans une liste d'ingrédients, on peut le trouver sous ces noms :", pCheck: "Pour vérifier un produit entier d'un coup, colle sa liste d'ingrédients dans le", checkLink: "vérificateur d'ingrédients comédogènes",
+    faq: [[`${sub} est-${il} comédogène ?`, { high: `Oui, dans les tests. ${sub} a obtenu ${rate} sur 5, un résultat nettement comédogène.`, mid: `Modérément. ${sub} a obtenu ${rate} sur 5, un résultat intermédiaire.`, low: `Très peu. ${sub} a obtenu ${rate} sur 5, un résultat faible.`, ok: `Pas dans les tests. ${sub} a obtenu ${rate} sur 5.` }[tr] + " La note vient d'un test sur oreille de lapin, qui surestime le risque sur la peau humaine."],
+      [`${sub} donne-t-${il} des boutons ?`, { high: `C'est un suspect sérieux si tu fais des boutons, surtout dans un produit sans rinçage où ${il} fait partie des cinq premiers ingrédients. Certaines personnes l'utilisent sans aucun problème.`, mid: `Ça peut arriver quand ${il} est en haut de la liste d'un produit sans rinçage. Plus bas dans la liste, c'est rarement la cause.`, low: `Rarement. Une note faible ne pose pas de problème à la plupart des gens.`, ok: `Les tests publiés ne donnent aucune raison de le penser.` }[tr]],
+      [`Quel est l'indice de comédogénicité ${deSub} ?`, `${rate} sur 5, d'après ${study}. L'échelle va de 0 (n'a pas bouché les pores) à 5 (effet fort).`]],
+    more: 'Autres ingrédients',
+  },
+  de: {
+    title: `Ist ${N} komedogen? Wert ${rate}/5`,
+    h1: `Ist ${N} komedogen?`,
+    desc: `${N} hat in veröffentlichten Labortests einen Komedogenitätswert von ${rate} von 5. Was die Zahl bedeutet und wo ihre Grenzen liegen.`,
+    lead: { high: `Ja. ${N} erreichte im wichtigsten veröffentlichten Labortest ${rate} von 5, ein klar komedogenes Ergebnis. Hier steht, was diese Zahl aussagt und was nicht.`,
+      mid: `Mäßig. ${N} erreichte in veröffentlichten Labortests ${rate} von 5, ein Grenzwert. Hier steht, was diese Zahl aussagt und was nicht.`,
+      low: `Nur leicht. ${N} erreichte in veröffentlichten Labortests ${rate} von 5, ein niedriges Ergebnis. Hier steht, was diese Zahl aussagt und was nicht.`,
+      ok: `Nein, nicht in Labortests. ${N} erreichte in der wichtigsten veröffentlichten Studie ${rate} von 5. Hier steht, was diese Zahl aussagt und was nicht.` }[tr],
+    tier: { high: 'Hoch', mid: 'Mäßig', low: 'Gering bis mäßig', ok: 'Gering' }[tr],
+    cardL: 'Komedogenitätswert', cardS: `Quelle: ${study}, Test am Kaninchenohr`,
+    hMean: `Was ${rate} von 5 bedeutet`,
+    pMean: 'Die Skala reicht von 0 bis 5. Sie stammt aus Labortests, bei denen ein Inhaltsstoff wiederholt aufgetragen und die verstopften Poren gezählt wurden.',
+    rows: [['0 bis 1', 'Hat im Test keine Poren verstopft'], ['2', 'Leichte Wirkung'], ['3', 'Mäßige Wirkung'], ['4 bis 5', 'Starke Wirkung']], thR: 'Wert', thM: 'Was er bedeutet',
+    pRange: 'Die Studie nennt eine Spanne, weil das Ergebnis je nach Lieferant oder Qualität des Rohstoffs anders ausfiel. Wir gehen vom oberen Ende der Spanne aus.',
+    pFulton: 'Der Autor der wichtigsten Studie wertete nur 4 und 5 als klar positiv und nannte 2 und 3 grenzwertig.',
+    hCmp: 'Im Vergleich',
+    pCmp: isOil(topic.id) ? `Von den ${OILS.length} Ölen und Buttern mit veröffentlichtem Wert liegen ${lower.length} niedriger als ${N}, ${same.length} gleich und ${higher.length} höher.`
+      : `Von den ${INGREDIENTS.length} Inhaltsstoffen mit veröffentlichtem Wert liegen ${lower.length} niedriger als ${N}, ${same.length} gleich und ${higher.length} höher.`,
+    lowerL: 'Niedriger bewertet', higherL: 'Höher bewertet', thI: 'Inhaltsstoff',
+    hAvoid: `Solltest du ${N} meiden?`,
+    pAvoid: { high: `Wenn du schnell Pickel bekommst, ist ${N} ein naheliegender Verdächtiger. Wichtig ist das vor allem bei Produkten, die auf der Haut bleiben (Creme, Sonnenschutz, Foundation, Haaröl an der Stirn), und wenn der Inhaltsstoff unter den ersten fünf der Liste steht: Dann macht er einen echten Anteil der Rezeptur aus. In einem Reiniger, den du nach Sekunden abspülst, zählt es viel weniger.`,
+      mid: `Ein mäßiger Wert ist ein schwaches Signal. Achte auf ${N}, wenn es weit oben in der Liste eines Produkts steht, das auf der Haut bleibt. Weiter unten oder in einem Produkt zum Abspülen ist es selten das Problem.`,
+      low: `Für die meisten Menschen nicht. Ein niedriger Wert ist selten ein Problem. Wenn du mit einem Produkt mit ${N} Pickel bekommst, sieh dir zuerst die anderen Inhaltsstoffe an.`,
+      ok: `Nach den veröffentlichten Tests nicht. Wenn du mit einem Produkt mit ${N} Pickel bekommst, liegt es eher an einem anderen Inhaltsstoff oder gar nicht am Produkt.` }[tr],
+    pKeep: 'Wenn deine Haut ein Produkt gut verträgt, ist ein Wert kein Grund, es abzusetzen.',
+    hLimits: 'Die Grenzen dieser Zahl',
+    limits: [['Getestet wurde am Kaninchenohr, nicht am menschlichen Gesicht.', 'Das Kaninchenohr reagiert schneller und stärker als menschliche Haut. Die Forscher sagten selbst, dass der Test das Risiko überschätzt.'],
+      ['Der Inhaltsstoff wurde pur oder hoch dosiert getestet.', 'In einem fertigen Produkt ist die Dosis oft viel niedriger. Als fertige Produkte mit bewerteten Inhaltsstoffen an menschlicher Haut getestet wurden, verstopften mehrere gar keine Poren.'],
+      ['Haut ist individuell.', 'Ein Wert sagt dir, wo du zuerst suchen solltest. Er sagt nicht, was in deinem Gesicht passiert.']],
+    hFungal: 'Und Pilzakne?',
+    pFungal: { feed: 'Das ist eine andere Frage. In Laborkulturen nähren Pflanzenöle und Pflanzenbutter Malassezia, den Hefepilz hinter der Pilzakne, unabhängig von ihrem Komedogenitätswert. Das zählt nur, wenn du dieses Problem hast.',
+      mixed: 'Das ist eine andere Frage. In Laborkulturen hat diese Art von Inhaltsstoff nur manche Arten von Malassezia genährt, dem Hefepilz hinter der Pilzakne. Die Datenlage ist gemischt.',
+      safe: 'Das ist eine andere Frage. In Laborkulturen hat diese Art von Inhaltsstoff Malassezia, den Hefepilz hinter der Pilzakne, nicht genährt.',
+      untested: `Das ist eine andere Frage. ${N} gilt oft als unbedenklich bei Pilzakne, aber wir haben keine veröffentlichte Studie gefunden, die es an Malassezia getestet hat.` },
+    fungalLink: 'Pilzakne-Checker',
+    hLabel: 'So erkennst du es auf dem Etikett', pLabel: 'In einer Inhaltsstoffliste kann es so heißen:', pCheck: 'Um ein ganzes Produkt auf einmal zu prüfen, füge seine Inhaltsstoffliste ein in den', checkLink: 'Checker für komedogene Inhaltsstoffe',
+    faq: [[`Ist ${N} komedogen?`, { high: `Ja, in Labortests. ${N} erreichte ${rate} von 5, ein klar komedogenes Ergebnis.`, mid: `Mäßig. ${N} erreichte ${rate} von 5, ein Grenzwert.`, low: `Nur leicht. ${N} erreichte ${rate} von 5, ein niedriges Ergebnis.`, ok: `In Labortests nicht. ${N} erreichte ${rate} von 5.` }[tr] + ' Der Wert stammt aus einem Test am Kaninchenohr, der das Risiko für menschliche Haut überschätzt.'],
+      [`Ist ${N} schlecht bei unreiner Haut?`, { high: `Es ist ein naheliegender Verdächtiger, wenn du Pickel bekommst, vor allem in Produkten, die auf der Haut bleiben und es unter den ersten fünf Inhaltsstoffen führen. Manche verwenden es ohne jedes Problem.`, mid: `Das kann sein, wenn es weit oben in der Liste eines Produkts steht, das auf der Haut bleibt. Weiter unten ist es selten die Ursache.`, low: `Selten. Ein niedriger Wert ist für die meisten kein Problem.`, ok: `Die veröffentlichten Tests geben keinen Grund dafür.` }[tr]],
+      [`Welchen Komedogenitätswert hat ${N}?`, `${rate} von 5, laut ${study}. Die Skala reicht von 0 (hat keine Poren verstopft) bis 5 (starke Wirkung).`]],
+    more: 'Weitere Inhaltsstoffe',
+  },
+}[lang];
+const nameOf = (id: string) => { const x = TOPICS.find((y) => y.id === id); return x && x[lang] ? cap(x[lang]!.n) : id; };
+const list = (arr: typeof OILS, max: number) => [...arr].sort((a, b) => (lower.includes(a) ? b.r - a.r : a.r - b.r)).slice(0, max);
+const date = new Date(PUBLISHED);
+---
+<Article lang={lang} path={topicUrl(topic, lang)} alternates={alternates(topic)} kind="guide"
+  title={T.title} description={T.desc} h1={T.h1} lead={T.lead} published={date} updated={date}
+  crumbs={[{ name: t(lang, 'c.tools'), url: localPath(lang, '/tools/') }, { name: T.checkLink.charAt(0).toUpperCase() + T.checkLink.slice(1), url: checker }]}
+  sources={SOURCES} faq={T.faq.map(([q, a]) => ({ q, a }))} disclaimer={t(lang, 'c.tool.disclaimer')}
+  related={others.slice(0, 6).map((x) => ({ title: cap(x[lang]!.n) + ' : ' + rating(find(x.id)), url: topicUrl(x, lang) }))}>
+  <div class="factcard">
+    <div><span class="factcard-l">{T.cardL}</span><span class="factcard-s">{T.cardS}</span></div>
+    <div class="factcard-v"><b>{rate}<small>/5</small></b><span class={'rate ' + CLS[tr]}>{T.tier}</span></div>
+  </div>
+
+  <h2>{T.hMean}</h2>
+  <p>{T.pMean}</p>
+  <table><thead><tr><th>{T.thR}</th><th>{T.thM}</th></tr></thead>
+    <tbody>{T.rows.map(([r, m], i) => <tr class={[ing.r <= 1 ? 0 : ing.r === 2 ? 1 : ing.r === 3 ? 2 : 3][0] === i ? 'is-here' : ''}><td>{r}</td><td>{m}</td></tr>)}</tbody></table>
+  {ing.x && <p>{T.pRange}</p>}
+  <p>{T.pFulton}</p>
+
+  <h2>{T.hAvoid}</h2>
+  <p>{T.pAvoid}</p>
+  <p>{T.pKeep}</p>
+
+  <h2>{T.hCmp}</h2>
+  <p>{T.pCmp}</p>
+  {[[T.lowerL, list(lower, 6)], [T.higherL, list(higher, 6)]].filter(([, a]) => (a as any[]).length).map(([label, arr]) => <>
+    <h3>{label}</h3>
+    <table class="cmp-table"><thead><tr><th>{T.thI}</th><th>{T.thR}</th></tr></thead>
+      <tbody>{(arr as typeof OILS).map((i) => <tr><td>{page(i.n) ? <a href={page(i.n)}>{nameOf(i.n)}</a> : i.n}</td><td><span class={'rate ' + CLS[tierOf(i)]}>{rating(i)}</span></td></tr>)}</tbody></table>
+  </>)}
+
+  <h2>{T.hLimits}</h2>
+  {T.limits.map(([b, p]) => <p><strong>{b}</strong> {p}</p>)}
+
+  {fungal && <>
+    <h2>{T.hFungal}</h2>
+    <p>{T.pFungal[fungal.level]} <a href={fungalUrl}>{T.fungalLink}</a>.</p>
+  </>}
+
+  <h2>{T.hLabel}</h2>
+  <p>{T.pLabel}</p>
+  <ul>{inci.map((x) => <li>{x}</li>)}</ul>
+  <p>{T.pCheck} <a href={checker}>{T.checkLink}</a>.</p>
+</Article>
