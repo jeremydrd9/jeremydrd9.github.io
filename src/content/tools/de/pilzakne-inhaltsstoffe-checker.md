@@ -48,7 +48,7 @@ faq:
     a: "Polysorbate nähren im Labor manche Malassezia-Arten, aber nicht die, die am häufigsten mit Follikulitis verbunden sind. Die Datenlage ist also gemischt. Für Fermente wie Galactomyces haben wir keine veröffentlichte Studie gefunden, die zeigt, dass sie den Hefepilz nähren."
   - q: "Speichert ihr die Listen, die ich einfüge?"
     a: "Nein. Die Prüfung läuft vollständig in deinem Browser. Die eingefügte Liste wird nie an unsere Server gesendet."
-related: [comedogenic-checker]
+related: [comedogenic-checker, mix-checker]
 ---
 
 ## Was Pilzakne ist

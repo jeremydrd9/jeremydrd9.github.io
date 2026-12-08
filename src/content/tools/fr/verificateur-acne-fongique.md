@@ -48,7 +48,7 @@ faq:
     a: "Les polysorbates nourrissent certaines espèces de Malassezia en laboratoire, mais pas celles le plus souvent liées à la folliculite : les résultats sont mitigés. Pour les ferments comme le galactomyces, nous n'avons trouvé aucune étude publiée montrant qu'ils nourrissent la levure."
   - q: "Est-ce que vous enregistrez les listes que je colle ?"
     a: "Non. La vérification se fait entièrement dans ton navigateur. La liste que tu colles n'est jamais envoyée à nos serveurs."
-related: [comedogenic-checker]
+related: [comedogenic-checker, mix-checker]
 ---
 
 ## Ce qu'est l'acné fongique

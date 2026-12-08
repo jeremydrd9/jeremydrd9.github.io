@@ -1,0 +1,75 @@
+---
+import { localPath, type Lang } from '../../consts';
+import { ACTIVES, EXAMPLE } from './rules';
+import { STRINGS } from './strings';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const s = STRINGS[lang];
+---
+<section class="tool" id="mix" data-strings={JSON.stringify(s)} data-example={EXAMPLE.join(',')}>
+  <form class="tool-box" novalidate>
+    <fieldset class="chips">
+      <legend>{s.label}</legend>
+      {ACTIVES.map((id) => <label class="chip"><input type="checkbox" value={id}><span>{s['a_' + id]}</span></label>)}
+    </fieldset>
+    <p class="tool-hint">{s.hint}</p>
+    <div class="tool-actions">
+      <button type="button" class="tool-link" data-act="example">{s.example}</button>
+      <button type="button" class="tool-link" data-act="clear" hidden>{s.clear}</button>
+    </div>
+  </form>
+  <div class="tool-out" aria-live="polite" hidden>
+    <div class="verdict"><h2 class="verdict-h"></h2><p class="verdict-p"></p></div>
+    <div class="flags"><h3>{s.pairs}</h3><ul></ul></div>
+    <div class="tool-cta">
+      <div><strong>{s.ctaH}</strong><p>{s.ctaP}</p></div>
+      <a class="btn btn-glow cta" href={localPath(lang, '/') + '#download'}>{s.ctaBtn}</a>
+    </div>
+  </div>
+</section>
+
+<script>
+  import { check, worst, type Id } from './rules';
+
+  const CLS = { split: 'rate-mid', care: 'rate-low', ok: 'rate-ok', nodata: '' } as const;
+  const root = document.getElementById('mix')!;
+  const S: Record<string, string> = JSON.parse(root.dataset.strings!);
+  const boxes = [...root.querySelectorAll<HTMLInputElement>('.chip input')];
+  const out = root.querySelector<HTMLElement>('.tool-out')!;
+  const clear = root.querySelector<HTMLElement>('[data-act="clear"]')!;
+  const el = (tag: string, cls: string, text?: string) => { const e = document.createElement(tag); e.className = cls; if (text != null) e.textContent = text; return e; };
+  let sent = '';
+
+  function run() {
+    const ids = boxes.filter((b) => b.checked).map((b) => b.value as Id);
+    clear.hidden = !ids.length;
+    if (ids.length < 2) { out.hidden = true; return; }
+    const rows = check(ids);
+    const top = worst(rows);
+    out.dataset.state = { split: 'mid', care: 'mid', ok: 'ok', nodata: 'none' }[top];
+    root.querySelector('.verdict-h')!.textContent = S['v_' + top];
+    root.querySelector('.verdict-p')!.textContent = S['s_' + top];
+    out.querySelector('ul')!.replaceChildren(...rows.map((r) => {
+      const li = el('li', 'ing'), main = el('div', 'ing-main');
+      main.append(el('strong', '', S['a_' + r.x] + ' + ' + S['a_' + r.y]));
+      main.append(el('span', 'ing-note', r.rule ? S['p_' + r.rule.id] : S.p_none));
+      if (r.rule) main.append(el('span', 'ing-proof', S['e_' + r.rule.proof]));
+      li.append(main, el('span', 'rate ' + CLS[r.level], S[r.level]));
+      return li;
+    }));
+    out.hidden = false;
+    const key = ids.join(',');
+    if (key !== sent && ids.length >= 2) {
+      sent = key;
+      (window as any).posthog?.capture?.('tool_used', { tool: 'mix', actives: ids, pairs: rows.length, worst: top });
+    }
+  }
+  for (const b of boxes) b.addEventListener('change', run);
+  root.querySelector('[data-act="example"]')!.addEventListener('click', () => {
+    const ex = root.dataset.example!.split(',');
+    for (const b of boxes) b.checked = ex.includes(b.value);
+    run();
+    out.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+  });
+  clear.addEventListener('click', () => { for (const b of boxes) b.checked = false; run(); });
+</script>

@@ -8,7 +8,7 @@ const SOURCE_DOMAINS = [
   'aad.org', 'nice.org.uk', 'nhs.uk', 'cochranelibrary.com', 'cochrane.org', 'pubmed.ncbi.nlm.nih.gov', 'ncbi.nlm.nih.gov',
   'jaad.org', 'jamanetwork.com', 'bmj.com', 'thelancet.com', 'nejm.org', 'onlinelibrary.wiley.com', 'sciencedirect.com',
   'link.springer.com', 'nature.com', 'academic.oup.com', 'has-sante.fr', 'ansm.sante.fr', 'sfdermato.org', 'awmf.org',
-  'register.awmf.org', 'bfarm.de', 'who.int', 'ema.europa.eu', 'fda.gov', 'cdc.gov', 'medlineplus.gov', 'dermnetnz.org', 'doi.org', 'library.scconline.org',
+  'register.awmf.org', 'bfarm.de', 'who.int', 'ema.europa.eu', 'fda.gov', 'cdc.gov', 'medlineplus.gov', 'dermnetnz.org', 'doi.org', 'library.scconline.org', 'dailymed.nlm.nih.gov', 'ecfr.gov', 'aafp.org', 'pdr.net',
 ];
 const BANNED = {
   en: [/\bcures? (your )?acne\b/i, /\bguaranteed\b/i, /\bmiracle\b/i, /\bovernight cure\b/i, /\bget rid of acne forever\b/i, /\breplaces? (a|your) dermatologist\b/i, /\bclinically proven\b/i],

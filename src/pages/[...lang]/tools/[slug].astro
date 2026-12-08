@@ -3,6 +3,8 @@ import { render } from 'astro:content';
 import Article from '../../../layouts/Article.astro';
 import Comedogenic from '../../../tools/comedogenic/Checker.astro';
 import Fungal from '../../../tools/fungal/Checker.astro';
+import Mix from '../../../tools/mix/Checker.astro';
+import MixTable from '../../../tools/mix/Table.astro';
 import ComedogenicTable from '../../../tools/comedogenic/Table.astro';
 import { localPath } from '../../../consts';
 import { t } from '../../../lib/i18n';
@@ -31,6 +33,8 @@ const related = d.related
   sources={d.sources} faq={d.faq} related={related} disclaimer={t(lang, 'c.tool.disclaimer')}>
   {d.tool === 'comedogenic' && <Comedogenic slot="tool" lang={lang} />}
   {d.tool === 'fungal' && <Fungal slot="tool" lang={lang} />}
+  {d.tool === 'mix' && <Mix slot="tool" lang={lang} />}
   <Content />
   {d.tool === 'comedogenic' && <ComedogenicTable lang={lang} />}
+  {d.tool === 'mix' && <MixTable lang={lang} />}
 </Article>

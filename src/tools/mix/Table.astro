@@ -1,0 +1,19 @@
+---
+import type { Lang } from '../../consts';
+import { RULES } from './rules';
+import { STRINGS } from './strings';
+interface Props { lang: Lang }
+const s = STRINGS[Astro.props.lang];
+const CLS = { split: 'rate-mid', care: 'rate-low', ok: 'rate-ok', nodata: '' } as const;
+const ORDER = ['split', 'care', 'ok', 'nodata'];
+const names = (ids: readonly string[]) => ids.map((id) => s['a_' + id]).join(', ');
+const rows = RULES.filter((r) => r.id !== 'base').sort((a, b) => ORDER.indexOf(a.level) - ORDER.indexOf(b.level));
+---
+<h2 id="list">{s.tableH}</h2>
+<p>{s.tableP}</p>
+<table class="ing-table mix-table">
+  <thead><tr><th>{s.thPair}</th><th>{s.thWhy}</th><th>{s.thVerdict}</th></tr></thead>
+  <tbody>
+    {rows.map((r) => <tr><td><strong>{names(r.a)}</strong> + <strong>{names(r.b)}</strong></td><td>{s['p_' + r.id]} <em>{s['e_' + r.proof]}</em></td><td><span class={'rate ' + CLS[r.level]}>{s[r.level]}</span></td></tr>)}
+  </tbody>
+</table>

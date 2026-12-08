@@ -48,7 +48,7 @@ faq:
     a: "Polysorbates feed some Malassezia species in the lab but not the ones most often linked to folliculitis, so the evidence is mixed. For ferments such as galactomyces, we found no published study showing they feed the yeast."
   - q: "Do you store the ingredient lists I paste?"
     a: "No. The check runs entirely in your browser. The list you paste is never sent to our servers."
-related: [comedogenic-checker]
+related: [comedogenic-checker, mix-checker]
 ---
 
 ## What fungal acne is
