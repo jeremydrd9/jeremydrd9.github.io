@@ -1,0 +1,26 @@
+---
+import { localPath, type Lang } from '../consts';
+interface Props { id: string; lang: Lang; strings: Record<string, string>; example: string }
+const { id, lang, strings: s, example } = Astro.props;
+---
+<section class="tool" id={id} data-strings={JSON.stringify(s)} data-example={example}>
+  <form class="tool-box" novalidate>
+    <label for={id + '-inci'}>{s.label}</label>
+    <textarea id={id + '-inci'} rows="6" placeholder={s.placeholder} spellcheck="false" autocapitalize="off" autocomplete="off"></textarea>
+    <p class="tool-hint">{s.hint}</p>
+    <div class="tool-actions">
+      <button type="submit" class="btn btn-dark">{s.check}</button>
+      <button type="button" class="tool-link" data-act="example">{s.example}</button>
+      <button type="button" class="tool-link" data-act="clear" hidden>{s.clear}</button>
+    </div>
+  </form>
+  <div class="tool-out" aria-live="polite" hidden>
+    <div class="verdict"><h2 class="verdict-h"></h2><p class="verdict-p"></p><p class="verdict-cov"></p></div>
+    <div class="flags" hidden><h3>{s.flagged}</h3><ul></ul></div>
+    <details class="all-rows"><summary><span></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><ul></ul></details>
+    <div class="tool-cta">
+      <div><strong>{s.ctaH}</strong><p>{s.ctaP}</p></div>
+      <a class="btn btn-glow cta" href={localPath(lang, '/') + '#download'}>{s.ctaBtn}</a>
+    </div>
+  </div>
+</section>

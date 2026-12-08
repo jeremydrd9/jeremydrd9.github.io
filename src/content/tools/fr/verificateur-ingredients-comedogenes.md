@@ -34,7 +34,7 @@ faq:
     a: "Seuls quelques centaines d'ingrédients ont été testés pour leur comédogénicité, alors que les cosmétiques en utilisent des milliers. Un ingrédient sans note n'a simplement jamais été testé. Cela ne prouve ni qu'il est sûr, ni qu'il pose problème."
   - q: "Est-ce que vous enregistrez les listes que je colle ?"
     a: "Non. La vérification se fait entièrement dans ton navigateur. La liste que tu colles n'est jamais envoyée à nos serveurs."
-related: []
+related: [fungal-checker]
 ---
 
 ## Comment utiliser le vérificateur

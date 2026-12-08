@@ -34,7 +34,7 @@ faq:
     a: "Only a few hundred ingredients were ever tested for comedogenicity, and cosmetics use thousands. An ingredient without a rating was simply never tested. It is not proof that it is safe or unsafe."
   - q: "Do you store the ingredient lists I paste?"
     a: "No. The check runs entirely in your browser. The list you paste is never sent to our servers."
-related: []
+related: [fungal-checker]
 ---
 
 ## How to use the checker

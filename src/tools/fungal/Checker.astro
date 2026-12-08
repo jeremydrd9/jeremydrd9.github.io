@@ -1,0 +1,36 @@
+---
+import type { Lang } from '../../consts';
+import InciForm from '../InciForm.astro';
+import { EXAMPLE, STRINGS } from './strings';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+---
+<InciForm id="fungal" lang={lang} strings={STRINGS[lang]} example={EXAMPLE} />
+
+<script>
+  import { fill, mountInciTool, type Item } from '../ui';
+  import { check, type Hit } from './rules';
+
+  const CLS = { feed: 'rate-high', mixed: 'rate-mid', safe: 'rate-ok', untested: 'rate-low' } as const;
+  mountInciTool('fungal', 'fungal', (input, S) => {
+    const rows = check(input);
+    if (!rows.length) return null;
+    const of = (l: string) => rows.filter((r) => r.rule?.level === l);
+    const feed = of('feed'), mixed = of('mixed'), untested = of('untested');
+    const state = feed.length ? 'high' : mixed.length ? 'mid' : 'ok';
+    const item = (r: Hit): Item => r.rule
+      ? { name: r.raw, note: S['n_' + r.rule.id], badge: S[r.rule.level], cls: CLS[r.rule.level] }
+      : { name: r.raw, badge: S.none, cls: '' };
+    const tested = rows.filter((r) => r.rule && r.rule.level !== 'untested').length;
+    return {
+      state,
+      headline: state === 'high' ? fill(feed.length === 1 ? S.vFeed1 : S.vFeedN, { n: feed.length })
+        : state === 'mid' ? fill(mixed.length === 1 ? S.vMixed1 : S.vMixedN, { n: mixed.length }) : S.vOk,
+      sub: S[{ high: 'sFeed', mid: 'sMixed', ok: 'sOk' }[state]],
+      coverage: fill(S.coverage, { k: tested, t: rows.length }),
+      flagged: [...feed, ...mixed, ...untested].map(item),
+      all: rows.map(item), allLabel: fill(S.all, { t: rows.length }),
+      event: { ingredients: rows.length, feed: feed.length, mixed: mixed.length },
+    };
+  });
+</script>

@@ -14,6 +14,8 @@ npm run build    # contrôle qualité puis construction dans dist/
 - `src/content/guides/<langue>/<slug>.md` : guides. Modèle : `en/example-guide.md` (brouillon).
 - `src/content/tools/<langue>/<slug>.md` : texte d'un outil (FAQ, sources). Le composant interactif est dans `src/tools/<outil>/`, choisi par le champ `tool`.
 - `src/tools/comedogenic/` : vérificateur d'ingrédients comédogènes. `ingredients.ts` = la base (une note n'entre que si elle vient d'une étude publiée), `match.ts` = le rapprochement des noms INCI, `strings.ts` = textes de l'interface.
+- `src/tools/fungal/` : vérificateur « acné fongique » (Malassezia). `rules.ts` = règles par famille d'ingrédients, avec le niveau de preuve.
+- `src/tools/inci.ts`, `ui.ts`, `InciForm.astro` : socle commun des outils qui lisent une liste d'ingrédients.
 - `src/content/pages/<langue>/<slug>.md` : pages de confiance (méthodologie, à venir).
 - `src/layouts/Article.astro` : gabarit des guides (fil d'Ariane, FAQ, sources, données structurées, bloc app).
 - `scripts/check-content.mjs` : contrôle qualité, bloque le build en cas d'échec.

@@ -34,7 +34,7 @@ faq:
     a: "Nur einige hundert Inhaltsstoffe wurden je auf Komedogenität getestet, Kosmetik verwendet aber Tausende. Ein Inhaltsstoff ohne Bewertung wurde schlicht nie getestet. Das beweist weder, dass er unbedenklich ist, noch dass er Probleme macht."
   - q: "Speichert ihr die Listen, die ich einfüge?"
     a: "Nein. Die Prüfung läuft vollständig in deinem Browser. Die eingefügte Liste wird nie an unsere Server gesendet."
-related: []
+related: [fungal-checker]
 ---
 
 ## So benutzt du den Checker
