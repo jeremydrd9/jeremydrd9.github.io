@@ -1,5 +1,6 @@
 ---
-import { localPath, type Lang } from '../consts';
+import type { Lang } from '../consts';
+import AppCard from '../components/AppCard.astro';
 interface Props { id: string; lang: Lang; strings: Record<string, string>; example: string }
 const { id, lang, strings: s, example } = Astro.props;
 ---
@@ -15,12 +16,9 @@ const { id, lang, strings: s, example } = Astro.props;
     </div>
   </form>
   <div class="tool-out" aria-live="polite" hidden>
-    <div class="verdict"><h2 class="verdict-h"></h2><p class="verdict-p"></p><p class="verdict-cov"></p></div>
+    <div class="verdict"><h2 class="verdict-h"></h2><p class="verdict-p"></p><p class="verdict-cov"></p><div class="verdict-pills"></div></div>
     <div class="flags" hidden><h3>{s.flagged}</h3><ul></ul></div>
     <details class="all-rows"><summary><span></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><ul></ul></details>
-    <div class="tool-cta">
-      <div><strong>{s.ctaH}</strong><p>{s.ctaP}</p></div>
-      <a class="btn btn-glow cta" href={localPath(lang, '/') + '#download'}>{s.ctaBtn}</a>
-    </div>
+    <AppCard lang={lang} title={s.ctaH} text={s.ctaP} />
   </div>
 </section>

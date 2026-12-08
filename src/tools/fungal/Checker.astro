@@ -30,6 +30,11 @@ const { lang } = Astro.props;
       coverage: fill(S.coverage, { k: tested, t: rows.length }),
       flagged: [...feed, ...mixed, ...untested].map(item),
       all: rows.map(item), allLabel: fill(S.all, { t: rows.length }),
+      pills: [
+        { n: feed.length, label: S.feed, cls: 'rate-high' }, { n: mixed.length, label: S.mixed, cls: 'rate-mid' },
+        { n: untested.length, label: S.untested, cls: 'rate-low' }, { n: of('safe').length, label: S.safe, cls: 'rate-ok' },
+        { n: rows.filter((r) => !r.rule).length, label: S.none, cls: '' },
+      ],
       event: { ingredients: rows.length, feed: feed.length, mixed: mixed.length },
     };
   });

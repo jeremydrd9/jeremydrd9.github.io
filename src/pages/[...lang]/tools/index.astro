@@ -15,6 +15,12 @@ export async function getStaticPaths() {
   }));
 }
 const { lang, langs, tools } = Astro.props as { lang: Lang; langs: Lang[]; tools: any[] };
+const svg = (d: string) => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
+const ICONS: Record<string, string> = {
+  comedogenic: svg('<circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.3-4.3"/><circle cx="11" cy="11" r="1.6" fill="currentColor"/>'),
+  fungal: svg('<path d="M4 12a8 8 0 0 1 16 0z"/><path d="M10 12v6a2 2 0 0 0 4 0v-6"/><path d="M9 8.5h.01M14 7h.01"/>'),
+  mix: svg('<path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 1.8 3h10.4a2 2 0 0 0 1.8-3l-5-9V3"/><path d="M7.5 15h9"/>'),
+};
 const alternates = Object.fromEntries(langs.map((l) => [l, localPath(l, '/tools/')]));
 ---
 <Base lang={lang} title={t(lang, 'c.tools.title')} description={t(lang, 'c.tools.lead')} path={localPath(lang, '/tools/')} alternates={alternates}>
@@ -23,8 +29,13 @@ const alternates = Object.fromEntries(langs.map((l) => [l, localPath(l, '/tools/
     <h1>{t(lang, 'c.tools.h1')}</h1>
     <p class="lead">{t(lang, 'c.tools.lead')}</p>
   </div></header>
-  <div class="cards">
-    {tools.map((x) => <a href={entryUrl('tools', x)}><h2>{x.data.h1 ?? x.data.title}</h2><p>{x.data.card}</p></a>)}
+  <div class="cards cards-3">
+    {tools.map((x) => <a class="tcard" href={entryUrl('tools', x)}>
+      <span class="tcard-ic" set:html={ICONS[x.data.tool]} />
+      <span class="tcard-tag">{t(lang, 'c.tools.free')}</span>
+      <h2>{x.data.h1 ?? x.data.title}</h2><p>{x.data.card}</p>
+      <span class="tcard-go">{t(lang, 'c.tools.open')}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+    </a>)}
   </div>
   <AppCta lang={lang} />
 </Base>

@@ -1,5 +1,6 @@
 ---
-import { localPath, type Lang } from '../../consts';
+import type { Lang } from '../../consts';
+import AppCard from '../../components/AppCard.astro';
 import { ACTIVES, EXAMPLE } from './rules';
 import { STRINGS } from './strings';
 interface Props { lang: Lang }
@@ -19,16 +20,14 @@ const s = STRINGS[lang];
     </div>
   </form>
   <div class="tool-out" aria-live="polite" hidden>
-    <div class="verdict"><h2 class="verdict-h"></h2><p class="verdict-p"></p></div>
+    <div class="verdict"><h2 class="verdict-h"></h2><p class="verdict-p"></p><div class="verdict-pills"></div></div>
     <div class="flags"><h3>{s.pairs}</h3><ul></ul></div>
-    <div class="tool-cta">
-      <div><strong>{s.ctaH}</strong><p>{s.ctaP}</p></div>
-      <a class="btn btn-glow cta" href={localPath(lang, '/') + '#download'}>{s.ctaBtn}</a>
-    </div>
+    <AppCard lang={lang} title={s.ctaH} text={s.ctaP} />
   </div>
 </section>
 
 <script>
+  import { pillEls } from '../ui';
   import { check, worst, type Id } from './rules';
 
   const CLS = { split: 'rate-mid', care: 'rate-low', ok: 'rate-ok', nodata: '' } as const;
@@ -49,6 +48,7 @@ const s = STRINGS[lang];
     out.dataset.state = { split: 'mid', care: 'mid', ok: 'ok', nodata: 'none' }[top];
     root.querySelector('.verdict-h')!.textContent = S['v_' + top];
     root.querySelector('.verdict-p')!.textContent = S['s_' + top];
+    root.querySelector('.verdict-pills')!.replaceChildren(...pillEls((['split', 'care', 'ok', 'nodata'] as const).map((l) => ({ n: rows.filter((r) => r.level === l).length, label: S[l], cls: CLS[l] }))));
     out.querySelector('ul')!.replaceChildren(...rows.map((r) => {
       const li = el('li', 'ing'), main = el('div', 'ing-main');
       main.append(el('strong', '', S['a_' + r.x] + ' + ' + S['a_' + r.y]));

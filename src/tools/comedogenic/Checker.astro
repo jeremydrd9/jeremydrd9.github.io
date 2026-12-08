@@ -34,6 +34,11 @@ const { lang } = Astro.props;
       coverage: known.length ? fill(S.coverage, { k: known.length, t: rows.length }) : undefined,
       flagged: [...high, ...mid].sort((a, b) => b.ing!.r - a.ing!.r || a.pos - b.pos).map((r) => item(r, true)),
       all: rows.map((r) => item(r, false)), allLabel: fill(S.all, { t: rows.length }),
+      pills: [
+        { n: high.length, label: S.high, cls: 'rate-high' }, { n: mid.length, label: S.mid, cls: 'rate-mid' },
+        { n: known.filter((r) => r.ing!.r === 2).length, label: S.low, cls: 'rate-low' }, { n: known.filter((r) => r.ing!.r <= 1).length, label: S.ok, cls: 'rate-ok' },
+        { n: rows.length - known.length, label: S.unknown, cls: '' },
+      ],
       event: { ingredients: rows.length, known: known.length, high: high.length, mid: mid.length },
     };
   });
