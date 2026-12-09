@@ -84,7 +84,7 @@ faq:
   - q: "Faut-il arrêter un produit qui donne des boutons ?"
     a: "Arrête si tu as des brûlures, un gonflement, une éruption ou de fortes démangeaisons : ce sont des signes d'irritation ou d'allergie, pas d'un traitement qui agit. Avec un rétinoïde prescrit et seulement quelques boutons en plus, les notices conseillent de continuer et de prévenir ton médecin si ça devient sévère."
   - q: "Comment savoir si un produit me donne des boutons ?"
-    a: "Change un seul produit à la fois et laisse-lui plusieurs semaines. Les dermatologues conseillent d'utiliser un produit anti-acné 6 à 8 semaines avant de le juger. Une photo par semaine sous la même lumière montre la tendance bien mieux que la mémoire."
+    a: "Change un seul produit à la fois et laisse-lui plusieurs semaines. Les dermatologues conseillent d'utiliser un produit anti-acné 6 à 8 semaines avant de le juger. Regarder ta peau à intervalles réguliers, sous la même lumière, montre la tendance bien mieux que la mémoire."
 related: []
 ---
 
@@ -141,7 +141,7 @@ Aucune étude ne donne de chiffre, et les « 4 à 6 semaines » qu'on lit partou
 
 La limite utile, c'est **12 semaines**. Si ta peau ne va pas mieux à ce moment-là, les notices elles-mêmes disent de retourner voir un médecin.
 
-> **La mémoire juge mal la peau.** Une photo par semaine sous la même lumière montre si tu t'améliores doucement ou pas. AcneTrack garde ces photos et te permet d'en comparer deux côte à côte : la question des 12 semaines devient facile à trancher.
+> **La mémoire juge mal la peau.** Scanner ton visage à intervalles réguliers montre si tu t'améliores doucement ou pas. AcneTrack garde tes scans et te permet de comparer avant et après : la question des 12 semaines devient facile à trancher.
 
 ## Purge ou autre chose : comment savoir
 

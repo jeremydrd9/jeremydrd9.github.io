@@ -84,7 +84,7 @@ faq:
   - q: "Soll ich ein Produkt absetzen, von dem ich Pickel bekomme?"
     a: "Setz es ab bei Brennen, Schwellung, Ausschlag oder starkem Juckreiz: Das sind Zeichen von Reizung oder Allergie, nicht von einer wirkenden Behandlung. Bei einem verschriebenen Retinoid und nur ein paar Pickeln mehr raten die Fachinformationen, weiterzumachen und Bescheid zu sagen, wenn es stark wird."
   - q: "Woran erkenne ich, ob ein Produkt Pickel auslöst?"
-    a: "Ändere immer nur ein Produkt und gib ihm mehrere Wochen. Hautärzte raten, ein Aknemittel 6 bis 8 Wochen zu verwenden, bevor man es beurteilt. Ein Foto pro Woche im gleichen Licht zeigt den Verlauf viel besser als das Gedächtnis."
+    a: "Ändere immer nur ein Produkt und gib ihm mehrere Wochen. Hautärzte raten, ein Aknemittel 6 bis 8 Wochen zu verwenden, bevor man es beurteilt. Die Haut in regelmäßigen Abständen im gleichen Licht anzusehen zeigt den Verlauf viel besser als das Gedächtnis."
 related: []
 ---
 
@@ -141,7 +141,7 @@ Keine Studie nennt eine Zahl, und für die überall genannten „4 bis 6 Wochen�
 
 Die nützliche Grenze sind **12 Wochen**. Ist deine Haut dann nicht besser, raten die Fachinformationen selbst zum Arztbesuch.
 
-> **Das Gedächtnis beurteilt Haut schlecht.** Ein Foto pro Woche im gleichen Licht zeigt, ob es langsam besser wird oder nicht. AcneTrack speichert diese Fotos und lässt dich zwei davon nebeneinander vergleichen. So lässt sich die 12-Wochen-Frage leicht beantworten.
+> **Das Gedächtnis beurteilt Haut schlecht.** Wenn du dein Gesicht in regelmäßigen Abständen scannst, siehst du, ob es langsam besser wird oder nicht. AcneTrack speichert deine Scans und lässt dich Vorher und Nachher vergleichen. So lässt sich die 12-Wochen-Frage leicht beantworten.
 
 ## Purging oder etwas anderes: So erkennst du es
 

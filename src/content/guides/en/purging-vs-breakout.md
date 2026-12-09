@@ -84,7 +84,7 @@ faq:
   - q: "Should I stop a product that makes me break out?"
     a: "Stop if you get burning, swelling, a rash or strong itching: those are signs of irritation or allergy, not of acne treatment working. With a prescribed retinoid and only a few more spots, the labels advise continuing and telling your prescriber if it becomes severe."
   - q: "How do I know if a product is breaking me out?"
-    a: "Change one product at a time and give it several weeks. Dermatologists advise using an acne product for 6 to 8 weeks before judging it. Weekly photos in the same light make the trend much easier to see than memory does."
+    a: "Change one product at a time and give it several weeks. Dermatologists advise using an acne product for 6 to 8 weeks before judging it. Checking your skin at regular intervals, in the same light, makes the trend much easier to see than memory does."
 related: []
 ---
 
@@ -141,7 +141,7 @@ No study gives a number, and the "4 to 6 weeks" you read everywhere has no sourc
 
 The useful limit is **12 weeks**. If your skin is not better by then, the labels themselves say to go back to a doctor.
 
-> **Memory is a bad judge of skin.** A weekly photo in the same light shows whether you are slowly improving or not. AcneTrack keeps those photos and lets you compare two of them side by side, which makes the 12-week question easy to answer.
+> **Memory is a bad judge of skin.** Scanning your face at regular intervals shows whether you are slowly improving or not. AcneTrack keeps your scans and lets you compare before and after, which makes the 12-week question easy to answer.
 
 ## Purging or something else: how to tell
 
