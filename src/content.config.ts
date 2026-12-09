@@ -19,6 +19,8 @@ const guides = defineCollection({
   schema: z.object({
     ...base,
     lead: z.string(),
+    /* « En bref » : 3 à 6 phrases autonomes, affichées en tête d'article et reprises dans les données structurées. */
+    summary: z.array(z.string().max(220)).min(3).max(6).optional(),
     cluster: z.string().optional(),
     reviewer: z.object({ name: z.string(), credentials: z.string(), url: z.string().url().optional() }).optional(),
     sources: z.array(z.object({ title: z.string(), publisher: z.string(), url: z.string().url() })).min(2),

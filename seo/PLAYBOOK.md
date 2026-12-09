@@ -14,6 +14,33 @@ Jérémy a demandé que tout tourne sans lui (9 déc 2026) : tu publies sans att
 6. **Rien d'autre que le site.** Ne touche pas à l'app, à Pushrank, à la Search Console, aux réglages GitHub. Ne publie rien ailleurs.
 7. **En cas de doute sérieux** (source contradictoire, sujet sensible comme grossesse, médicament sur ordonnance, mineurs), écris le guide en `draft: true`, note pourquoi dans `seo/LOG.md`, et passe au sujet suivant.
 
+## Normes de rédaction (SEO et moteurs IA)
+
+Demande de Jérémy du 9 déc 2026 : chaque article suit les meilleures pratiques connues pour Google et pour les assistants IA (ChatGPT, Perplexity, Claude, Gemini, aperçus IA de Google). Ces assistants reprennent les passages courts, autonomes et sourcés. On écrit donc pour qu'un paragraphe isolé ait du sens tout seul.
+
+**En tête de page**
+- `summary` (obligatoire, vérifié par le contrôle) : 3 à 6 phrases, chacune compréhensible seule, avec le sujet nommé en toutes lettres et un fait précis. C'est le bloc « En bref », repris dans les données structurées.
+- `lead` : la réponse en 1 à 2 phrases, 40 à 60 mots au total avec le premier paragraphe, contenant la question telle qu'elle est tapée.
+- Titre de 65 caractères au plus, avec la recherche principale au début. Description de 140 à 160 caractères qui donne déjà un élément de réponse.
+
+**Corps**
+- Longueur selon le sujet, sans remplissage : 1 200 à 2 000 mots pour un guide (minimum technique 900). La longueur n'est pas un critère en soi ; ce qui compte est de couvrir toutes les sous-questions que les suggestions font apparaître.
+- 5 à 8 intertitres de niveau 2, formulés comme les recherches réelles (souvent des questions). Le sommaire est généré à partir d'eux.
+- Chaque section commence par sa réponse en 1 à 2 phrases, puis détaille. Jamais de section qui démarre par du contexte.
+- Au moins un tableau comparatif et une liste à puces. Les chiffres portent leur unité et leur origine dans la phrase (« dans une étude sur 244 patients »), pas seulement en bas de page.
+- Nomme les choses toujours de la même façon dans un article (un actif, une maladie, un produit) et définis chaque terme technique à sa première apparition.
+- Une information que les autres pages n'ont pas : ce que les études ne montrent pas, un chiffre recalculé depuis nos bases, une notice lue. Sans cela, le guide n'apporte rien et ne mérite pas d'être publié.
+- Paragraphes de 2 à 4 phrases. Pas de phrase d'introduction creuse, pas de conclusion qui répète.
+
+**Fin de page**
+- FAQ de 5 à 7 questions réelles, réponses de 2 à 4 phrases qui tiennent seules (elles alimentent les données structurées).
+- 8 à 20 sources, titres exacts, organismes officiels et revues uniquement.
+- Au moins 4 liens internes dans le texte, avec une ancre qui décrit la page visée.
+
+**Fraîcheur**
+- `updated` change uniquement quand le contenu change vraiment.
+- Le fichier `/llms.txt` et le sitemap se régénèrent seuls à chaque construction.
+
 ## Écrire un guide
 
 1. Prends le premier sujet `todo` de `seo/backlog.json`. Passe-le à `doing`.
@@ -27,7 +54,7 @@ Jérémy a demandé que tout tourne sans lui (9 déc 2026) : tu publies sans att
    - une section « ce que personne n'a montré » quand c'est le cas : c'est notre différence ;
    - quoi faire concrètement, puis quand consulter ;
    - FAQ de 5 à 7 questions tirées des suggestions ;
-   - 1 000 à 1 800 mots, au moins 4 liens internes vers les outils, les pages `/ingredients/`, `/mix/` et les autres guides.
+   - le reste suit la section « Normes de rédaction » ci-dessus (bloc `summary`, longueur, sections qui commencent par leur réponse, liens internes).
 5. **L'app, à trois endroits**, en encadré (`> **Phrase d'accroche.** Texte.`), chaque fois rattachée au problème que le lecteur vient de lire. Fonctions réelles à citer, et seulement celles-là : scan du visage et questionnaire qui donnent les causes probables et un plan ; routine du matin et du soir ; scanner de produits ; scanner d'aliments ; photos d'évolution à comparer deux par deux ; journal de peau quotidien ; coach IA. Le premier encadré contient un lien vers `/#download` (`/fr/#download`, `/de/#download`).
 6. **Fichiers.** Un fichier par langue dans `src/content/guides/<langue>/<slug>.md`, même `key` dans les trois. Slug dans la langue, calqué sur la recherche. Titre de 65 caractères au plus, description de 70 à 165. Les titres des sources sont les titres exacts.
 7. **Publier.** `npm run build`, puis `git add -A ':!.DS_Store'`, commit en anglais (`feat: guide, <sujet> (EN/FR/DE)`, terminé par la ligne `Co-Authored-By: Claude <noreply@anthropic.com>`), `git push origin main`. Attends la fin du déploiement (`gh run watch`) et vérifie que les adresses répondent 200.

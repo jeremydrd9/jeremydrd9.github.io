@@ -3,6 +3,13 @@ title: "Purging oder Unreinheiten? So erkennst du den Unterschied"
 h1: "Purging oder Unreinheiten: So erkennst du den Unterschied"
 description: "Purging oder Erstverschlimmerung? Was Fachinformationen und Studien wirklich sagen, welche Produkte es auslösen können und wie lange es dauert."
 lead: "„Purging“ ist kein medizinischer Begriff, und für die meisten Produkte ist nicht belegt, dass es das gibt. Hier steht, was Fachinformationen und Studien wirklich sagen und wie du herausfindest, was deine Haut gerade tut."
+summary:
+  - "„Purging“ ist kein medizinischer Begriff: Keine Studie definiert es."
+  - "Nur die Fachinformationen von Tretinoin, Adapalen und Isotretinoin warnen, dass Akne in den ersten Wochen schlechter aussehen kann."
+  - "Es gibt keinen veröffentlichten Beleg, dass Niacinamid, Vitamin C oder Peeling-Säuren Akne anfangs verschlimmern."
+  - "Nachauswertungen klinischer Studien fanden bei Retinoiden auf der Haut kaum oder gar keinen echten Schub."
+  - "Brennen, Schwellung, Ausschlag oder starker Juckreiz sprechen für Reizung oder Allergie: Setz das Produkt ab."
+  - "Ist deine Haut nach 12 Wochen nicht besser, raten die Fachinformationen zum Arztbesuch."
 key: purging-vs-breakout
 cluster: starting-a-treatment
 published: 2026-12-09

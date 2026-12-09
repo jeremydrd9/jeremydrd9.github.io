@@ -13,10 +13,12 @@ interface Props {
   faq?: { q: string; a: string }[];
   related?: { title: string; url: string }[];
   /** guide : article. tool : outil interactif (slot « tool » au-dessus du texte). page : page de confiance, sans encart médical ni bloc app. */
+  /** « En bref » en tête d'article et sommaire des intertitres (guides). */
+  summary?: string[]; toc?: { slug: string; text: string }[];
   kind?: 'guide' | 'tool' | 'page';
   disclaimer?: string;
 }
-const { lang, path, alternates, title, description, h1, lead, published, updated, crumbs, reviewer, sources = [], faq = [], related = [], kind = 'guide', disclaimer } = Astro.props;
+const { lang, path, alternates, title, description, h1, lead, published, updated, crumbs, reviewer, sources = [], faq = [], related = [], kind = 'guide', disclaimer, summary = [], toc = [] } = Astro.props;
 const guide = kind !== 'page';
 const url = SITE + path;
 const date = new Intl.DateTimeFormat(lang, { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' }).format(updated);
@@ -30,6 +32,7 @@ const jsonLd: object[] = [
     mainEntityOfPage: url, datePublished: published.toISOString().slice(0, 10), dateModified: updated.toISOString().slice(0, 10),
     author: org, publisher: org,
     ...(reviewer ? { reviewedBy: { '@type': 'Person', name: reviewer.name, description: reviewer.credentials, ...(reviewer.url ? { url: reviewer.url } : {}) } } : {}),
+    ...(summary.length ? { abstract: summary.join(' ') } : {}),
     ...(sources.length ? { citation: sources.map((s) => s.url) } : {}) },
 ];
 if (faq.length) jsonLd.push({ '@context': 'https://schema.org', '@type': 'FAQPage',
@@ -50,6 +53,14 @@ if (faq.length) jsonLd.push({ '@context': 'https://schema.org', '@type': 'FAQPag
   </header>
   <slot name="tool" />
   <article class="article">
+    {summary.length > 0 && <aside class="tldr">
+      <p class="tldr-h">{t(lang, 'c.summary')}</p>
+      <ul>{summary.map((x) => <li>{x}</li>)}</ul>
+    </aside>}
+    {toc.length > 2 && <nav class="toc" aria-label={t(lang, 'c.toc')}>
+      <p class="toc-h">{t(lang, 'c.toc')}</p>
+      <ol>{toc.map((h) => <li><a href={'#' + h.slug}>{h.text}</a></li>)}{faq.length > 0 && <li><a href="#faq">{t(lang, 'c.faq')}</a></li>}</ol>
+    </nav>}
     <slot />
     {faq.length > 0 && <>
       <h2 id="faq">{t(lang, 'c.faq')}</h2>

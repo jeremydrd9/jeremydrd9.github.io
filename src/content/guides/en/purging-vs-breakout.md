@@ -3,6 +3,13 @@ title: "Skin Purging vs Breakout: How to Tell the Difference"
 h1: "Skin purging vs breakout: how to tell the difference"
 description: "Is your skin purging or breaking out? What product labels and studies really say, which products can cause it, how long it lasts and when to stop."
 lead: "Purging is not a medical term, and for most products there is no evidence it exists. Here is what the labels and studies really say, and how to work out what your skin is doing."
+summary:
+  - "\"Purging\" is not a medical term: no study defines it."
+  - "Only tretinoin, adapalene and isotretinoin labels warn that acne can look worse in the first weeks."
+  - "There is no published evidence that niacinamide, vitamin C or exfoliating acids make acne worse at first."
+  - "Re-analyses of clinical trials found little or no real flare with retinoids applied to the skin."
+  - "Burning, swelling, a rash or strong itching point to irritation or allergy: stop the product."
+  - "If your skin is not better after 12 weeks, product labels say to see a doctor."
 key: purging-vs-breakout
 cluster: starting-a-treatment
 published: 2026-12-09

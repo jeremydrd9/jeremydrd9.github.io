@@ -16,7 +16,7 @@ const BANNED = {
   de: [/\bheilt akne\b/i, /\bgarantiert\b/i, /\bwunder(mittel)?\b/i, /\bersetzt (den|die|einen|eine) haut[aä]rzt/i, /\bklinisch bewiesen\b/i],
 };
 // Un outil vaut par l'outil lui-même, la FAQ et ses données : son texte peut être plus court qu'un guide.
-const MIN_WORDS = { guides: 600, tools: 400 }, MIN_INTERNAL_LINKS = 2;
+const MIN_WORDS = { guides: 900, tools: 400 }, MIN_INTERNAL_LINKS = 2;
 
 const errors = [];
 const files = (dir) => fs.existsSync(dir) ? fs.readdirSync(dir, { withFileTypes: true }).flatMap((e) => e.isDirectory() ? files(path.join(dir, e.name)) : e.name.endsWith('.md') ? [path.join(dir, e.name)] : []) : [];
@@ -45,6 +45,7 @@ for (const file of files(ROOT)) {
   const internal = [...body.matchAll(/\]\((\/[^)]*)\)/g)].length;
   if (internal < MIN_INTERNAL_LINKS) fail(`liens internes : ${internal} (minimum ${MIN_INTERNAL_LINKS})`);
   if (!/^faq:\s*\n\s+- q:/m.test(front)) fail('FAQ manquante');
+  if (collection === 'guides' && !/^summary:\s*\n\s+- /m.test(front)) fail('« En bref » manquant (champ summary, 3 à 6 phrases)');
 }
 
 if (errors.length) { console.error('Contrôle qualité : ' + errors.length + ' problème(s)\n' + errors.map((e) => '  ✗ ' + e).join('\n')); process.exit(1); }

@@ -160,3 +160,16 @@
 .article .poplinks a { display: inline-block; padding: 8px 14px; border: 1px solid var(--fg-10); border-radius: 999px; background: var(--card); font-size: 14.5px; font-weight: 600; text-decoration: none; }
 .article .poplinks a:hover { border-color: var(--peach-deep); }
 .article .cmp-table { display: table; }
+
+/* En bref et sommaire des guides */
+.tldr { margin: 0 0 20px; padding: 20px 22px; background: var(--peach-soft); border-radius: 22px; }
+.article .tldr-h, .article .toc-h { margin: 0 0 10px; font-size: 12px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: #B55A14; }
+.article .tldr ul { margin: 0; padding-left: 20px; }
+.article .tldr li { margin: 0 0 6px; font-size: 15.5px; line-height: 1.5; color: var(--fg); }
+.article .tldr li:last-child { margin-bottom: 0; }
+.toc { margin: 0 0 8px; padding: 18px 22px; background: var(--card); border: 1px solid var(--fg-6); border-radius: 22px; }
+.article .toc-h { color: var(--fg-55); }
+.article .toc ol { margin: 0; padding-left: 20px; }
+.article .toc li { margin: 0 0 4px; font-size: 15px; }
+.article .toc a { font-weight: 500; text-decoration: none; }
+.article .toc a:hover { text-decoration: underline; }

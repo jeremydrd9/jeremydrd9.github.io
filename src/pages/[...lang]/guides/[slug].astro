@@ -15,7 +15,8 @@ export async function getStaticPaths() {
 const { entry, all } = Astro.props;
 const lang = entryLang(entry);
 const d = entry.data;
-const { Content } = await render(entry);
+const { Content, headings } = await render(entry);
+const toc = headings.filter((h) => h.depth === 2).map((h) => ({ slug: h.slug, text: h.text }));
 const related = d.related
   .map((key) => all.find((g) => g.data.key === key && entryLang(g) === lang))
   .filter((g) => !!g)
@@ -24,6 +25,6 @@ const related = d.related
 <Article lang={lang} path={entryUrl('guides', entry)} alternates={alternatesOf('guides', all, d.key)}
   title={d.title} description={d.description} h1={d.h1 ?? d.title} lead={d.lead} published={d.published} updated={d.updated}
   crumbs={[{ name: t(lang, 'c.guides'), url: localPath(lang, '/guides/') }]}
-  reviewer={d.reviewer} sources={d.sources} faq={d.faq} related={related}>
+  reviewer={d.reviewer} sources={d.sources} faq={d.faq} related={related} summary={d.summary} toc={toc}>
   <Content />
 </Article>

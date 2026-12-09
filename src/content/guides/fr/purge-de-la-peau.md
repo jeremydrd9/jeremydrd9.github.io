@@ -3,6 +3,13 @@ title: "Purge de la peau ou vraie poussée : comment savoir"
 h1: "Purge de la peau ou vraie poussée : comment faire la différence"
 description: "Ta peau purge ou elle réagit mal ? Ce que disent vraiment les notices et les études, quels produits peuvent la provoquer, combien de temps ça dure."
 lead: "« Purge » n'est pas un terme médical, et pour la plupart des produits, rien ne prouve qu'elle existe. Voici ce que disent vraiment les notices et les études, et comment comprendre ce que fait ta peau."
+summary:
+  - "« Purge » n'est pas un terme médical : aucune étude ne la définit."
+  - "Seules les notices de la trétinoïne, de l'adapalène et de l'isotrétinoïne préviennent que l'acné peut sembler s'aggraver les premières semaines."
+  - "Aucune preuve publiée que la niacinamide, la vitamine C ou les acides exfoliants aggravent l'acné au début."
+  - "La relecture des essais cliniques n'a trouvé que peu ou pas de vraie poussée avec les rétinoïdes appliqués sur la peau."
+  - "Brûlures, gonflement, éruption ou fortes démangeaisons : c'est une irritation ou une allergie, arrête le produit."
+  - "Si ta peau ne va pas mieux après 12 semaines, les notices disent de consulter un médecin."
 key: purging-vs-breakout
 cluster: starting-a-treatment
 published: 2026-12-09
