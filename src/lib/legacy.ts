@@ -142,6 +142,15 @@ export function renderLegacy(name: string, lang: Lang, extras?: FooterExtras): s
   if (alternates[0]) alternates[0].replaceWith(tags);
   else if (tags) head.querySelector('link[rel="canonical"]')?.insertAdjacentHTML('afterend', '\n  ' + tags);
 
+  // Fil d'Ariane en données structurées pour les pages autres que l'accueil
+  if (name !== 'index') {
+    const pageName = head.querySelector('title')!.text.split(' | ')[0].trim();
+    const crumbs = { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'AcneTrack', item: SITE + legacyUrl('index', lang) },
+      { '@type': 'ListItem', position: 2, name: pageName, item: url }] };
+    head.insertAdjacentHTML('beforeend', `<script type="application/ld+json">${JSON.stringify(crumbs)}</script>\n`);
+  }
+
   // Données structurées : l'URL et la langue suivent la page ; la FAQ est relue dans le HTML traduit
   for (const s of head.querySelectorAll('script[type="application/ld+json"]')) {
     try {

@@ -1,7 +1,7 @@
 ---
 import Base from '../../../layouts/Base.astro';
 import AppCta from '../../../components/AppCta.astro';
-import { LANGS, localPath, type Lang } from '../../../consts';
+import { LANGS, SITE, localPath, type Lang } from '../../../consts';
 import { t } from '../../../lib/i18n';
 import { entryLang, entryUrl, published } from '../../../lib/content';
 
@@ -22,8 +22,16 @@ const ICONS: Record<string, string> = {
   mix: svg('<path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 1.8 3h10.4a2 2 0 0 0 1.8-3l-5-9V3"/><path d="M7.5 15h9"/>'),
 };
 const alternates = Object.fromEntries(langs.map((l) => [l, localPath(l, '/tools/')]));
+const list = tools as any[];
+const jsonLd = [
+  { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+    { '@type': 'ListItem', position: 1, name: t(lang, 'c.home'), item: SITE + localPath(lang, '/') },
+    { '@type': 'ListItem', position: 2, name: t(lang, 'c.tools'), item: SITE + localPath(lang, '/tools/') }] },
+  { '@context': 'https://schema.org', '@type': 'CollectionPage', name: t(lang, 'c.tools.h1'), description: t(lang, 'c.tools.desc'), url: SITE + localPath(lang, '/tools/'), inLanguage: lang,
+    mainEntity: { '@type': 'ItemList', itemListElement: list.map((x, i) => ({ '@type': 'ListItem', position: i + 1, name: x.data.h1 ?? x.data.title, url: SITE + entryUrl('tools', x) })) } },
+];
 ---
-<Base lang={lang} title={t(lang, 'c.tools.title')} description={t(lang, 'c.tools.lead')} path={localPath(lang, '/tools/')} alternates={alternates}>
+<Base lang={lang} title={t(lang, 'c.tools.title')} description={t(lang, 'c.tools.desc')} jsonLd={jsonLd} path={localPath(lang, '/tools/')} alternates={alternates}>
   <header class="phead"><div class="wrap">
     <span class="eyebrow">{t(lang, 'c.tools')}</span>
     <h1>{t(lang, 'c.tools.h1')}</h1>

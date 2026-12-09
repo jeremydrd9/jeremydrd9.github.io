@@ -1,7 +1,7 @@
 ---
 import Base from '../../../layouts/Base.astro';
 import AppCta from '../../../components/AppCta.astro';
-import { LANGS, localPath, type Lang } from '../../../consts';
+import { LANGS, SITE, localPath, type Lang } from '../../../consts';
 import { t } from '../../../lib/i18n';
 import { entryLang, entryUrl, published } from '../../../lib/content';
 
@@ -16,8 +16,16 @@ export async function getStaticPaths() {
 }
 const { lang, langs, guides } = Astro.props as { lang: Lang; langs: Lang[]; guides: any[] };
 const alternates = Object.fromEntries(langs.map((l) => [l, localPath(l, '/guides/')]));
+const list = guides as any[];
+const jsonLd = [
+  { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+    { '@type': 'ListItem', position: 1, name: t(lang, 'c.home'), item: SITE + localPath(lang, '/') },
+    { '@type': 'ListItem', position: 2, name: t(lang, 'c.guides'), item: SITE + localPath(lang, '/guides/') }] },
+  { '@context': 'https://schema.org', '@type': 'CollectionPage', name: t(lang, 'c.guides.h1'), description: t(lang, 'c.guides.desc'), url: SITE + localPath(lang, '/guides/'), inLanguage: lang,
+    mainEntity: { '@type': 'ItemList', itemListElement: list.map((x, i) => ({ '@type': 'ListItem', position: i + 1, name: x.data.h1 ?? x.data.title, url: SITE + entryUrl('guides', x) })) } },
+];
 ---
-<Base lang={lang} title={t(lang, 'c.guides.title')} description={t(lang, 'c.guides.lead')} path={localPath(lang, '/guides/')} alternates={alternates}>
+<Base lang={lang} title={t(lang, 'c.guides.title')} description={t(lang, 'c.guides.desc')} jsonLd={jsonLd} path={localPath(lang, '/guides/')} alternates={alternates}>
   <header class="phead"><div class="wrap">
     <span class="eyebrow">{t(lang, 'c.guides')}</span>
     <h1>{t(lang, 'c.guides.h1')}</h1>
