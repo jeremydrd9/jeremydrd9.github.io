@@ -44,11 +44,11 @@
       { "@type": "WebSite", "@id": "https://acne-track.com/#website", "url": "https://acne-track.com/", "name": "AcneTrack", "description": "AI acne tracker and skin analysis app.", "inLanguage": "en", "publisher": { "@id": "https://acne-track.com/#organization" } },
       { "@type": "WebPage", "@id": "https://acne-track.com/#webpage", "url": "https://acne-track.com/", "name": "AcneTrack: AI acne scanner and acne tracker app", "isPartOf": { "@id": "https://acne-track.com/#website" }, "about": { "@id": "https://acne-track.com/#app" }, "primaryImageOfPage": "https://acne-track.com/assets/og-image.jpg?v=2", "inLanguage": "en" },
       { "@type": "MobileApplication", "@id": "https://acne-track.com/#app", "name": "AcneTrack", "alternateName": "Acnetrack",
-        "description": "AI acne app. Scan your face, answer a few questions and get a personalized anti-acne plan: the likely cause of your acne, a skincare routine built for your profile, and tools to follow it (food scanner, product scanner, AI coach, daily tracking and progress photos).",
+        "description": "AI acne app. Scan your face, answer a few questions and get a personalized anti-acne plan: the likely cause of your acne, a skincare routine built for your profile, and tools to follow it (food scanner, product scanner, AI coach, daily tracking and before and after comparison).",
         "url": "https://acne-track.com/", "operatingSystem": "iOS 15.1+, Android 8.0+", "applicationCategory": "HealthApplication", "applicationSubCategory": "Skin care",
         "image": "https://acne-track.com/assets/og-image.jpg?v=2",
         "screenshot": ["https://acne-track.com/assets/app/en/dashboard.jpg", "https://acne-track.com/assets/app/en/routine.jpg", "https://acne-track.com/assets/app/en/evolution.jpg", "https://acne-track.com/assets/app/en/food-scan.jpg"],
-        "featureList": ["AI face scan", "Personalized anti-acne plan", "Main acne cause out of 20+ factors", "Personalized morning and evening skincare routine", "Food scanner", "Skincare product scanner", "24/7 AI skin coach", "Daily skin tracking and progress photos"],
+        "featureList": ["AI face scan", "Personalized anti-acne plan", "Main acne cause out of 20+ factors", "Personalized morning and evening skincare routine", "Food scanner", "Skincare product scanner", "24/7 AI skin coach", "Daily skin tracking and before and after comparison"],
         "installUrl": ["https://apps.apple.com/us/app/acnetrack-your-acne-journey/id6743371480", "https://play.google.com/store/apps/details?id=com.acnetrack.app"],
         "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.7", "ratingCount": "900", "bestRating": "5" },
         "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD", "availability": "https://schema.org/InStock" },
@@ -62,7 +62,7 @@
     "mainEntity": [
       { "@type": "Question", "name": "How does AcneTrack work?", "acceptedAnswer": { "@type": "Answer", "text": "You scan your face and answer a few questions about your skin and your daily life. AcneTrack uses both to build your anti-acne plan: the likely cause of your acne, a routine made for your skin, and the tools to follow it day after day." } },
       { "@type": "Question", "name": "Do I need to know what's causing my acne?", "acceptedAnswer": { "@type": "Answer", "text": "No, finding it is the point. Your answers and your face scan are enough for AcneTrack to name a likely main cause out of the twenty-plus factors it weighs." } },
-      { "@type": "Question", "name": "Are my photos safe?", "acceptedAnswer": { "@type": "Answer", "text": "Your photos are stored in a private, access-controlled space, used only for your analysis, never shared or sold, and deleted with your account whenever you ask." } },
+      { "@type": "Question", "name": "Are my scans safe?", "acceptedAnswer": { "@type": "Answer", "text": "Your scans are stored in a private, access-controlled space, used only for your analysis, never shared or sold, and deleted with your account whenever you ask." } },
       { "@type": "Question", "name": "How long does it take to see results?", "acceptedAnswer": { "@type": "Answer", "text": "Skin renews itself over roughly four to six weeks. Most users who follow their plan see measurable change after eight to twelve weeks." } },
       { "@type": "Question", "name": "Does it replace a dermatologist?", "acceptedAnswer": { "@type": "Answer", "text": "No. AcneTrack helps you understand and follow your skin. Severe or hormonal acne often needs medical treatment." } },
       { "@type": "Question", "name": "How much does AcneTrack cost?", "acceptedAnswer": { "@type": "Answer", "text": "The scan and the questionnaire are free. The full plan and the tools are part of a subscription you can cancel anytime." } },
@@ -140,7 +140,7 @@
   <div class="wrap">
     <h2 class="ba-title rv" data-i18n="ba.h2">Their skin, before and after AcneTrack.</h2>
   </div>
-  <div class="marquee rv" aria-label="Before and after photos">
+  <div class="marquee rv" aria-label="Before and after results">
     <div class="marquee-track" id="baTrack">
       <div class="ba-pair">
         <figure><img src="assets/ba/f2-before.jpg" alt="" loading="lazy"><figcaption data-i18n="ba.before">Before</figcaption></figure>
@@ -315,13 +315,13 @@
         </div>
         <div class="tile-text">
           <h3 data-i18n="tools.evo.h">Track your progress</h3>
-          <p data-i18n="app.compare.p">A photo and a rating of your skin every day, then compare before and after. Your full tracker, in one place.</p>
+          <p data-i18n="app.compare.p">Rate your skin every day, then compare before and after. Your full tracker, in one place.</p>
         </div>
       </article>
       <article class="tile rv">
         <div class="tile-text">
           <h3 data-i18n="tools.food.h">Food scanner</h3>
-          <p data-i18n="tools.food.p">Take a photo of your meal: you instantly know if it's good for your skin.</p>
+          <p data-i18n="tools.food.p">Scan your meal: you instantly know if it's good for your skin.</p>
         </div>
         <div class="shot"><div class="phone"><img data-shot="food-scan" src="assets/app/en/food-scan.jpg" alt="Food scanner result" loading="lazy"></div></div>
       </article>
@@ -433,9 +433,9 @@
     <div class="rv">
       <details><summary><span data-i18n="faq.q1">How does AcneTrack work?</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><div class="a" data-i18n-html="faq.a1"><p>You scan your face and answer a few questions about your skin and your daily life. AcneTrack uses both to build your anti-acne plan: the likely cause of your acne, a routine made for your skin, and the tools to follow it day after day.</p></div></details>
       <details><summary><span data-i18n="faq.q2">Do I need to know what's causing my acne?</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><div class="a" data-i18n-html="faq.a2"><p>No, finding it is the point. Your answers and your face scan are enough for AcneTrack to name a likely main cause out of the twenty-plus factors it weighs. That reading sharpens as you use the app.</p></div></details>
-      <details><summary><span data-i18n="faq.q3">Are my photos safe?</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><div class="a" data-i18n-html="faq.a3"><p>Your photos are stored in a private, access-controlled space and used only for your analysis. They are never shared or sold, and they are deleted with your account whenever you ask.</p></div></details>
+      <details><summary><span data-i18n="faq.q3">Are my scans safe?</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><div class="a" data-i18n-html="faq.a3"><p>Your scans are stored in a private, access-controlled space and used only for your analysis. They are never shared or sold, and they are deleted with your account whenever you ask.</p></div></details>
       <details><summary><span data-i18n="faq.q4">How long does it take to see results?</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><div class="a" data-i18n-html="faq.a4"><p>Skin renews itself over roughly four to six weeks, so real change rarely shows up sooner. Most users who follow their plan see measurable change after eight to twelve weeks.</p></div></details>
-      <details><summary><span data-i18n="faq.q5">Does it replace a dermatologist?</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><div class="a" data-i18n-html="faq.a5"><p>No. AcneTrack helps you understand and follow your skin. Severe or hormonal acne often needs medical treatment: see a dermatologist, and bring your progress photos.</p></div></details>
+      <details><summary><span data-i18n="faq.q5">Does it replace a dermatologist?</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><div class="a" data-i18n-html="faq.a5"><p>No. AcneTrack helps you understand and follow your skin. Severe or hormonal acne often needs medical treatment: see a dermatologist, and show them your progress.</p></div></details>
       <details><summary><span data-i18n="faq.q6">How much does it cost?</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><div class="a" data-i18n-html="faq.a6"><p>The face scan and the questionnaire are free. The full plan and the tools are part of a subscription you can cancel anytime from your App Store or Google Play account.</p></div></details>
       <details><summary><span data-i18n="faq.q7">How does the AI acne scanner work?</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><div class="a" data-i18n-html="faq.a7"><p>You scan your face in the app. AI analyzes the scan to read the type of acne, the zones affected and how inflamed your skin looks. Your answers to a short questionnaire add what a scan cannot show, and both go into your acne score and your plan.</p></div></details>
       <details><summary><span data-i18n="faq.q8">Is the acne face scan free?</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><div class="a" data-i18n-html="faq.a8"><p>Yes. The face scan and the questionnaire are free on iPhone and Android. The full plan and the tools are part of a subscription.</p></div></details>
