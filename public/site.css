@@ -634,3 +634,9 @@ footer { border-top: 1px solid var(--fg-10); padding: 40px 0 120px; background: 
 .qz-em { margin-right: .7em; font-size: 1.25em; line-height: 1; }
 .qz-list .qz-opt b { flex: 1; }
 .pcard .plink { margin-top: 16px; }
+
+/* Section scan de l'accueil */
+.scan-sec { padding-bottom: 0; }
+.scan-sec .sec-head .eyebrow { display: block; }
+.scan-note { max-width: 720px; margin: 22px auto 0; text-align: center; font-size: 14.5px; line-height: 1.6; color: var(--fg-70); }
+.scan-note a { display: inline-block; margin-top: 6px; font-weight: 600; color: var(--fg); text-decoration: underline; text-underline-offset: 3px; text-decoration-color: var(--peach-deep); }
