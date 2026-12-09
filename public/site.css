@@ -640,3 +640,14 @@ footer { border-top: 1px solid var(--fg-10); padding: 40px 0 120px; background: 
 .scan-sec .sec-head .eyebrow { display: block; }
 .scan-note { max-width: 720px; margin: 22px auto 0; text-align: center; font-size: 14.5px; line-height: 1.6; color: var(--fg-70); }
 .scan-note a { display: inline-block; margin-top: 6px; font-weight: 600; color: var(--fg); text-decoration: underline; text-underline-offset: 3px; text-decoration-color: var(--peach-deep); }
+
+/* En-tête : liens et menu mobile */
+.nav-links a { padding: 8px 2px; }
+.nav-more { position: relative; }
+.nav-burger { display: grid; place-items: center; width: 36px; height: 36px; border-radius: 999px; color: var(--fg-70); }
+.nav-burger:hover { background: var(--fg-6); }
+.nav-burger svg { width: 20px; height: 20px; }
+.nav-menu { min-width: 200px; }
+.nav-menu a { display: block; padding: 11px 12px; border-radius: 9px; font-size: 15px; font-weight: 600; }
+.nav-menu a:hover { background: var(--bg-2); }
+@media (min-width: 900px) { .nav-more { display: none; } }

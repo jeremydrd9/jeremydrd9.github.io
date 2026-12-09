@@ -3,6 +3,7 @@ import path from 'node:path';
 import { parse, type HTMLElement } from 'node-html-parser';
 import { LANGS, OG_LOCALE, SITE, type Lang } from '../consts';
 import { legacyDicts } from './i18n';
+import { navItems, navLinksHtml, navMenuHtml } from './nav';
 
 /* Pages écrites à la main avant Astro (legacy/*.html). On les reprend telles quelles et on fabrique
    au build une vraie page par langue : textes traduits dans le HTML, URL propre, hreflang.
@@ -85,6 +86,14 @@ export function renderLegacy(name: string, lang: Lang, extras?: FooterExtras): s
       }
       el.setAttribute(attr, v);
     }
+  }
+
+  // En-tête : mêmes liens que sur les pages Astro (ligne de liens sur ordinateur, menu sur mobile)
+  const nav = root.querySelector('#nav');
+  if (nav && extras) {
+    const items = navItems(lang, extras);
+    nav.querySelector('.brand')?.insertAdjacentHTML('afterend', '\n    ' + navLinksHtml(items));
+    nav.querySelector('.nav-right')?.insertAdjacentHTML('beforeend', navMenuHtml(items, lang) + '\n    ');
   }
 
   // Pied de page : liens vers les guides et les outils, quand ils existent dans la langue
