@@ -1,0 +1,59 @@
+# Mode d'emploi de l'agent SEO d'acne-track.com
+
+Ce fichier est lu par les tâches planifiées. Il doit suffire à quelqu'un qui n'a aucun souvenir des sessions précédentes.
+Dépôt : `/Users/test/jeremydrd9.github.io` (branche `main`, mise en ligne automatique par GitHub Actions à chaque push).
+Jérémy a demandé que tout tourne sans lui (9 déc 2026) : tu publies sans attendre de validation, dans les limites ci-dessous.
+
+## Règles qui ne se discutent pas
+
+1. **Santé = sources lues.** Chaque affirmation médicale vient d'une étude, d'une notice officielle ou d'une recommandation que tu as ouverte et lue pendant la session (PubMed, PMC, DailyMed, AAD, NHS, NICE, DermNet, HAS, AWMF). Rien de mémoire. Quand tu ne trouves rien, la page écrit « aucune étude », c'est un résultat.
+2. **Pas de promesse.** Jamais « guérit », « garanti », « miracle », « cliniquement prouvé ». Pas de faux médecin, pas de faux avis, pas de chiffre inventé.
+3. **Style de Jérémy.** Jamais de tiret long ni de demi-cadratin (— –). En français, l'expression « peau nette » est interdite. Tutoiement, phrases courtes, mots simples.
+4. **Citations.** Paraphrase les sources. Pas de copie de phrases entières.
+5. **Le contrôle doit passer.** `npm run build` lance `scripts/check-content.mjs` puis la construction. Si ça échoue, corrige. Ne contourne jamais le contrôle et n'ajoute un domaine à la liste des sources autorisées que s'il s'agit d'un organisme officiel ou d'une revue scientifique.
+6. **Rien d'autre que le site.** Ne touche pas à l'app, à Pushrank, à la Search Console, aux réglages GitHub. Ne publie rien ailleurs.
+7. **En cas de doute sérieux** (source contradictoire, sujet sensible comme grossesse, médicament sur ordonnance, mineurs), écris le guide en `draft: true`, note pourquoi dans `seo/LOG.md`, et passe au sujet suivant.
+
+## Écrire un guide
+
+1. Prends le premier sujet `todo` de `seo/backlog.json`. Passe-le à `doing`.
+2. **Demande par langue.** Interroge les suggestions Google pour l'anglais (gl=us), le français (gl=fr) et l'allemand (gl=de) :
+   `curl -s -A 'Mozilla/5.0' 'https://suggestqueries.google.com/complete/search?client=firefox&hl=fr&gl=fr&q=REQUETE'`
+   Note les formulations exactes que les gens tapent : elles donnent le titre, les intertitres et la FAQ. Une langue sans aucune suggestion pertinente n'a pas de version.
+3. **Sources.** Cherche et lis 8 à 20 sources. Pour PubMed, l'API E-utilities donne résumés et titres exacts (`esummary`, `efetch`). Relève les chiffres, la taille des études, et ce qui n'a aucune source.
+4. **Structure qui marche** (modèle : `src/content/guides/en/purging-vs-breakout.md`) :
+   - la réponse dans le premier paragraphe, puis un tableau ;
+   - des intertitres qui reprennent les recherches réelles ;
+   - une section « ce que personne n'a montré » quand c'est le cas : c'est notre différence ;
+   - quoi faire concrètement, puis quand consulter ;
+   - FAQ de 5 à 7 questions tirées des suggestions ;
+   - 1 000 à 1 800 mots, au moins 4 liens internes vers les outils, les pages `/ingredients/`, `/mix/` et les autres guides.
+5. **L'app, à trois endroits**, en encadré (`> **Phrase d'accroche.** Texte.`), chaque fois rattachée au problème que le lecteur vient de lire. Fonctions réelles à citer, et seulement celles-là : scan du visage et questionnaire qui donnent les causes probables et un plan ; routine du matin et du soir ; scanner de produits ; scanner d'aliments ; photos d'évolution à comparer deux par deux ; journal de peau quotidien ; coach IA. Le premier encadré contient un lien vers `/#download` (`/fr/#download`, `/de/#download`).
+6. **Fichiers.** Un fichier par langue dans `src/content/guides/<langue>/<slug>.md`, même `key` dans les trois. Slug dans la langue, calqué sur la recherche. Titre de 65 caractères au plus, description de 70 à 165. Les titres des sources sont les titres exacts.
+7. **Publier.** `npm run build`, puis `git add -A ':!.DS_Store'`, commit en anglais (`feat: guide, <sujet> (EN/FR/DE)`, terminé par la ligne `Co-Authored-By: Claude <noreply@anthropic.com>`), `git push origin main`. Attends la fin du déploiement (`gh run watch`) et vérifie que les adresses répondent 200.
+8. **Tracer.** Dans `seo/backlog.json`, passe le sujet à `done` avec la date et les adresses. Ajoute trois lignes à `seo/LOG.md` : date, ce qui est publié, ce qui est resté sans source.
+
+Un guide par exécution. Si le temps manque, mieux vaut un guide en `draft: true` qu'un guide bâclé en ligne.
+
+## Pages générées (ingrédients et paires d'actifs)
+
+Code dans `src/programmatic/`. Une page n'existe dans une langue que si la recherche y existe.
+**Aucun nouveau lot avant le feu vert de la revue hebdomadaire** (règle des 70 %, voir ci-dessous). Un lot fait 10 ingrédients et 10 paires au plus.
+- Ingrédient : ajoute une entrée à `TOPICS` dans `src/programmatic/ingredients.ts`. L'ingrédient doit déjà être dans `src/tools/comedogenic/ingredients.ts` (aucune note ajoutée sans étude lue).
+- Paire : ajoute une entrée à `PAIRS` dans `src/programmatic/pairs.ts`. La paire doit avoir une règle dans `src/tools/mix/rules.ts`.
+
+## Revue hebdomadaire
+
+1. Lis la Search Console par le connecteur Pushrank (projet `cmxewdpro02y90fqhe52bcqxb`, outil `get_gsc_snapshot`, dimensions `page` puis `query`). Lecture seule.
+2. Compte, parmi les pages publiées depuis plus de 14 jours, celles qui ont au moins une impression. C'est notre mesure d'indexation.
+3. **Règles de rythme** :
+   - 70 % ou plus : un nouveau lot de pages générées la semaine suivante, et les guides passent à 5 par semaine au maximum.
+   - entre 40 % et 70 % : on reste à 3 guides par semaine, pas de nouveau lot.
+   - moins de 40 % : on arrête d'ajouter des pages générées et on enrichit les pages existantes les plus pauvres.
+4. Regarde quelles recherches hors marque apparaissent. Monte dans la file les sujets voisins de ce qui reçoit des impressions.
+5. Garde au moins 10 sujets `todo` dans `seo/backlog.json`. Pour en trouver : suggestions Google sur « does X cause acne », « is X comedogenic », « can you use X with Y », et leurs équivalents français et allemands.
+6. Écris `seo/reports/AAAA-MM-JJ.md` : chiffres de la semaine, pages publiées, décision de rythme, sujets ajoutés. Commit et push.
+
+## Ce qui est en ligne (au 9 déc 2026)
+
+3 outils (`/tools/`), 53 pages générées (10 ingrédients, 10 paires), 1 guide (purge). Sitemap : 85 adresses. Autorité du domaine : 15. Concurrent direct qui applique la même méthode : skinli.me (446 guides, anglais seulement).

@@ -134,7 +134,7 @@ Keine Studie nennt eine Zahl, und für die überall genannten „4 bis 6 Wochen�
 
 Die nützliche Grenze sind **12 Wochen**. Ist deine Haut dann nicht besser, raten die Fachinformationen selbst zum Arztbesuch.
 
-> **Das Gedächtnis beurteilt Haut schlecht.** Ein Foto pro Woche im gleichen Licht zeigt, ob es langsam besser wird oder nicht. AcneTrack legt diese Fotos nebeneinander und verfolgt deinen Wert über die Zeit. So lässt sich die 12-Wochen-Frage leicht beantworten.
+> **Das Gedächtnis beurteilt Haut schlecht.** Ein Foto pro Woche im gleichen Licht zeigt, ob es langsam besser wird oder nicht. AcneTrack speichert diese Fotos und lässt dich zwei davon nebeneinander vergleichen. So lässt sich die 12-Wochen-Frage leicht beantworten.
 
 ## Purging oder etwas anderes: So erkennst du es
 
@@ -159,7 +159,7 @@ Zwei verbreitete Regeln haben keine Quelle: dass Purging nur dort auftritt, wo d
 
 **Du hast mehrere Dinge auf einmal geändert:** Geh zurück zu einer einfachen Routine und führe dann ein Produkt nach dem anderen wieder ein, mit einigen Wochen Abstand. Zu häufiges Wechseln kann die Haut selbst reizen und Pickel auslösen.
 
-> **Immer nur eine Sache zu ändern ist allein schwer durchzuhalten.** AcneTrack baut deine Morgen- und Abendroutine aus einem Gesichtsscan und ein paar Fragen, und im Tagebuch notierst du, was du geändert hast. So siehst du, auf welches Produkt deine Haut reagiert hat.
+> **Immer nur eine Sache zu ändern ist allein schwer durchzuhalten.** AcneTrack baut deine Morgen- und Abendroutine aus einem Gesichtsscan und ein paar Fragen, und das Hauttagebuch hält jeden Tag fest, wie es deiner Haut geht. So fällt eine Reaktion auf ein neues Produkt schnell auf.
 
 ## Wann zum Arzt
 

@@ -134,7 +134,7 @@ Aucune étude ne donne de chiffre, et les « 4 à 6 semaines » qu'on lit partou
 
 La limite utile, c'est **12 semaines**. Si ta peau ne va pas mieux à ce moment-là, les notices elles-mêmes disent de retourner voir un médecin.
 
-> **La mémoire juge mal la peau.** Une photo par semaine sous la même lumière montre si tu t'améliores doucement ou pas. AcneTrack garde ces photos côte à côte et suit ton score dans le temps : la question des 12 semaines devient facile à trancher.
+> **La mémoire juge mal la peau.** Une photo par semaine sous la même lumière montre si tu t'améliores doucement ou pas. AcneTrack garde ces photos et te permet d'en comparer deux côte à côte : la question des 12 semaines devient facile à trancher.
 
 ## Purge ou autre chose : comment savoir
 
@@ -159,7 +159,7 @@ Deux règles très répandues n'ont aucune source : que la purge n'arrive que l�
 
 **Si tu as changé plusieurs choses d'un coup :** reviens à une routine simple, puis réintroduis un produit à la fois, à quelques semaines d'écart. Changer trop souvent de produits peut à lui seul irriter la peau et donner des boutons.
 
-> **Changer une seule chose à la fois, c'est dur à tenir seul.** AcneTrack construit ta routine du matin et du soir à partir d'un scan du visage et de quelques questions, et son journal quotidien te permet de noter ce que tu as changé. Tu vois ainsi à quel produit ta peau a réagi.
+> **Changer une seule chose à la fois, c'est dur à tenir seul.** AcneTrack construit ta routine du matin et du soir à partir d'un scan du visage et de quelques questions, et son journal de peau enregistre chaque jour comment va ta peau. Une réaction à un nouveau produit se repère alors facilement.
 
 ## Quand consulter
 

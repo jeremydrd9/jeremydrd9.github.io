@@ -134,7 +134,7 @@ No study gives a number, and the "4 to 6 weeks" you read everywhere has no sourc
 
 The useful limit is **12 weeks**. If your skin is not better by then, the labels themselves say to go back to a doctor.
 
-> **Memory is a bad judge of skin.** A weekly photo in the same light shows whether you are slowly improving or not. AcneTrack keeps those photos side by side and tracks your score over time, which makes the 12-week question easy to answer.
+> **Memory is a bad judge of skin.** A weekly photo in the same light shows whether you are slowly improving or not. AcneTrack keeps those photos and lets you compare two of them side by side, which makes the 12-week question easy to answer.
 
 ## Purging or something else: how to tell
 
@@ -159,7 +159,7 @@ Two popular rules have no source: that purging only happens where you usually br
 
 **If you changed several things at once:** go back to a simple routine, then reintroduce one product at a time, a few weeks apart. Changing products too often can itself irritate the skin and cause breakouts.
 
-> **One change at a time is hard to do alone.** AcneTrack builds a morning and evening routine from a face scan and a few questions, and its daily diary lets you note what you changed, so you can see which product your skin reacted to.
+> **One change at a time is hard to do alone.** AcneTrack builds a morning and evening routine from a face scan and a few questions, and its daily skin diary records how your skin is doing each day, so a reaction to a new product is easy to spot.
 
 ## When to see a doctor
 

@@ -1,0 +1,197 @@
+{
+ "note": "File de sujets des guides. Ordre = priorité. Statuts : todo, doing, done, draft. Voir seo/PLAYBOOK.md.",
+ "guides": [
+  {
+   "key": "purging-vs-breakout",
+   "topic": "Skin purging vs breakout",
+   "queries": "purging vs breakout",
+   "cluster": "treatment",
+   "status": "done",
+   "date": "2026-12-09",
+   "urls": [
+    "/guides/purging-vs-breakout/",
+    "/fr/guides/purge-de-la-peau/",
+    "/de/guides/purging-haut/"
+   ]
+  },
+  {
+   "key": "whey-protein-acne",
+   "topic": "Does whey protein / protein powder cause acne",
+   "queries": "does whey protein cause acne; does protein powder cause acne",
+   "cluster": "sport",
+   "status": "todo"
+  },
+  {
+   "key": "sugar-acne",
+   "topic": "Does sugar cause acne (glycemic index)",
+   "queries": "does sugar cause acne",
+   "cluster": "food",
+   "status": "todo"
+  },
+  {
+   "key": "fungal-acne-vs-acne",
+   "topic": "Fungal acne vs regular acne: how to tell",
+   "queries": "fungal acne vs acne",
+   "cluster": "condition",
+   "status": "todo"
+  },
+  {
+   "key": "dairy-milk-acne",
+   "topic": "Does milk / dairy cause acne",
+   "queries": "does milk cause acne; does dairy cause acne",
+   "cluster": "food",
+   "status": "todo"
+  },
+  {
+   "key": "stress-acne",
+   "topic": "Does stress cause acne",
+   "queries": "does stress cause acne",
+   "cluster": "lifestyle",
+   "status": "todo"
+  },
+  {
+   "key": "creatine-acne",
+   "topic": "Does creatine cause acne",
+   "queries": "does creatine cause acne",
+   "cluster": "sport",
+   "status": "todo"
+  },
+  {
+   "key": "non-comedogenic-meaning",
+   "topic": "What non-comedogenic really means",
+   "queries": "non comedogenic meaning",
+   "cluster": "products",
+   "status": "todo"
+  },
+  {
+   "key": "sweat-working-out-acne",
+   "topic": "Does sweat / working out cause acne",
+   "queries": "does sweat cause acne; does working out cause acne",
+   "cluster": "sport",
+   "status": "todo"
+  },
+  {
+   "key": "birth-control-acne",
+   "topic": "Does birth control cause or help acne",
+   "queries": "does birth control cause acne",
+   "cluster": "hormones",
+   "status": "todo"
+  },
+  {
+   "key": "coffee-acne",
+   "topic": "Does coffee cause acne",
+   "queries": "does coffee cause acne",
+   "cluster": "food",
+   "status": "todo"
+  },
+  {
+   "key": "niacinamide-breakouts",
+   "topic": "Does niacinamide cause acne or purging",
+   "queries": "does niacinamide cause acne; does niacinamide cause purging",
+   "cluster": "products",
+   "status": "todo"
+  },
+  {
+   "key": "sleep-acne",
+   "topic": "Does lack of sleep cause acne",
+   "queries": "does lack of sleep cause acne",
+   "cluster": "lifestyle",
+   "status": "todo"
+  },
+  {
+   "key": "alcohol-acne",
+   "topic": "Does alcohol cause acne",
+   "queries": "does alcohol cause acne",
+   "cluster": "lifestyle",
+   "status": "todo"
+  },
+  {
+   "key": "testosterone-acne",
+   "topic": "Does testosterone cause acne",
+   "queries": "does testosterone cause acne",
+   "cluster": "hormones",
+   "status": "todo"
+  },
+  {
+   "key": "smoking-vaping-acne",
+   "topic": "Does smoking / vaping cause acne",
+   "queries": "does vaping cause acne; does smoking cause acne",
+   "cluster": "lifestyle",
+   "status": "todo"
+  },
+  {
+   "key": "skincare-routine-order",
+   "topic": "In what order to apply skincare for acne",
+   "queries": "skincare routine order",
+   "cluster": "routine",
+   "status": "todo"
+  },
+  {
+   "key": "biotin-b12-acne",
+   "topic": "Do biotin and vitamin B12 cause acne",
+   "queries": "does biotin cause acne; does vitamin b12 cause acne",
+   "cluster": "supplements",
+   "status": "todo"
+  },
+  {
+   "key": "eggs-acne",
+   "topic": "Do eggs cause acne",
+   "queries": "does eggs cause acne",
+   "cluster": "food",
+   "status": "todo"
+  },
+  {
+   "key": "chocolate-acne",
+   "topic": "Does chocolate cause acne",
+   "queries": "does chocolate cause acne",
+   "cluster": "food",
+   "status": "todo"
+  },
+  {
+   "key": "acne-face-map",
+   "topic": "Acne face map: is it real",
+   "queries": "acne face map",
+   "cluster": "myths",
+   "status": "todo"
+  },
+  {
+   "key": "pcos-acne",
+   "topic": "Does PCOS cause acne",
+   "queries": "does pcos cause acne",
+   "cluster": "hormones",
+   "status": "todo"
+  },
+  {
+   "key": "shaving-acne",
+   "topic": "Does shaving cause acne",
+   "queries": "does shaving cause acne",
+   "cluster": "habits",
+   "status": "todo"
+  },
+  {
+   "key": "hair-products-dandruff-acne",
+   "topic": "Do hair products and dandruff cause acne",
+   "queries": "does dandruff cause acne; hair products cause acne",
+   "cluster": "habits",
+   "status": "todo"
+  },
+  {
+   "key": "sunscreen-acne",
+   "topic": "Does sunscreen cause acne",
+   "queries": "does sunscreen cause acne",
+   "cluster": "products",
+   "status": "todo"
+  },
+  {
+   "key": "purging-tretinoin-adapalene",
+   "topic": "How long purging lasts on tretinoin and adapalene",
+   "queries": "how long does purging last on tretinoin",
+   "cluster": "treatment",
+   "status": "todo"
+  }
+ ],
+ "later": [
+  "Pages par produit (is <product> non comedogenic / fungal acne safe) : lot de 20, listes d'ingrédients prises sur le site de la marque et datées, pas de logo",
+  "Comparatifs d'apps (AcneTrack vs ...) : faits pris sur les pages publiques, datés, sans dénigrement ; skinli.me a déjà une page Skinli vs AcneTrack"
+ ]
+}
