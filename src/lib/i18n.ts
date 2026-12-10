@@ -17,6 +17,11 @@ export function legacyDicts(): Record<string, Dict> {
     vm.runInContext(fs.readFileSync(path.resolve('src/i18n', f), 'utf8'), sandbox);
   }
   cache = sandbox.window.ACNETRACK_I18N || {};
+  // Langues ajoutées le 10 déc 2026 : un fichier JSON par langue (src/i18n/site/<langue>.json)
+  const dir = path.resolve('src/i18n/site');
+  for (const f of fs.existsSync(dir) ? fs.readdirSync(dir) : []) {
+    if (f.endsWith('.json')) cache![f.slice(0, -5)] = { ...(cache![f.slice(0, -5)] || {}), ...JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8')) };
+  }
   return cache!;
 }
 

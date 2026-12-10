@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { parse, type HTMLElement } from 'node-html-parser';
-import { LANGS, OG_LOCALE, SITE, type Lang } from '../consts';
+import { CONTENT_LANGS, LANGS, LANG_NAMES, OG_LOCALE, RTL, SITE, type Lang } from '../consts';
 import { legacyDicts } from './i18n';
 import { navItems, navLinksHtml, navMenuHtml } from './nav';
 
@@ -12,18 +12,21 @@ export const LEGACY_PAGES: Record<string, { langs: readonly Lang[]; lastmod: str
   index: { langs: LANGS, lastmod: '2026-11-03', priority: 1.0 },
   technology: { langs: LANGS, lastmod: '2026-10-29', priority: 0.6 },
   about: { langs: LANGS, lastmod: '2026-10-29', priority: 0.5 },
-  careers: { langs: LANGS, lastmod: '2026-10-29', priority: 0.3 },
+  careers: { langs: CONTENT_LANGS, lastmod: '2026-10-29', priority: 0.3 },
   privacy: { langs: ['en'], lastmod: '2026-07-08', priority: 0.3 },
   terms: { langs: ['en'], lastmod: '2025-03-31', priority: 0.3 },
 };
 
 /** Captures d'app disponibles par langue (public/assets/app/<lang>/), repli sur l'anglais. */
-const SHOTS: Record<Lang, string[]> = {
+const SHOTS: Partial<Record<Lang, string[]>> = {
   en: ['dashboard', 'routine', 'evolution', 'today', 'quiz', 'coach', 'food-scan', 'product-scan', 'scan', 'cause'],
   fr: ['dashboard', 'routine', 'evolution', 'today', 'quiz', 'coach', 'food-scan', 'product-scan', 'cause'],
   de: ['dashboard', 'routine', 'evolution', 'today', 'quiz', 'cause'],
 };
-const AGE_WORD: Record<Lang, string> = { en: '', fr: ' ans', de: ' Jahre' };
+const AGE_WORD: Record<Lang, string> = {
+  en: '', fr: ' ans', de: ' Jahre', es: ' años', it: ' anni', pt: ' anos', nl: ' jaar', pl: ' l.', sv: ' år', da: ' år',
+  nb: ' år', fi: ' v', cs: ' let', ro: ' ani', el: ' ετών', he: '', ko: '세',
+};
 
 const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 const escAttr = (s: string) => esc(s).replace(/"/g, '&quot;');
@@ -63,7 +66,7 @@ export function renderLegacy(name: string, lang: Lang, extras?: FooterExtras): s
   for (const el of root.querySelectorAll('[data-age]')) el.set_content('· ' + el.getAttribute('data-age') + AGE_WORD[lang]);
   for (const img of root.querySelectorAll('img[data-shot]')) {
     const shot = img.getAttribute('data-shot')!;
-    img.setAttribute('src', `/assets/app/${SHOTS[lang].includes(shot) ? lang : 'en'}/${shot}.jpg`);
+    img.setAttribute('src', `/assets/app/${SHOTS[lang]?.includes(shot) ? lang : 'en'}/${shot}.jpg`);
   }
   for (const a of root.querySelectorAll('a[data-mail]')) {
     const k = a.getAttribute('data-mail')!;
@@ -107,7 +110,11 @@ export function renderLegacy(name: string, lang: Lang, extras?: FooterExtras): s
     addLink('foot.product', 'foot.techpage', extras.tools, extras.labels.tools);
   }
 
-  // Sélecteur de langue : chaque bouton connaît l'URL de la page dans sa langue
+  // Sélecteur de langue : une entrée par langue du site, chaque bouton connaît l'URL de la page dans sa langue
+  const menu = root.querySelector('#langMenu');
+  if (menu) menu.set_content(LANGS.map((l) => `<button data-lang="${l}" role="menuitem">${LANG_NAMES[l]}</button>`).join(''));
+  const footLangs = root.querySelector('footer h5[data-i18n="foot.languages"]')?.parentNode.querySelector('ul');
+  if (footLangs) footLangs.set_content(LANGS.map((l) => `<li><button type="button" data-lang="${l}">${LANG_NAMES[l]}</button></li>`).join(''));
   for (const b of root.querySelectorAll('[data-lang]')) {
     const l = b.getAttribute('data-lang') as Lang;
     b.setAttribute('data-href', page.langs.includes(l) ? legacyUrl(name, l) : legacyUrl('index', l));
@@ -117,6 +124,7 @@ export function renderLegacy(name: string, lang: Lang, extras?: FooterExtras): s
 
   // Tête de page
   root.querySelector('html')!.setAttribute('lang', lang);
+  if (RTL.includes(lang)) root.querySelector('html')!.setAttribute('dir', 'rtl');
   const url = SITE + legacyUrl(name, lang);
   const title = dict[pg + 'meta.title'];
   const desc = dict[pg + 'meta.description'];

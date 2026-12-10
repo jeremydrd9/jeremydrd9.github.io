@@ -66,7 +66,7 @@ Un guide par exécution. Si le temps manque, mieux vaut un guide en `draft: true
 ## Pages générées (ingrédients et paires d'actifs)
 
 Code dans `src/programmatic/`. Une page n'existe dans une langue que si la recherche y existe.
-**Aucun nouveau lot avant le feu vert de la revue hebdomadaire** (règle des 70 %, voir ci-dessous). Un lot fait 10 ingrédients et 10 paires au plus.
+**Aucun nouveau lot avant le feu vert de la revue hebdomadaire** (premiers résultats, voir ci-dessous). Ensuite, 5 pages générées par semaine au plus.
 - Ingrédient : ajoute une entrée à `TOPICS` dans `src/programmatic/ingredients.ts`. L'ingrédient doit déjà être dans `src/tools/comedogenic/ingredients.ts` (aucune note ajoutée sans étude lue).
 - Paire : ajoute une entrée à `PAIRS` dans `src/programmatic/pairs.ts`. La paire doit avoir une règle dans `src/tools/mix/rules.ts`.
 
@@ -74,14 +74,17 @@ Code dans `src/programmatic/`. Une page n'existe dans une langue que si la reche
 
 1. Lis la Search Console par le connecteur Pushrank (projet `cmxewdpro02y90fqhe52bcqxb`, outil `get_gsc_snapshot`, dimensions `page` puis `query`). Lecture seule.
 2. Compte, parmi les pages publiées depuis plus de 14 jours, celles qui ont au moins une impression. C'est notre mesure d'indexation.
-3. **Règles de rythme** :
-   - 70 % ou plus : un nouveau lot de pages générées la semaine suivante, et les guides passent à 5 par semaine au maximum.
-   - entre 40 % et 70 % : on reste à 3 guides par semaine, pas de nouveau lot.
-   - moins de 40 % : on arrête d'ajouter des pages générées et on enrichit les pages existantes les plus pauvres.
+3. **Règles de rythme** (décision de Jérémy du 10 déc 2026, sur conseil d'un consultant SEO : commencer doucement, accélérer seulement avec des premiers résultats) :
+   - Rythme de départ : **2 guides par semaine** (lundi et jeudi), **aucun nouveau lot de pages générées**. Un guide et ses traductions comptent comme une seule page.
+   - « Premiers résultats » = 70 % ou plus des pages de plus de 14 jours ont des impressions **et** au moins 20 clics hors marque sur 28 jours. Alors, et seulement alors, on monte d'un cran par revue : d'abord 3 guides par semaine, puis 5 pages générées au plus par semaine en plus, jamais plus de 3 guides et 5 pages générées par semaine.
+   - Entre 40 % et 70 % : on garde le rythme actuel, sans redescendre.
+   - Moins de 40 % : on arrête d'ajouter des pages générées, on passe à 1 guide par semaine et on enrichit les pages existantes les plus pauvres.
 4. Regarde quelles recherches hors marque apparaissent. Monte dans la file les sujets voisins de ce qui reçoit des impressions.
 5. Garde au moins 10 sujets `todo` dans `seo/backlog.json`. Pour en trouver : suggestions Google sur « does X cause acne », « is X comedogenic », « can you use X with Y », et leurs équivalents français et allemands.
 6. Écris `seo/reports/AAAA-MM-JJ.md` : chiffres de la semaine, pages publiées, décision de rythme, sujets ajoutés. Commit et push.
 
 ## Ce qui est en ligne (au 9 déc 2026)
+
+Langues (10 déc 2026) : le site suit les 17 langues de l'app (`LANGS` dans `src/consts.ts`). Accueil, À propos et Technologie existent dans les 17 (textes dans `src/i18n/site/<langue>.json` pour les 14 nouvelles). Outils, guides et pages générées restent en anglais, français et allemand (`CONTENT_LANGS`) : **n'en crée pas dans une autre langue** sans feu vert de Jérémy, même si la recherche existe.
 
 3 outils (`/tools/`), 53 pages générées (10 ingrédients, 10 paires), 1 guide (purge). Sitemap : 85 adresses. Autorité du domaine : 15. Concurrent direct qui applique la même méthode : skinli.me (446 guides, anglais seulement).

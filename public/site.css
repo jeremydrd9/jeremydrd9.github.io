@@ -60,6 +60,7 @@ p { margin: 0; }
 .lang-btn:hover { background: var(--fg-6); }
 .lang-btn svg { width: 16px; height: 16px; }
 .lang-menu { position: absolute; top: calc(100% + 8px); right: 0; min-width: 150px; background: var(--card); border: 1px solid var(--fg-10); border-radius: 14px; padding: 6px; box-shadow: var(--shadow); opacity: 0; transform: translateY(-4px); pointer-events: none; transition: opacity .16s, transform .16s; }
+.lang-menu#langMenu { max-height: min(70vh, 520px); overflow-y: auto; }
 .lang-menu.open { opacity: 1; transform: none; pointer-events: auto; }
 .lang-menu button { display: flex; width: 100%; justify-content: space-between; padding: 10px 12px; border-radius: 9px; font-size: 14px; font-weight: 600; }
 .lang-menu button:hover { background: var(--bg-2); }
@@ -651,3 +652,6 @@ footer { border-top: 1px solid var(--fg-10); padding: 40px 0 120px; background: 
 .nav-menu a { display: block; padding: 11px 12px; border-radius: 9px; font-size: 15px; font-weight: 600; }
 .nav-menu a:hover { background: var(--bg-2); }
 @media (min-width: 900px) { .nav-more { display: none; } }
+
+/* Coréen : ne pas couper au milieu d'un mot */
+:lang(ko) { word-break: keep-all; overflow-wrap: anywhere; }

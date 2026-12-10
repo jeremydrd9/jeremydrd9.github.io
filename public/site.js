@@ -222,9 +222,9 @@
   }
 
   /* ── Langues ──
-     Chaque langue a sa propre page (/, /fr/, /de/), fabriquée au build : ici on ne fait que naviguer.
+     Chaque langue a sa propre page (/, /fr/, /de/, /es/...), fabriquée au build : ici on ne fait que naviguer.
      Les boutons portent data-href (URL de la page dans leur langue). */
-  var LANGS = ['en', 'fr', 'de'];
+  var LANGS = ['en', 'fr', 'de', 'es', 'it', 'pt', 'nl', 'pl', 'sv', 'da', 'nb', 'fi', 'cs', 'ro', 'el', 'he', 'ko'];
   var lang = html.lang || 'en';
   var langBtn = $('langBtn'), langMenu = $('langMenu');
   var setMenu = function (o) { langMenu.classList.toggle('open', o); langBtn.setAttribute('aria-expanded', o); };
@@ -253,7 +253,11 @@
   if (wanted && LANGS.indexOf(wanted) >= 0) store(wanted);
   else { try { wanted = localStorage.getItem('lang'); } catch (e) { wanted = null; } }
   if (!wanted) wanted = (navigator.language || 'en').slice(0, 2).toLowerCase();
-  if (lang === 'en' && wanted !== 'en' && LANGS.indexOf(wanted) >= 0 && hrefFor(wanted) && hrefFor(wanted) !== location.pathname) {
+  if (wanted === 'no' || wanted === 'nn') wanted = 'nb';
+  if (wanted === 'iw') wanted = 'he';
+  // Seulement si la page existe vraiment dans cette langue (hreflang), sinon on resterait sur un guide anglais renvoyé vers un accueil.
+  var exists = document.querySelector('link[rel="alternate"][hreflang="' + wanted + '"]');
+  if (lang === 'en' && wanted !== 'en' && exists && LANGS.indexOf(wanted) >= 0 && hrefFor(wanted) && hrefFor(wanted) !== location.pathname) {
     location.replace(hrefFor(wanted) + location.hash);
   }
 })();

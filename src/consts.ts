@@ -1,11 +1,22 @@
 export const SITE = 'https://acne-track.com';
-export const LANGS = ['en', 'fr', 'de'] as const;
+/* Langues du site = langues de l'app (17 depuis le 10 déc 2026). Les pages principales (accueil, à propos,
+   technologie) existent dans toutes ; outils, guides et pages générées seulement en anglais, français et allemand. */
+export const LANGS = ['en', 'fr', 'de', 'es', 'it', 'pt', 'nl', 'pl', 'sv', 'da', 'nb', 'fi', 'cs', 'ro', 'el', 'he', 'ko'] as const;
 export type Lang = (typeof LANGS)[number];
-export const LANG_NAMES: Record<Lang, string> = { en: 'English', fr: 'Français', de: 'Deutsch' };
-export const OG_LOCALE: Record<Lang, string> = { en: 'en_US', fr: 'fr_FR', de: 'de_DE' };
+export const CONTENT_LANGS = ['en', 'fr', 'de'] as const;
+export const LANG_NAMES: Record<Lang, string> = {
+  en: 'English', fr: 'Français', de: 'Deutsch', es: 'Español', it: 'Italiano', pt: 'Português', nl: 'Nederlands',
+  pl: 'Polski', sv: 'Svenska', da: 'Dansk', nb: 'Norsk', fi: 'Suomi', cs: 'Čeština', ro: 'Română', el: 'Ελληνικά',
+  he: 'עברית', ko: '한국어',
+};
+export const OG_LOCALE: Record<Lang, string> = {
+  en: 'en_US', fr: 'fr_FR', de: 'de_DE', es: 'es_ES', it: 'it_IT', pt: 'pt_PT', nl: 'nl_NL', pl: 'pl_PL', sv: 'sv_SE',
+  da: 'da_DK', nb: 'nb_NO', fi: 'fi_FI', cs: 'cs_CZ', ro: 'ro_RO', el: 'el_GR', he: 'he_IL', ko: 'ko_KR',
+};
+export const RTL: readonly Lang[] = ['he'];
 export const OG_IMAGE = SITE + '/assets/og-image.jpg?v=2';
 
-/** Chemin d'une page dans une langue : l'anglais est à la racine, les autres sous /fr/ et /de/. */
+/** Chemin d'une page dans une langue : l'anglais est à la racine, les autres sous /<langue>/. */
 export function localPath(lang: Lang, path: string): string {
   return lang === 'en' ? path : `/${lang}${path}`;
 }
