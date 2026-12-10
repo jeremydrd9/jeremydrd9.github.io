@@ -1,0 +1,142 @@
+{
+  "license": "Official product images, © their respective brands",
+  "credit": "the brands",
+  "photos": {
+    "cerave-foaming-facial-cleanser": {
+      "src": "/assets/products/cerave-foaming-facial-cleanser.jpg",
+      "page": "https://www.cerave.com/skincare/cleansers/foaming-facial-cleanser"
+    },
+    "cerave-hydrating-facial-cleanser": {
+      "src": "/assets/products/cerave-hydrating-facial-cleanser.jpg",
+      "page": "https://www.cerave.com/skincare/cleansers/hydrating-facial-cleanser"
+    },
+    "cerave-acne-foaming-cream-cleanser": {
+      "src": "/assets/products/cerave-acne-foaming-cream-cleanser.jpg",
+      "page": "https://www.cerave.com/skincare/cleansers/acne-benzoyl-peroxide-cleanser"
+    },
+    "cerave-renewing-sa-cleanser": {
+      "src": "/assets/products/cerave-renewing-sa-cleanser.jpg",
+      "page": "https://www.cerave.com/skincare/cleansers/renewing-sa-cleanser"
+    },
+    "cerave-pm-facial-moisturizing-lotion": {
+      "src": "/assets/products/cerave-pm-facial-moisturizing-lotion.jpg",
+      "page": "https://www.cerave.com/skincare/moisturizers/pm-facial-moisturizing-lotion"
+    },
+    "cerave-am-facial-moisturizing-lotion-spf-30": {
+      "src": "/assets/products/cerave-am-facial-moisturizing-lotion-spf-30.jpg",
+      "page": "https://www.cerave.com/skincare/moisturizers/am-facial-moisturizing-lotion-with-sunscreen"
+    },
+    "cerave-resurfacing-retinol-serum": {
+      "src": "/assets/products/cerave-resurfacing-retinol-serum.jpg",
+      "page": "https://www.cerave.com/skincare/facial-serums/resurfacing-retinol-serum"
+    },
+    "la-roche-posay-effaclar-gel-moussant-purifiant": {
+      "src": "/assets/products/la-roche-posay-effaclar-gel-moussant-purifiant.jpg",
+      "page": "https://www.laroche-posay.be/fr-be/effaclar/effaclar-gel-moussant-purifiant"
+    },
+    "neutrogena-oil-free-acne-wash": {
+      "src": "/assets/products/neutrogena-oil-free-acne-wash.jpg",
+      "page": "https://www.neutrogena.com/products/skincare/neutrogena-oil-free-acne-wash/6818662"
+    },
+    "neutrogena-hydro-boost-water-gel": {
+      "src": "/assets/products/neutrogena-hydro-boost-water-gel.jpg",
+      "page": "https://www.neutrogena.com/products/skincare/neutrogena-hydro-boost-water-gel-with-hyaluronic-acid/6811047"
+    },
+    "cetaphil-gentle-skin-cleanser": {
+      "src": "/assets/products/cetaphil-gentle-skin-cleanser.jpg",
+      "page": "https://www.cetaphil.com/us/products/product-categories/all-cleansers/cetaphil-gentle-skin-cleanser/302990110227.html"
+    },
+    "differin-adapalene-gel-0-1": {
+      "src": "/assets/products/differin-adapalene-gel-0-1.jpg",
+      "page": "https://differin.com/shop/differin-gel/3029949.html"
+    },
+    "differin-daily-deep-cleanser-bpo-5": {
+      "src": "/assets/products/differin-daily-deep-cleanser-bpo-5.jpg",
+      "page": "https://differin.com/shop/differin-daily-cleanser/302994606009.html"
+    },
+    "panoxyl-acne-foaming-wash-bpo-10": {
+      "src": "/assets/products/panoxyl-acne-foaming-wash-bpo-10.jpg",
+      "page": "https://panoxyl.com/acne-products/acne-foaming-wash-benzoyl-peroxide/"
+    },
+    "panoxyl-acne-creamy-wash-bpo-4": {
+      "src": "/assets/products/panoxyl-acne-creamy-wash-bpo-4.jpg",
+      "page": "https://panoxyl.com/acne-products/acne-creamy-wash/"
+    },
+    "elta-md-uv-clear-spf-46": {
+      "src": "/assets/products/elta-md-uv-clear-spf-46.jpg",
+      "page": "https://eltamd.com/products/uv-clear-broad-spectrum-spf-46"
+    },
+    "bioderma-sebium-gel-moussant": {
+      "src": "/assets/products/bioderma-sebium-gel-moussant.jpg",
+      "page": "https://www.bioderma.fr/p/sebium-gel-moussant"
+    },
+    "avene-cleanance-gel-nettoyant": {
+      "src": "/assets/products/avene-cleanance-gel-nettoyant.jpg",
+      "page": "https://www.eau-thermale-avene.fr/p/cleanance-gel-nettoyant-3282770139204-14c39aab"
+    },
+    "good-molecules-niacinamide-brightening-toner": {
+      "src": "/assets/products/good-molecules-niacinamide-brightening-toner.jpg",
+      "page": "https://www.goodmolecules.com/s/good-molecules-niacinamide-brightening-toner-120ml"
+    },
+    "the-ordinary-niacinamide-10-zinc-1": {
+      "src": "/assets/products/the-ordinary-niacinamide-10-zinc-1.jpg",
+      "page": "https://theordinary.com/en-us/niacinamide-10-zinc-1-serum-100436.html"
+    },
+    "the-ordinary-salicylic-acid-2-solution": {
+      "src": "/assets/products/the-ordinary-salicylic-acid-2-solution.jpg",
+      "page": "https://theordinary.com/en-us/salicylic-acid-2-solution-acne-control-100098.html"
+    },
+    "the-ordinary-azelaic-acid-suspension-10": {
+      "src": "/assets/products/the-ordinary-azelaic-acid-suspension-10.jpg",
+      "page": "https://theordinary.com/en-us/azelaic-acid-suspension-10-exfoliator-100407.html"
+    },
+    "the-ordinary-glycolic-acid-7-exfoliating-toner": {
+      "src": "/assets/products/the-ordinary-glycolic-acid-7-exfoliating-toner.jpg",
+      "page": "https://theordinary.com/en-us/glycolic-acid-7-exfoliating-toner-100418.html"
+    },
+    "the-ordinary-natural-moisturizing-factors-ha": {
+      "src": "/assets/products/the-ordinary-natural-moisturizing-factors-ha.jpg",
+      "page": "https://theordinary.com/en-us/natural-moisturizing-factors-ha-moisturizer-100435.html"
+    },
+    "the-ordinary-retinol-0-5-in-squalane": {
+      "src": "/assets/products/the-ordinary-retinol-0-5-in-squalane.jpg",
+      "page": "https://theordinary.com/en-us/retinol-05-in-squalane-serum-100440.html"
+    },
+    "paulas-choice-skin-perfecting-2-bha-liquid-exfoliant": {
+      "src": "/assets/products/paulas-choice-skin-perfecting-2-bha-liquid-exfoliant.jpg",
+      "page": "https://www.paulaschoice.com/skin-perfecting-2pct-bha-liquid-exfoliant/201.html"
+    },
+    "paulas-choice-10-azelaic-acid-booster": {
+      "src": "/assets/products/paulas-choice-10-azelaic-acid-booster.jpg",
+      "page": "https://www.paulaschoice.com/10pct-azelaic-acid-booster/775.html"
+    },
+    "cosrx-advanced-snail-96-mucin-power-essence": {
+      "src": "/assets/products/cosrx-advanced-snail-96-mucin-power-essence.jpg",
+      "page": "https://www.cosrx.com/products/advanced-snail-96-mucin-power-essence-new-original"
+    },
+    "beauty-of-joseon-relief-sun-rice-niacinamide": {
+      "src": "/assets/products/beauty-of-joseon-relief-sun-rice-niacinamide.jpg",
+      "page": "https://beautyofjoseon.com/products/relief-sun-rice-probiotics"
+    },
+    "naturium-niacinamide-serum-12-plus-zinc-2": {
+      "src": "/assets/products/naturium-niacinamide-serum-12-plus-zinc-2.jpg",
+      "page": "https://naturium.com/products/niacinamide-serum-12-plus-zinc-2"
+    },
+    "drunk-elephant-protini-polypeptide-cream": {
+      "src": "/assets/products/drunk-elephant-protini-polypeptide-cream.jpg",
+      "page": "https://www.drunkelephant.com/collections/moisturizers/protini-polypeptide-firming-refillable-moisturizer-999DE00000103.html"
+    },
+    "eucerin-dermopure-clinical-nettoyant-purifiant": {
+      "src": "/assets/products/eucerin-dermopure-clinical-nettoyant-purifiant.jpg",
+      "page": "https://www.eucerin.fr/nos-produits/dermopure-clinical/nettoyant-purifiant"
+    },
+    "vichy-normaderm-gel-nettoyant-purifiant-intense": {
+      "src": "/assets/products/vichy-normaderm-gel-nettoyant-purifiant-intense.jpg",
+      "page": "https://www.vichy.fr/tous-les-produits/soins-de-la-peau/nettoyants-et-toniques-visage/acne/normaderm-gel-nettoyant-purifiant-en-profondeur"
+    },
+    "garnier-pure-active-gel-nettoyant-charbon": {
+      "src": "/assets/products/garnier-pure-active-gel-nettoyant-charbon.jpg",
+      "page": "https://www.garnier.fr/nos-marques/soin-du-visage/pure-active/pureactive-gel-nettoyant-charbon"
+    }
+  }
+}
