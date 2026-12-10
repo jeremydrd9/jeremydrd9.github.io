@@ -1,0 +1,63 @@
+database;language;keyword;english_meaning;cluster;volume;kd;intent;source_report
+ro;ro;comedogenic;comedogenic;tool;170;17;1;phrase_these
+ro;ro;ulei de cocos comedogenic;coconut oil comedogenic;tool;20;0;;phrase_these
+ro;ro;ulei de argan comedogenic;argan oil comedogenic;tool;0;0;;phrase_these
+ro;ro;niacinamida;niacinamide;other;2400;17;1;phrase_these
+ro;ro;vitamina c si retinol;vitamin C and retinol;pair;10;0;;phrase_these
+ro;ro;niacinamida si vitamina c;niacinamide and vitamin C;pair;0;0;;phrase_these
+ro;ro;retinol;retinol;timeline;12100;16;1;phrase_these
+ro;ro;tretinoin;tretinoin;timeline;9900;20;1;phrase_these
+ro;ro;adapalena;adapalene;timeline;50;17;1;phrase_these
+ro;ro;differin;Differin;timeline;1000;28;1;phrase_these
+ro;ro;acid azelaic;azelaic acid;timeline;2900;28;1/3;phrase_these
+ro;ro;peroxid de benzoil;benzoyl peroxide;timeline;3600;21;1;phrase_these
+ro;ro;acid salicilic acnee;salicylic acid acne;timeline;20;0;;phrase_these
+ro;ro;effaclar duo;Effaclar Duo;brand;3600;14;1;phrase_these
+ro;ro;skinoren;Skinoren;brand;8100;20;1;phrase_these
+ro;ro;epiduo;Epiduo;brand;6600;20;1;phrase_these
+ro;ro;roaccutane;Roaccutane;timeline;8100;20;1;phrase_these
+ro;ro;izotretinoin;isotretinoin;timeline;110;18;1;phrase_these
+ro;ro;acnee;acne;type;3600;22;1;phrase_these
+ro;ro;cauze acnee;acne causes;trigger;110;23;1;phrase_these
+ro;ro;acnee pe barbie;acne on chin;zone;30;0;;phrase_these
+ro;ro;acnee pe frunte;acne on forehead;zone;20;0;;phrase_these
+ro;ro;acnee pe spate;acne on back;zone;320;13;1;phrase_these
+ro;ro;acnee hormonala;hormonal acne;type;1000;14;1;phrase_these
+ro;ro;acnee chistica;cystic acne;type;720;18;1;phrase_these
+ro;ro;acnee adulti;adult acne;type;40;0;;phrase_these
+ro;ro;cicatrici acnee;acne scars;type;260;11;1;phrase_these
+ro;ro;cicatrici acneice;acne scars (adj);type;260;11;1;phrase_these
+ro;ro;puncte negre;blackheads;type;720;14;1;phrase_these
+ro;ro;puncte negre pe nas;blackheads on nose;zone;590;14;1;phrase_these
+ro;ro;coabe;boils (not acne);other;10;0;;phrase_these
+ro;ro;coi;pimples (slang);type;1000;20;1;phrase_these
+ro;ro;cum scapi de acnee;how to get rid of acne;type;170;10;1;phrase_these
+ro;ro;acnee lactate;acne dairy;trigger;0;0;;phrase_these
+ro;ro;acnee stres;acne stress;trigger;0;0;;phrase_these
+ro;ro;rutina de ingrijire a fetei;face care routine;routine;0;0;;phrase_these
+ro;ro;rutina skincare;skincare routine;routine;210;13;1;phrase_these
+ro;ro;test tip de ten;skin type test;tool;20;0;;phrase_these
+ro;ro;analiza tenului;skin analysis;tool;20;0;;phrase_these
+ro;ro;cerave acnee;CeraVe acne;brand;320;11;1;phrase_these
+ro;ro;la roche posay acnee;La Roche-Posay acne;brand;140;12;1;phrase_these
+ro;ro;the ordinary;The Ordinary;brand;6600;21;1;phrase_these
+ro;ro;paula's choice;Paula's Choice;brand;3600;24;1/3;phrase_these
+ro;ro;fungal acne;fungal acne;tool;880;46;1;phrase_these
+ro;ro;acnee fungica;fungal acne (local);tool;590;23;1;phrase_these
+ro;ro;skin purging;skin purging;timeline;90;28;1;phrase_these
+ro;ro;gina;chicken/hen skin? ambiguous, likely not acne;other;1300;35;1;phrase_these
+ro;ro;sebum;sebum;other;720;15;1;phrase_these
+ro;ro;ten gras;oily skin;routine;260;11;1;phrase_these
+ro;ro;acneea bebelusului;baby acne;type;1900;16;;phrase_fullsearch
+ro;ro;acnee vulgara;acne vulgaris;type;1000;17;;phrase_fullsearch
+ro;ro;cea mai buna crema pentru acnee;best acne cream;other;1000;16;;phrase_fullsearch
+ro;ro;crema pentru acnee;acne cream;other;1000;14;;phrase_fullsearch
+ro;ro;normens acnee;Normens (local brand) acne;brand;1000;22;;phrase_fullsearch
+ro;ro;crema acnee;acne cream;other;880;13;;phrase_fullsearch
+ro;ro;acnee rozacee;acne rosacea;type;720;16;;phrase_fullsearch
+ro;ro;plasturi acnee;acne patches;other;590;15;;phrase_fullsearch
+ro;ro;tratament acnee;acne treatment;other;590;18;;phrase_fullsearch
+ro;ro;acnee comedoniana;comedonal acne;type;480;14;;phrase_fullsearch
+ro;ro;acnee felina;feline acne (pets);other;480;10;;phrase_fullsearch
+ro;ro;gerovital stop acnee;Gerovital Stop Acnee (local brand);brand;480;12;;phrase_fullsearch
+ro;ro;pastile acnee;acne pills;other;320;22;;phrase_fullsearch

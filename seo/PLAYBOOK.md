@@ -64,6 +64,15 @@ Projet `32299752`. Outils : `keyword_research`, `organic_research`, `competitors
 - Lecture seule côté projet : ne crée pas de projet, ne relance pas d'audit, ne modifie pas la campagne de suivi sans demande de Jérémy.
 - Données de référence : `seo/research/semrush-2026-12-10.md`. Les sujets de `seo/backlog.json` portent un champ `semrush`.
 
+## Langues : ordre d'ouverture (étude multi-pays du 10 déc 2026)
+
+Source : `seo/research/markets/SYNTHESE.md` et `all.csv` (1 835 mots-clés, 23 pays).
+- Langues de contenu aujourd'hui : anglais, allemand, français (`CONTENT_LANGS`).
+- Ordre d'ouverture, une langue toutes les deux semaines, **seulement sur feu vert de Jérémy** : italien, polonais, espagnol (vocabulaire du Mexique), portugais (du Brésil), puis néerlandais, suédois, roumain, tchèque. Coréen : non (Naver).
+- Lot de départ d'une langue : les outils qui ont une demande dans cette langue, plus 4 guides choisis par volume dans `all.csv` (zones, comédons fermés, acné hormonale, acné fongique).
+- Un guide n'a une version que dans les langues ouvertes où `langs_with_demand` ou `all.csv` montre au moins 300 recherches par mois. Les guides « does X cause acne » restent en anglais.
+- Un guide et toutes ses versions comptent pour une page dans le rythme hebdomadaire.
+
 ## Écrire un guide
 
 1. Prends le premier sujet `todo` de `seo/backlog.json`. Passe-le à `doing`.

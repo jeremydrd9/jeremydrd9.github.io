@@ -1,0 +1,46 @@
+database;language;keyword;english_meaning;cluster;volume;kd;intent;source_report
+il;he;קומדוגני;comedogenic;tool;20;0;;phrase_these
+il;he;ניאצינמיד;niacinamide;other;1300;11;1;phrase_these
+il;he;רטינול;retinol;timeline;3600;13;1;phrase_these
+il;he;טרטינואין;tretinoin;timeline;590;15;1;phrase_these
+il;he;אדפלן;Differin (Adaplen);timeline;390;19;1;phrase_these
+il;he;differin;Differin;timeline;320;54;1;phrase_these
+il;he;חומצה סליצילית;salicylic acid;timeline;4400;10;1;phrase_these
+il;he;בנזויל פרוקסיד;benzoyl peroxide;timeline;0;0;;phrase_these
+il;he;skinoren;Skinoren;brand;880;16;1;phrase_these
+il;he;epiduo;Epiduo;brand;320;21;1;phrase_these
+il;he;רואקטן;Roaccutane (Hebrew);timeline;20;0;;phrase_these
+il;he;roaccutane;Roaccutane;timeline;210;0;;phrase_these
+il;he;אקנה;acne;type;2400;22;1;phrase_these
+il;he;בגרות;adulthood/matriculation exam, mostly NOT acne (pimples slang);other;2900;36;1;phrase_these
+il;he;אקנה הורמונלית;hormonal acne;type;90;0;;phrase_these
+il;he;אקנה ציסטית;cystic acne;type;90;0;;phrase_these
+il;he;נקודות שחורות;blackheads;type;30;0;;phrase_these
+il;he;איך להיפטר מאקנה;how to get rid of acne;type;70;0;;phrase_these
+il;he;בגרות תזונה;acne diet;trigger;0;0;;phrase_these
+il;he;שגרת טיפוח פנים;facial care routine;routine;480;9;1;phrase_these
+il;he;skincare routine;skincare routine;routine;320;52;1;phrase_these
+il;he;ניתוח עור;skin analysis;tool;0;0;;phrase_these
+il;he;cerave;CeraVe;brand;8100;24;1;phrase_these
+il;he;la roche posay;La Roche-Posay;brand;5400;48;1/2;phrase_these
+il;he;the ordinary;The Ordinary;brand;6600;24;2;phrase_these
+il;he;paula's choice;Paula's Choice;brand;480;29;2;phrase_these
+il;he;fungal acne;fungal acne;tool;210;0;;phrase_these
+il;he;yuka;Yuka app;app;320;50;1;phrase_these
+il;he;פצעונים;pimples;type;170;0;;phrase_these
+il;he;פצעונים בפנים;pimples on face;zone;260;10;1;phrase_these
+il;he;פצעונים בגב;pimples on back;zone;110;0;;phrase_these
+il;he;פצעי בגרות;adult/teen pimples (bagrut pimples);type;480;13;1;phrase_these
+il;he;איך להיפטר מפצעונים;how to get rid of pimples;type;20;0;;phrase_these
+il;he;פצעונים במצח;pimples on forehead;zone;210;0;;phrase_these
+il;he;צלקות אקנה;acne scars;type;1000;9;;phrase_fullsearch
+il;he;אקנה בגב;acne on back;zone;720;7;;phrase_fullsearch
+il;he;אקנה הורמונלי;hormonal acne;type;720;11;;phrase_fullsearch
+il;he;טיפול בצלקות אקנה;acne scar treatment;type;590;10;;phrase_fullsearch
+il;he;אקנה בפנים;acne on face;zone;480;22;;phrase_fullsearch
+il;he;אקנה תינוקות;baby acne;type;390;19;;phrase_fullsearch
+il;he;אקנה בישבן;acne on buttocks;zone;320;9;;phrase_fullsearch
+il;he;דרמלוסופי אקנה;Dermalosophy acne (local brand);brand;320;9;;phrase_fullsearch
+il;he;מה זה אקנה;what is acne;type;320;11;;phrase_fullsearch
+il;he;סוגי אקנה;types of acne;type;260;10;;phrase_fullsearch
+il;he;פוסט אקנה;post acne;type;260;10;;phrase_fullsearch

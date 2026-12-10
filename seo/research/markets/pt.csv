@@ -1,0 +1,120 @@
+database;language;keyword;english_meaning;cluster;volume;kd;intent;source_report
+br;pt-BR;comedogênico;comedogenic;tool;1000;17;informational;phrase_these
+br;pt-BR;comedogenico;comedogenic (no accent);tool;1600;17;informational;phrase_these
+br;pt-BR;óleo de coco é comedogênico;is coconut oil comedogenic;tool;0;0;;phrase_these
+br;pt-BR;não comedogênico;non comedogenic;tool;720;15;informational;phrase_these
+br;pt-BR;o que é comedogênico;what is comedogenic;tool;480;14;informational;phrase_these
+br;pt-BR;lista de ingredientes comedogênicos;comedogenic ingredients list;tool;0;0;;phrase_these
+br;pt-BR;hidratante não comedogênico;non comedogenic moisturizer;tool;720;17;informational;phrase_fullsearch
+br;pt-BR;protetor solar não comedogênico;non comedogenic sunscreen;tool;590;15;informational;phrase_fullsearch
+br;pt-BR;acne comedogênica;comedogenic acne;tool;390;16;informational;phrase_fullsearch
+br;pt-BR;base não comedogênica;non comedogenic foundation;tool;320;21;informational;phrase_fullsearch
+br;pt-BR;comedogênico o que é;comedogenic what is;tool;320;14;informational;phrase_fullsearch
+br;pt-BR;hidratantes não comedogênicos;non comedogenic moisturizers;tool;320;14;informational;phrase_fullsearch
+br;pt-BR;comedogênicas;comedogenic (fem. pl.);tool;260;14;informational;phrase_fullsearch
+br;pt-BR;acne fúngica;fungal acne;tool;480;37;informational;phrase_these
+br;pt-BR;acne fúngica tratamento;fungal acne treatment;tool;210;28;informational;phrase_these
+br;pt-BR;foliculite por malassezia;malassezia folliculitis;tool;590;22;informational;phrase_these
+br;pt-BR;rotina de skincare;skincare routine;routine;2400;15;informational;phrase_these
+br;pt-BR;rotina de skincare pele oleosa;skincare routine oily skin;routine;110;18;informational;phrase_these
+br;pt-BR;ordem skincare;skincare order;routine;590;23;informational;phrase_these
+br;pt-BR;skincare rotina noite;skincare night routine;routine;20;0;;phrase_these
+br;pt-BR;niacinamida com retinol;niacinamide with retinol;pair;50;0;;phrase_these
+br;pt-BR;vitamina c com retinol;vitamin C with retinol;pair;110;15;informational;phrase_these
+br;pt-BR;niacinamida com vitamina c;niacinamide with vitamin C;pair;70;0;;phrase_these
+br;pt-BR;ácido salicílico com retinol;salicylic acid with retinol;pair;20;0;;phrase_these
+br;pt-BR;o que não misturar com retinol;what not to mix with retinol;pair;20;0;;phrase_these
+br;pt-BR;teste de tipo de pele;skin type test;tool;20;0;;phrase_these
+br;pt-BR;qual meu tipo de pele;what is my skin type;tool;50;0;;phrase_these
+br;pt-BR;análise de pele online;skin analysis online;tool;30;0;;phrase_these
+br;pt-BR;tretinoína antes e depois;tretinoin before and after;timeline;480;36;informational;phrase_these
+br;pt-BR;adapaleno antes e depois;adapalene before and after;timeline;1000;28;informational;phrase_these
+br;pt-BR;adapaleno quanto tempo para fazer efeito;how long adapalene takes;timeline;40;0;;phrase_these
+br;pt-BR;ácido azelaico antes e depois;azelaic acid before and after;timeline;1000;31;informational;phrase_these
+br;pt-BR;ácido azelaico acne;azelaic acid acne;timeline;20;0;;phrase_these
+br;pt-BR;peróxido de benzoíla antes e depois;benzoyl peroxide before and after;timeline;320;30;informational;phrase_these
+br;pt-BR;ácido salicílico antes e depois;salicylic acid before and after;timeline;590;20;informational;phrase_these
+br;pt-BR;niacinamida antes e depois;niacinamide before and after;timeline;1000;16;informational;phrase_these
+br;pt-BR;retinol antes e depois;retinol before and after;timeline;1900;32;informational;phrase_these
+br;pt-BR;isotretinoína antes e depois;isotretinoin before and after;timeline;210;30;informational;phrase_these
+br;pt-BR;roacutan antes e depois;Roaccutane before and after;timeline;4400;27;informational;phrase_these
+br;pt-BR;roacutan;Roaccutane;brand;110000;37;informational;phrase_these
+br;pt-BR;isotretinoína;isotretinoin;brand;12100;26;informational;phrase_these
+br;pt-BR;espironolactona acne;spironolactone acne;brand;3600;21;informational;phrase_these
+br;pt-BR;differin;Differin;brand;3600;22;informational;phrase_these
+br;pt-BR;epiduo;Epiduo;brand;40500;26;informational;phrase_these
+br;pt-BR;effaclar duo;Effaclar Duo;brand;2400;24;informational/navigational;phrase_these
+br;pt-BR;acnase;Acnase (local acne gel);brand;6600;16;informational;phrase_these
+br;pt-BR;purging pele;skin purging;timeline;210;19;informational;phrase_these
+br;pt-BR;purging skincare;purging skincare;timeline;10;0;;phrase_these
+br;pt-BR;quanto tempo dura o purging;how long purging lasts;timeline;20;0;;phrase_these
+br;pt-BR;leite causa acne;does milk cause acne;trigger;90;17;informational;phrase_these
+br;pt-BR;açúcar causa acne;does sugar cause acne;trigger;0;0;;phrase_these
+br;pt-BR;chocolate causa acne;does chocolate cause acne;trigger;20;0;;phrase_these
+br;pt-BR;whey protein causa acne;does whey cause acne;trigger;10;0;;phrase_these
+br;pt-BR;creatina causa acne;does creatine cause acne;trigger;50;0;;phrase_these
+br;pt-BR;estresse causa acne;does stress cause acne;trigger;70;0;;phrase_these
+br;pt-BR;café causa acne;does coffee cause acne;trigger;20;0;;phrase_these
+br;pt-BR;anticoncepcional causa acne;does the pill cause acne;trigger;0;0;;phrase_these
+br;pt-BR;parar anticoncepcional acne;stopping the pill acne;trigger;0;0;;phrase_these
+br;pt-BR;protetor solar causa acne;does sunscreen cause acne;trigger;0;0;;phrase_these
+br;pt-BR;máscara causa acne;do masks cause acne;trigger;0;0;;phrase_these
+br;pt-BR;maquiagem causa acne;does makeup cause acne;trigger;10;0;;phrase_these
+br;pt-BR;o que causa acne;what causes acne;trigger;260;33;informational;phrase_these
+br;pt-BR;causas da acne;causes of acne;trigger;40;0;;phrase_these
+br;pt-BR;alimentos que causam acne;foods that cause acne;trigger;140;13;informational;phrase_these
+br;pt-BR;acne hormonal;hormonal acne;type;2900;22;informational;phrase_these
+br;pt-BR;acne cística;cystic acne;type;1900;27;informational;phrase_these
+br;pt-BR;cravos;blackheads/comedones;type;8100;36;informational;phrase_these
+br;pt-BR;cravos brancos;whiteheads;type;1000;21;informational;phrase_these
+br;pt-BR;cravos pretos;blackheads;type;320;31;informational;phrase_these
+br;pt-BR;como tirar cravos;how to remove blackheads;type;1300;32;informational;phrase_these
+br;pt-BR;espinhas;pimples;type;4400;23;informational;phrase_these
+br;pt-BR;espinha;pimple;type;14800;24;informational;phrase_these
+br;pt-BR;como tirar espinha;how to remove a pimple;type;2400;24;informational;phrase_these
+br;pt-BR;espinha no queixo;pimple on chin;zone;3600;20;informational;phrase_these
+br;pt-BR;espinha na testa;pimple on forehead;zone;2400;21;informational;phrase_these
+br;pt-BR;espinha na bochecha;pimple on cheek;zone;1600;20;informational;phrase_these
+br;pt-BR;espinhas nas costas;back acne;zone;5400;22;informational;phrase_these
+br;pt-BR;mapa facial acne;acne face map;zone;0;0;;phrase_these
+br;pt-BR;cicatrizes de acne;acne scars;type;1000;13;informational;phrase_these
+br;pt-BR;manchas de acne;acne marks;type;1000;15;informational;phrase_these
+br;pt-BR;como tirar manchas de espinha;remove pimple marks;type;390;19;informational;phrase_these
+br;pt-BR;como acabar com espinhas;how to get rid of pimples;type;1900;30;informational;phrase_these
+br;pt-BR;como tirar espinha rápido;remove pimple fast;type;40;0;;phrase_these
+br;pt-BR;espinha da noite pro dia;pimple overnight;type;0;0;;phrase_these
+br;pt-BR;acne em homens;acne in men;type;0;0;;phrase_these
+br;pt-BR;acne adulta;adult acne;type;880;20;informational;phrase_these
+br;pt-BR;acne na adolescência;teen acne;type;110;19;informational;phrase_these
+br;pt-BR;app acne;acne app;app;0;0;;phrase_these
+br;pt-BR;yuka;Yuka app;app;3600;50;informational;phrase_these
+br;pt-BR;cerave acne;CeraVe acne;brand;590;29;informational/commercial;phrase_these
+br;pt-BR;la roche posay acne;La Roche-Posay acne;brand;170;24;navigational;phrase_these
+br;pt-BR;the ordinary acne;The Ordinary acne;brand;30;0;;phrase_these
+br;pt-BR;episol;Episol (local sunscreen brand);brand;12100;28;informational;phrase_these
+br;pt-BR;dermage;Dermage (local derma brand);brand;22200;35;transactional;phrase_these
+br;pt-BR;sallve;Sallve (local skincare brand);brand;74000;52;navigational;phrase_these
+br;pt-BR;adesivo para espinha;pimple patch;other;49500;29;;phrase_fullsearch
+br;pt-BR;espinha interna;deep/internal pimple;type;18100;21;;phrase_fullsearch
+br;pt-BR;pomada para espinha;pimple ointment;other;12100;27;;phrase_fullsearch
+br;pt-BR;adesivo de espinha;pimple patch;other;9900;24;;phrase_fullsearch
+br;pt-BR;cravos e espinhas;blackheads and pimples;type;8100;31;;phrase_fullsearch
+br;pt-BR;adesivo espinha;pimple patch;other;6600;28;;phrase_fullsearch
+pt;pt-PT;borbulhas;pimples (PT word);type;1000;15;informational;phrase_these
+pt;pt-PT;pontos negros;blackheads (PT word);type;1000;14;informational;phrase_these
+pt;pt-PT;acne;acne;type;2900;41;informational;phrase_these
+pt;pt-PT;comedogénico;comedogenic (PT spelling);tool;140;21;informational;phrase_these
+pt;pt-PT;rotina de skincare;skincare routine;routine;170;13;informational;phrase_these
+pt;pt-PT;rotina de cuidados de pele;skin care routine (PT);routine;0;0;;phrase_these
+pt;pt-PT;acne hormonal;hormonal acne;type;720;17;informational;phrase_these
+pt;pt-PT;borbulhas no queixo;pimples on chin;zone;210;27;informational;phrase_these
+pt;pt-PT;como tirar pontos negros;how to remove blackheads;type;210;25;informational;phrase_these
+pt;pt-PT;cicatrizes de acne;acne scars;type;260;14;informational;phrase_these
+pt;pt-PT;isotretinoína;isotretinoin;brand;6600;36;informational;phrase_these
+pt;pt-PT;roacutan;Roaccutane;brand;2900;34;informational;phrase_these
+pt;pt-PT;epiduo;Epiduo;brand;1900;23;informational;phrase_these
+pt;pt-PT;effaclar duo;Effaclar Duo;brand;1300;14;informational;phrase_these
+pt;pt-PT;skinoren;Skinoren (azelaic acid);brand;1900;15;informational;phrase_these
+pt;pt-PT;niacinamida;niacinamide;other;6600;19;informational;phrase_these
+pt;pt-PT;cerave acne;CeraVe acne;brand;880;19;informational/commercial;phrase_these
+pt;pt-PT;acne fúngica;fungal acne;tool;260;24;informational;phrase_these

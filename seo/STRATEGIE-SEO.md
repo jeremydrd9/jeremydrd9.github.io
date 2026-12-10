@@ -195,6 +195,10 @@ Les chiffres viennent de `seo/research/semrush-2026-12-10.md`. Ce plan remplace 
 
 **Ce qu'on ne fait pas** : sujets sur ordonnance (isotrétinoïne, spironolactone) et grossesse sans relecteur santé, faux avis pour valider les données structurées, photos avant/après de personnes sans leur accord.
 
+## 10 ter. Plan multilingue (10 déc 2026)
+
+L'étude par pays et le plan par langue sont dans `seo/research/markets/SYNTHESE.md`. En bref : Italie, Pologne, Brésil et Mexique pèsent autant que les États-Unis ou l'Allemagne avec une difficulté plus basse ; on ouvre ces quatre langues après avoir fini le socle anglais, allemand, français.
+
 ## 11. Ce qu'il me faut de ta part
 
 1. **Ahrefs ou Semrush** : un seul suffit. Ahrefs est déjà installé dans cette app, il reste à l'autoriser avec `/mcp` (abonnement payant requis, prix à vérifier).

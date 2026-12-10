@@ -1,0 +1,57 @@
+database;language;keyword;english_meaning;cluster;volume;kd;intent;source_report
+fi;Finnish;akne;acne;type;2400;17;1;phrase_these
+fi;Finnish;finnit;pimples;type;170;13;1;phrase_these
+fi;Finnish;aknen hoito;acne treatment;other;1000;19;1;phrase_these
+fi;Finnish;hormonaalinen akne;hormonal acne;type;1300;14;1;phrase_these
+fi;Finnish;kystinen akne;cystic acne;type;720;14;1;phrase_these
+fi;Finnish;finnit leuassa;pimples on chin;zone;390;15;1;phrase_these
+fi;Finnish;finnit otsassa;pimples on forehead;zone;210;16;1;phrase_these
+fi;Finnish;finnit poskissa;pimples on cheeks;zone;140;15;1;phrase_these
+fi;Finnish;finnit rinnassa;pimples on chest;zone;140;12;1;phrase_these
+fi;Finnish;finnit takapuolessa;pimples on buttocks;zone;90;14;1;phrase_these
+fi;Finnish;finnien poisto;pimple removal;other;170;13;1;phrase_these
+fi;Finnish;finnistä eroon;get rid of pimples;other;20;0;;phrase_these
+fi;Finnish;finnistä eroon nopeasti;get rid of pimples fast;other;10;0;;phrase_these
+fi;Finnish;aknen syyt;causes of acne;trigger;20;0;;phrase_these
+fi;Finnish;akne ja ruokavalio;acne and diet;trigger;20;0;;phrase_these
+fi;Finnish;aiheuttaako maito aknea;does milk cause acne;trigger;0;0;;phrase_these
+fi;Finnish;ehkäisypillerit akne;birth control acne;trigger;20;0;;phrase_these
+fi;Finnish;aknearvet;acne scars;type;170;11;1;phrase_these
+fi;Finnish;aknearpien hoito;acne scar treatment;type;1000;13;1;phrase_these
+fi;Finnish;mustapäät;blackheads;type;1600;17;1;phrase_these
+fi;Finnish;mustapäiden poisto;blackhead removal;type;720;12;1;phrase_these
+fi;Finnish;mustapäät nenässä;blackheads on nose;zone;140;12;1;phrase_these
+fi;Finnish;komedogeeninen;comedogenic;tool;90;7;1;phrase_these
+fi;Finnish;ei-komedogeeninen;non-comedogenic;tool;20;0;;phrase_these
+fi;Finnish;ihonhoitorutiini;skincare routine;routine;110;12;1;phrase_these
+fi;Finnish;ihonhoitorutiini akne;acne routine;routine;20;0;;phrase_these
+fi;Finnish;ihotyyppitesti;skin type test;tool;10;0;;phrase_these
+fi;Finnish;ihoanalyysi;skin analysis;tool;210;17;1;phrase_these
+fi;Finnish;salisyylihappo;salicylic acid;other;4400;17;1;phrase_these
+fi;Finnish;atselaiinihappo;azelaic acid;other;1600;16;1;phrase_these
+fi;Finnish;bentsoyyliperoksidi;benzoyl peroxide;other;1300;17;1;phrase_these
+fi;Finnish;niasiiniamidi;niacinamide;other;1600;13;1;phrase_these
+fi;Finnish;retinoli;retinol;other;2900;19;1;phrase_these
+fi;Finnish;c-vitamiini ja retinoli;vitamin C and retinol;pair;0;0;;phrase_these
+fi;Finnish;tretinoiini;tretinoin;other;390;17;1;phrase_these
+fi;Finnish;adapaleeni;adapalene;other;720;16;1;phrase_these
+fi;Finnish;differin;Differin;brand;1000;16;1;phrase_these
+fi;Finnish;epiduo;Epiduo;brand;1600;16;1;phrase_these
+fi;Finnish;skinoren;Skinoren;brand;1900;17;1;phrase_these
+fi;Finnish;isotretinoiini;isotretinoin;other;4400;23;1;phrase_these
+fi;Finnish;roaccutane;Roaccutane;brand;210;40;1;phrase_these
+fi;Finnish;aknemycin;Aknemycin;brand;20;0;;phrase_these
+fi;Finnish;the ordinary akne;The Ordinary acne;brand;20;0;;phrase_these
+fi;Finnish;cerave akne;CeraVe acne;brand;110;10;1;phrase_these
+fi;Finnish;la roche-posay akne;La Roche-Posay acne;brand;20;0;;phrase_these
+fi;Finnish;skin purging;skin purging;timeline;20;0;;phrase_these
+fi;Finnish;aikuisiän akne;adult-age acne;type;590;16;;phrase_fullsearch
+fi;Finnish;akne lääke;acne medicine;other;390;15;;phrase_fullsearch
+fi;Finnish;hormonaalinen akne hoito;hormonal acne treatment;type;320;11;;phrase_fullsearch
+fi;Finnish;spironolaktoni akne;spironolactone acne;other;320;12;;phrase_fullsearch
+fi;Finnish;akne selässä;acne on back;zone;260;13;;phrase_fullsearch
+fi;Finnish;akne tyypit;acne types;type;260;16;;phrase_fullsearch
+fi;Finnish;akne voide;acne cream;other;260;7;;phrase_fullsearch
+fi;Finnish;kissan akne;cat acne (noise);other;260;9;;phrase_fullsearch
+fi;Finnish;selkä akne hoito;back acne treatment;zone;260;12;;phrase_fullsearch
+fi;Finnish;akne ihon hoito;acne skin care;routine;210;17;;phrase_fullsearch

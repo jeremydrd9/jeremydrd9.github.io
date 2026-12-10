@@ -1,0 +1,28 @@
+database;language;keyword;english_meaning;cluster;volume;kd;intent;source_report
+gr;el;κομμωδογόνο;comedogenic (not found as word);tool;0;0;;phrase_these
+gr;el;comedogenic;comedogenic;tool;40;19;1;phrase_these
+gr;el;ρετινόλη;retinol;timeline;4400;22;1;phrase_these
+gr;el;τρετινοΐνη;tretinoin;timeline;1300;16;1;phrase_these
+gr;el;αδαπαλένη;adapalene;timeline;110;15;1;phrase_these
+gr;el;differin;Differin;timeline;480;40;1/3;phrase_these
+gr;el;αζελαϊκό οξύ;azelaic acid;timeline;260;7;1;phrase_these
+gr;el;σαλικυλικό οξύ;salicylic acid;timeline;3600;17;1/3;phrase_these
+gr;el;υπεροξείδιο του βενζοϋλίου;benzoyl peroxide;timeline;0;0;;phrase_these
+gr;el;effaclar duo;Effaclar Duo;brand;2400;17;1;phrase_these
+gr;el;skinoren;Skinoren;brand;2900;17;1;phrase_these
+gr;el;epiduo;Epiduo;brand;2400;17;1;phrase_these
+gr;el;roaccutane;Roaccutane;timeline;320;33;1;phrase_these
+gr;el;ισοτρετινοΐνη;isotretinoin;timeline;1300;11;1;phrase_these
+gr;el;ακμή;acne;type;2900;20;2;phrase_these
+gr;el;ακμή στην πλάτη;acne on back;zone;30;0;;phrase_these
+gr;el;ορμονική ακμή;hormonal acne;type;480;10;1;phrase_these
+gr;el;κυστική ακμή;cystic acne;type;170;11;1;phrase_these
+gr;el;ακμή ενηλίκων;adult acne;type;210;10;1;phrase_these
+gr;el;ουλές ακμής;acne scars;type;0;0;;phrase_these
+gr;el;σπυράκια;pimples;type;1300;14;1/3;phrase_these
+gr;el;σπυριά στο πρόσωπο;pimples on face;zone;320;11;1;phrase_these
+gr;el;skincare routine;skincare routine;routine;1900;62;1;phrase_these
+gr;el;the ordinary;The Ordinary;brand;8100;17;1;phrase_these
+gr;el;paula's choice;Paula's Choice;brand;720;48;2;phrase_these
+gr;el;fungal acne;fungal acne;tool;480;36;1;phrase_these
+gr;el;yuka;Yuka app;app;720;50;2;phrase_these

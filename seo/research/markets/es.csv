@@ -1,0 +1,161 @@
+database;language;keyword;english_meaning;cluster;volume;kd;intent;source_report
+es;es;comedogénico;comedogenic;tool;260;16;informational;phrase_these
+es;es;ingredientes comedogénicos;comedogenic ingredients;tool;50;;;phrase_these
+es;es;lista de ingredientes comedogénicos;comedogenic ingredients list;tool;20;;;phrase_these
+es;es;aceite de coco comedogénico;coconut oil comedogenic;tool;10;;;phrase_these
+es;es;aceite de jojoba comedogénico;jojoba oil comedogenic;tool;20;;;phrase_these
+es;es;que significa comedogénico;comedogenic meaning;tool;30;;;phrase_these
+es;es;no comedogénico;non comedogenic;tool;140;17;informational;phrase_these
+es;es;acné fúngico;fungal acne;tool;10;;;phrase_these
+es;es;acné fúngico tratamiento;fungal acne treatment;tool;10;;;phrase_these
+es;es;malassezia foliculitis;malassezia folliculitis;tool;0;;;phrase_these
+es;es;foliculitis malassezia;malassezia folliculitis (word order);tool;210;25;informational;phrase_these
+es;es;productos para acné fúngico;fungal acne products;tool;0;;;phrase_these
+es;es;analizar ingredientes cosméticos;analyse cosmetic ingredients;tool;0;;;phrase_these
+es;es;rutina facial;facial routine;routine;1000;20;informational;phrase_these
+es;es;rutina facial piel grasa;facial routine oily skin;routine;50;;;phrase_these
+es;es;rutina de skincare;skincare routine;routine;720;24;informational;phrase_these
+es;es;orden rutina facial;facial routine order;routine;110;26;informational;phrase_these
+es;es;rutina facial mañana;morning facial routine;routine;30;;;phrase_these
+es;es;niacinamida y retinol;niacinamide and retinol;pair;480;16;informational;phrase_these
+es;es;vitamina c y retinol;vitamin C and retinol;pair;170;9;informational;phrase_these
+es;es;niacinamida y vitamina c;niacinamide and vitamin C;pair;880;17;informational;phrase_these
+es;es;ácido salicílico y retinol;salicylic acid and retinol;pair;30;;;phrase_these
+es;es;peróxido de benzoilo y retinol;benzoyl peroxide and retinol;pair;0;;;phrase_these
+es;es;que no mezclar con retinol;what not to mix with retinol;pair;20;;;phrase_these
+es;es;test tipo de piel;skin type test;tool;70;26;informational;phrase_these
+es;es;test de piel;skin test;tool;170;23;informational;phrase_these
+es;es;tipo de acné;acne type;type;10;;;phrase_these
+es;es;análisis de piel;skin analysis;tool;20;;;phrase_these
+es;es;análisis facial online;online face analysis;tool;20;;;phrase_these
+es;es;tretinoína antes y después;tretinoin before after;timeline;110;29;informational;phrase_these
+es;es;tretinoína cuanto tarda en hacer efecto;tretinoin how long to work;timeline;20;;;phrase_these
+es;es;adapaleno antes y después;adapalene before after;timeline;10;;;phrase_these
+es;es;ácido azelaico antes y después;azelaic acid before after;timeline;210;16;informational;phrase_these
+es;es;ácido azelaico acné;azelaic acid acne;timeline;10;;;phrase_these
+es;es;peróxido de benzoilo acné;benzoyl peroxide acne;timeline;0;;;phrase_these
+es;es;ácido salicílico acné;salicylic acid acne;timeline;10;;;phrase_these
+es;es;niacinamida antes y después;niacinamide before after;timeline;210;26;informational;phrase_these
+es;es;retinol antes y después;retinol before after;timeline;590;18;informational;phrase_these
+es;es;retinol cuanto tarda en hacer efecto;retinol how long to work;timeline;20;;;phrase_these
+es;es;effaclar duo;Effaclar Duo;brand;5400;28;informational;phrase_these
+es;es;effaclar duo antes y después;Effaclar Duo before after;brand;0;;;phrase_these
+es;es;epiduo;Epiduo;brand;5400;25;informational;phrase_these
+es;es;differin;Differin;brand;1300;27;informational;phrase_these
+es;es;isotretinoína antes y después;isotretinoin before after;timeline;10;;;phrase_these
+es;es;roacutan;Roaccutane (Spanish name);brand;5400;19;informational;phrase_these
+es;es;roacutan antes y después;Roacutan before after;timeline;10;;;phrase_these
+es;es;espironolactona acné;spironolactone acne;other;170;23;informational;phrase_these
+es;es;purga de la piel;skin purging;timeline;20;;;phrase_these
+es;es;purga retinol;retinol purge;timeline;30;;;phrase_these
+es;es;cuanto dura la purga de la piel;how long skin purge lasts;timeline;20;;;phrase_these
+es;es;purga o brote;purge or breakout;timeline;20;;;phrase_these
+es;es;lácteos acné;dairy acne;trigger;0;;;phrase_these
+es;es;leche y acné;milk and acne;trigger;0;;;phrase_these
+es;es;azúcar y acné;sugar and acne;trigger;0;;;phrase_these
+es;es;chocolate acné;chocolate acne;trigger;20;;;phrase_these
+es;es;café acné;coffee acne;trigger;0;;;phrase_these
+es;es;alcohol acné;alcohol acne;trigger;0;;;phrase_these
+es;es;mascarilla acné;mask acne;trigger;0;;;phrase_these
+es;es;maquillaje acné;makeup acne;trigger;0;;;phrase_these
+es;es;protector solar acné;sunscreen acne;trigger;0;;;phrase_these
+es;es;causas del acné;acne causes;trigger;10;;;phrase_these
+es;es;que causa el acné;what causes acne;trigger;0;;;phrase_these
+es;es;alimentos que causan acné;foods that cause acne;trigger;0;;;phrase_these
+es;es;acné hormonal;hormonal acne;type;480;42;informational;phrase_these
+es;es;acné quístico;cystic acne;type;20;;;phrase_these
+es;es;microquistes;microcysts;type;20;;;phrase_these
+es;es;comedones cerrados;closed comedones;type;1600;22;informational;phrase_these
+es;es;puntos negros;blackheads;type;3600;19;informational;phrase_these
+es;es;puntos blancos;whiteheads;type;590;21;informational;phrase_these
+es;es;acné adulto;adult acne;type;20;;;phrase_these
+es;es;acné en hombres;acne in men;type;0;;;phrase_these
+es;es;acné en mujeres;acne in women;type;0;;;phrase_these
+es;es;granos en la barbilla;pimples on chin;zone;1000;17;informational;phrase_these
+es;es;granos en la frente;pimples on forehead;zone;880;20;informational;phrase_these
+es;es;granos en la mandíbula;pimples on jawline;zone;30;;;phrase_these
+es;es;granos en la espalda;pimples on back;zone;1900;31;informational;phrase_these
+es;es;mapa facial acné;acne face map;zone;0;;;phrase_these
+es;es;cicatrices de acné;acne scars;other;20;;;phrase_these
+es;es;manchas de acné;acne marks;other;10;;;phrase_these
+es;es;como quitar el acné;how to get rid of acne;other;0;;;phrase_these
+es;es;acné;acne;type;2400;54;;phrase_fullsearch
+es;es;acnee;acne (misspelling/ESO term);other;1600;22;;phrase_fullsearch
+es;es;acné neonatal;neonatal acne;type;1000;17;;phrase_fullsearch
+es;es;espalda acné;back acne;zone;720;20;;phrase_fullsearch
+es;es;acnee y acneae;acne vs acneae (spelling);other;590;13;;phrase_fullsearch
+es;es;acnea;acne misspelling;other;480;44;;phrase_fullsearch
+es;es;beca acnee;beca acnee;other;390;18;;phrase_fullsearch
+es;es;eliminar cicatrices de acné profundas;remove deep acne scars;other;390;9;;phrase_fullsearch
+es;es;acné del sueño;sleep acne;type;320;54;;phrase_fullsearch
+es;es;acné severo;severe acne;type;320;35;;phrase_fullsearch
+es;es;cremas para el acné recomendadas por dermatólogos;derm-recommended acne creams;other;320;17;;phrase_fullsearch
+es;es;acné felino;feline acne;other;210;14;;phrase_fullsearch
+es;es;cicatrices acné;acne scars;other;210;17;;phrase_fullsearch
+es;es;doxiciclina acné;doxycycline acne;other;210;34;;phrase_fullsearch
+mx;es;espinillas;pimples/blackheads (MX);type;14800;30;;phrase_fullsearch
+mx;es;espinilla pierna;pimple on leg;zone;6600;31;;phrase_fullsearch
+mx;es;espinillas en la cara;pimples on face;zone;2900;29;;phrase_fullsearch
+mx;es;porque salen espinillas;why pimples appear;trigger;2400;35;;phrase_fullsearch
+mx;es;como quitar una espinilla enterrada;remove buried pimple;other;1600;34;;phrase_fullsearch
+mx;es;cremas para las espinillas;creams for pimples;other;1600;29;;phrase_fullsearch
+mx;es;crema para espinillas;cream for pimples;other;1300;26;;phrase_fullsearch
+mx;es;la mejor crema para barros y espinillas;best cream for barros and espinillas;other;1300;31;;phrase_fullsearch
+mx;es;espinillas en la espalda;pimples on back;zone;1000;38;;phrase_fullsearch
+mx;es;como quitar las espinillas de la cara;remove face pimples;other;880;21;;phrase_fullsearch
+mx;es;crema para barros y espinillas;cream for barros and espinillas;other;880;31;;phrase_fullsearch
+mx;es;espinillas en la cabeza;pimples on head;zone;880;19;;phrase_fullsearch
+mx;es;espinillas;;other;14800;30;informational;phrase_these
+mx;es;espinillas en la cara;;zone;2900;29;informational;phrase_these
+mx;es;espinillas en la frente;;zone;390;36;informational;phrase_these
+mx;es;espinillas en la barbilla;;zone;590;19;informational;phrase_these
+mx;es;espinillas en la espalda;;zone;1000;38;informational;phrase_these
+mx;es;barros;;other;1900;29;informational;phrase_these
+mx;es;barros en la cara;;zone;1900;19;informational;phrase_these
+mx;es;barros en la frente;;zone;260;27;informational;phrase_these
+mx;es;barros en la barbilla;;zone;390;22;informational;phrase_these
+mx;es;granos en la cara;;zone;5400;16;informational;phrase_these
+mx;es;granos en la espalda;;zone;4400;39;informational;phrase_these
+mx;es;granos en la barbilla;;zone;2400;19;informational;phrase_these
+mx;es;granos en la frente;;zone;2900;20;informational;phrase_these
+mx;es;puntos negros;;type;3600;25;informational;phrase_these
+mx;es;puntos negros en la nariz;;type;4400;19;informational;phrase_these
+mx;es;como quitar puntos negros;;type;1300;21;informational;phrase_these
+mx;es;puntos blancos;;type;590;46;informational;phrase_these
+mx;es;comedones cerrados;;type;5400;43;informational;phrase_these
+mx;es;acné;;other;8100;76;informational;phrase_these
+mx;es;acné hormonal;;type;1900;44;informational;phrase_these
+mx;es;acné quístico;;type;720;14;informational;phrase_these
+mx;es;acné en adultos;;other;320;32;informational;phrase_these
+mx;es;cicatrices de acné;;other;2400;30;informational;phrase_these
+mx;es;manchas de acné;;other;1600;26;informational;phrase_these
+mx;es;rutina facial;;routine;140;26;informational;phrase_these
+mx;es;rutina facial para piel grasa;;routine;10;0;informational;phrase_these
+mx;es;rutina de skincare;;routine;2900;28;informational;phrase_these
+mx;es;rutina de cuidado facial;;routine;30;15;informational;phrase_these
+mx;es;orden rutina facial;;routine;30;0;informational;phrase_these
+mx;es;comedogénico;;tool;5400;21;informational;phrase_these
+mx;es;no comedogénico;;tool;590;19;informational;phrase_these
+mx;es;niacinamida y retinol;;pair;320;18;informational;phrase_these
+mx;es;niacinamida y vitamina c;;pair;590;16;informational;phrase_these
+mx;es;vitamina c y retinol;;pair;20;0;informational;phrase_these
+mx;es;ácido azelaico;;other;9900;31;informational;phrase_these
+mx;es;ácido salicílico;;other;110000;41;informational;phrase_these
+mx;es;niacinamida;;other;60500;28;informational;phrase_these
+mx;es;retinol;;other;60500;29;informational;phrase_these
+mx;es;tretinoína;;other;74000;58;informational;phrase_these
+mx;es;adapaleno;;other;40500;20;informational;phrase_these
+mx;es;differin;;brand;2400;35;informational;phrase_these
+mx;es;epiduo;;brand;880;27;informational;phrase_these
+mx;es;effaclar duo;;brand;9900;28;informational;phrase_these
+mx;es;roacutan;;brand;3600;34;informational;phrase_these
+mx;es;isotretinoína;;other;2400;44;informational;phrase_these
+mx;es;espironolactona acné;;other;720;25;informational;phrase_these
+mx;es;test de piel;;tool;260;18;informational;phrase_these
+mx;es;test tipo de piel;;tool;110;11;informational;phrase_these
+mx;es;tipo de piel;;other;6600;26;informational;phrase_these
+mx;es;como quitar el acné;;other;8100;51;informational;phrase_these
+mx;es;como quitar un grano rápido;;other;480;19;informational;phrase_these
+mx;es;remedios para espinillas;;other;210;29;informational;phrase_these
+mx;es;foliculitis malassezia;;tool;140;25;informational;phrase_these
+mx;es;acné fúngico;;tool;0;0;informational;phrase_these

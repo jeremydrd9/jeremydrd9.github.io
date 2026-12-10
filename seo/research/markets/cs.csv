@@ -1,0 +1,68 @@
+database;language;keyword;english_meaning;cluster;volume;kd;intent;source_report
+cz;cs;komedogenní;comedogenic;tool;30;0;;phrase_these
+cz;cs;komedogenní oleje;comedogenic oils;tool;30;9;0;phrase_these
+cz;cs;komedogenní složky;comedogenic ingredients;tool;20;0;;phrase_these
+cz;cs;kokosový olej komedogenní;coconut oil comedogenic;tool;0;0;;phrase_these
+cz;cs;bambucké máslo komedogenní;shea butter comedogenic;tool;20;0;;phrase_these
+cz;cs;jojobový olej komedogenní;jojoba oil comedogenic;tool;30;0;;phrase_these
+cz;cs;arganový olej komedogenní;argan oil comedogenic;tool;20;0;;phrase_these
+cz;cs;niacinamid;niacinamide;other;5400;18;1;phrase_these
+cz;cs;niacinamid a retinol;niacinamide and retinol;pair;30;0;;phrase_these
+cz;cs;retinol;retinol;timeline;8100;15;2;phrase_these
+cz;cs;tretinoin;tretinoin;timeline;3600;21;2;phrase_these
+cz;cs;adapalen;adapalene;timeline;880;18;1;phrase_these
+cz;cs;differin;Differin;timeline;720;23;1;phrase_these
+cz;cs;kyselina azelaová;azelaic acid;timeline;2900;13;1;phrase_these
+cz;cs;benzoyl peroxid;benzoyl peroxide;timeline;1900;19;1;phrase_these
+cz;cs;kyselina salicylová akné;salicylic acid acne;timeline;30;13;1;phrase_these
+cz;cs;efaclar duo;Effaclar Duo;brand;480;16;1;phrase_these
+cz;cs;skinoren;Skinoren;brand;5400;22;1;phrase_these
+cz;cs;epiduo;Epiduo;brand;720;16;1;phrase_these
+cz;cs;roaccutane;Roaccutane;timeline;320;24;1;phrase_these
+cz;cs;akné;acne;type;1600;28;1;phrase_these
+cz;cs;akné příčiny;acne causes;trigger;20;0;;phrase_these
+cz;cs;akné na bradě;acne on chin;zone;260;10;1;phrase_these
+cz;cs;akné na čele;acne on forehead;zone;260;11;1;phrase_these
+cz;cs;akné na zádech;acne on back;zone;720;13;1;phrase_these
+cz;cs;akné v obličeji;acne on the face;zone;10;0;;phrase_these
+cz;cs;hormonální akné;hormonal acne;type;1000;11;1;phrase_these
+cz;cs;cystické akné;cystic acne;type;720;13;1;phrase_these
+cz;cs;akné dospělých;adult acne;type;0;0;;phrase_these
+cz;cs;akné jizvy;acne scars;type;20;0;;phrase_these
+cz;cs;jizvy po akné;scars after acne;type;720;13;1;phrase_these
+cz;cs;černé tečky;blackheads;type;390;10;1;phrase_these
+cz;cs;černé tečky na nose;blackheads on nose;zone;480;12;1;phrase_these
+cz;cs;beze;whiteheads/pimples (beze = meringue, ambiguous);type;720;26;2;phrase_these
+cz;cs;pupínky;pimples;type;140;13;1;phrase_these
+cz;cs;jak se zbavit pupínků;how to get rid of pimples;type;20;0;;phrase_these
+cz;cs;pupínky na bradě;pimples on chin;zone;20;0;;phrase_these
+cz;cs;pupínky na čele;pimples on forehead;zone;110;13;1;phrase_these
+cz;cs;jak se zbavit akné;how to get rid of acne;type;390;20;1;phrase_these
+cz;cs;akné strava;acne diet;trigger;20;0;;phrase_these
+cz;cs;akné mléko;acne milk;trigger;0;0;;phrase_these
+cz;cs;akné stres;acne stress;trigger;0;0;;phrase_these
+cz;cs;antikoncepce akné;birth control acne;trigger;20;0;;phrase_these
+cz;cs;skincare rutina;skincare routine;routine;480;13;1;phrase_these
+cz;cs;večerní péče o pleť;evening skin care;routine;30;8;1;phrase_these
+cz;cs;typ pleti test;skin type test;tool;20;0;;phrase_these
+cz;cs;analýza pleti;skin analysis;tool;390;13;1;phrase_these
+cz;cs;cerave akné;CeraVe acne;brand;110;22;2/3;phrase_these
+cz;cs;la roche posay akné;La Roche-Posay acne;brand;140;15;2;phrase_these
+cz;cs;the ordinary;The Ordinary;brand;5400;52;2;phrase_these
+cz;cs;paula's choice;Paula's Choice;brand;1300;18;1;phrase_these
+cz;cs;fungal acne;fungal acne;tool;590;47;1;phrase_these
+cz;cs;houbové akné;fungal acne (local);tool;20;0;;phrase_these
+cz;cs;co pomáhá na akné na obličeji;what helps acne on face;type;2400;8;;phrase_fullsearch
+cz;cs;akne;acne (no diacritics);type;1900;29;;phrase_fullsearch
+cz;cs;náplasti na akné;acne patches;other;1900;17;;phrase_fullsearch
+cz;cs;novorozenecké akné;newborn acne;type;1600;12;;phrase_fullsearch
+cz;cs;akné mycí gel na obličej proti mastnotě;acne face wash gel for oily skin;routine;1300;18;;phrase_fullsearch
+cz;cs;akné na tvářích příčina;acne on cheeks cause;zone;1300;13;;phrase_fullsearch
+cz;cs;co na jizvy po akné;what for acne scars;type;1300;12;;phrase_fullsearch
+cz;cs;jak se rychle zbavit akné v dekoltu;get rid of chest acne fast;zone;1000;10;;phrase_fullsearch
+cz;cs;krém na akné;acne cream;other;1000;14;;phrase_fullsearch
+cz;cs;mačkání akné youtube;popping acne youtube;other;1000;33;;phrase_fullsearch
+cz;cs;péče o pleť pro mastnou pleť se sklonem k akné;skincare for oily acne-prone skin;routine;1000;16;;phrase_fullsearch
+cz;cs;mytí obličeje pro pleť se sklonem k akné;face washing for acne-prone skin;routine;880;12;;phrase_fullsearch
+cz;cs;můžete mít akné z příliš častého mytí obličeje;acne from washing face too often;trigger;880;8;;phrase_fullsearch
+cz;cs;péče o obličej pro mastnou pleť se sklonem k akné;face care oily acne-prone skin;routine;880;11;;phrase_fullsearch

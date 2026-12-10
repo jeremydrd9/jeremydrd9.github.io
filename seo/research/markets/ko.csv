@@ -1,0 +1,50 @@
+database;language;keyword;english_meaning;cluster;volume;kd;intent;source_report
+kr;ko;여드름;acne;type;9900;34;1;phrase_these
+kr;ko;여드름 원인;acne causes;trigger;480;26;1;phrase_these
+kr;ko;여드름 흡입;acne suction;other;0;0;;phrase_these
+kr;ko;턱 여드름;chin acne;zone;1600;15;1;phrase_these
+kr;ko;이마 여드름;forehead acne;zone;1300;23;1;phrase_these
+kr;ko;볼 여드름;cheek acne;zone;590;18;1;phrase_these
+kr;ko;등 여드름;back acne;zone;390;22;1;phrase_these
+kr;ko;호르몬 여드름;hormonal acne;type;10;0;;phrase_these
+kr;ko;성인 여드름;adult acne;type;880;17;1;phrase_these
+kr;ko;화농성 여드름;pustular acne;type;8100;20;1;phrase_these
+kr;ko;여드름 화장품;acne cosmetics;other;390;23;1;phrase_these
+kr;ko;여드름 식습관;acne eating habits;trigger;20;0;;phrase_these
+kr;ko;여드름 스트레스;acne stress;trigger;30;0;;phrase_these
+kr;ko;여드름 우유;acne milk;trigger;20;0;;phrase_these
+kr;ko;여드름 피부과;acne dermatology clinic;other;590;11;1;phrase_these
+kr;ko;레티놀;retinol;timeline;12100;24;1;phrase_these
+kr;ko;트레티노인;tretinoin;timeline;2400;27;1;phrase_these
+kr;ko;살리실산;salicylic acid;timeline;4400;17;1;phrase_these
+kr;ko;이소트레티노인;isotretinoin;timeline;2400;15;1;phrase_these
+kr;ko;피부 타입 테스트;skin type test;tool;720;7;1;phrase_these
+kr;ko;피부 분석;skin analysis;tool;20;0;;phrase_these
+kr;ko;피부 진단;skin diagnosis;tool;170;11;1;phrase_these
+kr;ko;피부 분석 앱;skin analysis app;app;20;0;;phrase_these
+kr;ko;화장품 성분 분석;cosmetic ingredient analysis;tool;30;0;;phrase_these
+kr;ko;화해;Hwahae (cosmetics ingredient app);app;14800;59;2;phrase_these
+kr;ko;화해 앱;Hwahae app;app;260;31;1;phrase_these
+kr;ko;폴라 초이스;Paula's Choice;brand;1900;24;2;phrase_these
+kr;ko;마데카솔;Madecassol (scar cream);brand;5400;28;1;phrase_these
+kr;ko;진균성 여드름;fungal acne;tool;0;0;;phrase_these
+kr;ko;여드름 흉터;acne scars;type;8100;19;1;phrase_these
+kr;ko;여드름 자국 제거;acne mark removal;type;70;7;1;phrase_these
+kr;ko;피부과 여드름 치료;dermatology acne treatment;other;170;12;1;phrase_these
+kr;ko;여드름 갤러리;acne gallery (community);other;12100;23;;phrase_fullsearch
+kr;ko;좁쌀 여드름;millet-seed acne (closed comedones);type;9900;9;;phrase_fullsearch
+kr;ko;여드름 패치;acne patch;other;4400;19;;phrase_fullsearch
+kr;ko;여드름 없애는 법;how to get rid of acne;type;3600;21;;phrase_fullsearch
+kr;ko;여드름 종류;acne types;type;3600;16;;phrase_fullsearch
+kr;ko;결절성 여드름;nodular acne;type;2900;28;;phrase_fullsearch
+kr;ko;여드름 약;acne medicine;other;2900;20;;phrase_fullsearch
+kr;ko;여드름 연고;acne ointment;other;2900;19;;phrase_fullsearch
+kr;ko;여드름 흉터 없애는 법;how to remove acne scars;type;2900;17;;phrase_fullsearch
+kr;ko;두피 여드름;scalp acne;zone;2400;21;;phrase_fullsearch
+kr;ko;모낭염 여드름 구분;folliculitis vs acne;type;2400;17;;phrase_fullsearch
+kr;ko;여드름 흉터 디시;acne scars DC (forum);other;2400;26;;phrase_fullsearch
+kr;ko;여드름 흉터 없애는법;how to remove acne scars;type;2400;16;;phrase_fullsearch
+kr;ko;여드름 흉터 연고;acne scar ointment;other;2400;24;;phrase_fullsearch
+kr;ko;염증성 여드름;inflammatory acne;type;2400;10;;phrase_fullsearch
+kr;ko;속 여드름;inner/closed acne;type;1900;18;;phrase_fullsearch
+kr;ko;귀 여드름;ear acne;zone;1600;18;;phrase_fullsearch

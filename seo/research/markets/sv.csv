@@ -1,0 +1,59 @@
+database;language;keyword;english_meaning;cluster;volume;kd;intent;source_report
+se;Swedish;akne;acne;type;3600;40;1;phrase_these
+se;Swedish;finnar;pimples;type;1600;22;1;phrase_these
+se;Swedish;akne behandling;acne treatment;other;1000;43;0;phrase_these
+se;Swedish;hormonell akne;hormonal acne;type;720;20;1;phrase_these
+se;Swedish;cystisk akne;cystic acne;type;590;17;1;phrase_these
+se;Swedish;vuxenakne;adult acne;type;110;18;1;phrase_these
+se;Swedish;tonårsakne;teenage acne;type;20;0;;phrase_these
+se;Swedish;finnar på hakan;pimples on chin;zone;880;9;1;phrase_these
+se;Swedish;finnar i pannan;pimples on forehead;zone;480;13;1;phrase_these
+se;Swedish;finnar på kinden;pimples on cheek;zone;20;0;;phrase_these
+se;Swedish;finnar på ryggen;pimples on back;zone;880;12;1;phrase_these
+se;Swedish;finnar på bröstet;pimples on chest;zone;320;9;1;phrase_these
+se;Swedish;finnar på käken;pimples on jaw;zone;10;0;;phrase_these
+se;Swedish;bli av med finnar;get rid of pimples;other;30;16;1;phrase_these
+se;Swedish;bli av med finnar snabbt;get rid of pimples fast;other;90;12;1;phrase_these
+se;Swedish;vad orsakar akne;what causes acne;trigger;20;0;;phrase_these
+se;Swedish;orsaker till akne;causes of acne;trigger;20;0;;phrase_these
+se;Swedish;mat som ger akne;food that causes acne;trigger;0;0;;phrase_these
+se;Swedish;p-piller akne;birth control acne;trigger;50;13;1;phrase_these
+se;Swedish;pormaskar;blackheads;type;1900;15;1;phrase_these
+se;Swedish;mitesser;blackheads (loan);type;10;0;;phrase_these
+se;Swedish;pormaskar näsa;blackheads nose;zone;720;18;1;phrase_these
+se;Swedish;komedoner;comedones;type;880;13;1;phrase_these
+se;Swedish;komedogen;comedogenic;tool;110;9;1;phrase_these
+se;Swedish;kokosolja komedogen;coconut oil comedogenic;tool;0;0;;phrase_these
+se;Swedish;hudvårdsrutin;skincare routine;routine;480;13;1;phrase_these
+se;Swedish;hudvårdsrutin morgon;morning routine;routine;30;9;1;phrase_these
+se;Swedish;hudvårdsrutin ordning;routine order;routine;140;12;1;phrase_these
+se;Swedish;hudtyp test;skin type test;tool;20;0;;phrase_these
+se;Swedish;hudanalys;skin analysis;tool;210;11;1;phrase_these
+se;Swedish;salicylsyra;salicylic acid;other;6600;22;1;phrase_these
+se;Swedish;azelainsyra;azelaic acid;other;4400;21;1;phrase_these
+se;Swedish;bensoylperoxid;benzoyl peroxide;other;1900;18;1;phrase_these
+se;Swedish;niacinamid;niacinamide;other;6600;24;1;phrase_these
+se;Swedish;retinol;retinol;other;18100;25;1;phrase_these
+se;Swedish;c-vitamin och retinol;vitamin C and retinol;pair;10;0;;phrase_these
+se;Swedish;tretinoin;tretinoin;other;9900;32;1;phrase_these
+se;Swedish;adapalen;adapalene;other;1900;21;1;phrase_these
+se;Swedish;differin;Differin;brand;2900;22;1;phrase_these
+se;Swedish;epiduo;Epiduo;brand;5400;18;1;phrase_these
+se;Swedish;skinoren;Skinoren;brand;3600;16;1;phrase_these
+se;Swedish;isotretinoin;isotretinoin;other;9900;25;1;phrase_these
+se;Swedish;roaccutan;Roaccutane;brand;880;23;1;phrase_these
+se;Swedish;the ordinary akne;The Ordinary acne;brand;20;0;;phrase_these
+se;Swedish;la roche-posay akne;La Roche-Posay acne;brand;30;8;1,3;phrase_these
+se;Swedish;malassezia;malassezia;tool;1600;27;1;phrase_these
+se;Swedish;skin purging;skin purging;timeline;110;23;1;phrase_these
+se;Swedish;akne ärr;acne scars;type;1300;11;;phrase_fullsearch
+se;Swedish;akne medicin;acne medication;other;880;31;;phrase_fullsearch
+se;Swedish;akne kräm;acne cream;other;720;23;;phrase_fullsearch
+se;Swedish;papulopustulös akne;papulopustular acne;type;590;26;;phrase_fullsearch
+se;Swedish;akne på ryggen;acne on back;zone;390;13;;phrase_fullsearch
+se;Swedish;nodulocystisk akne;nodulocystic acne;type;390;24;;phrase_fullsearch
+se;Swedish;isotretinoin akne;isotretinoin acne;other;320;23;;phrase_fullsearch
+se;Swedish;akne kräm recept;prescription acne cream;other;260;37;;phrase_fullsearch
+se;Swedish;p piller mot akne;pill for acne;trigger;260;17;;phrase_fullsearch
+se;Swedish;spironolakton akne;spironolactone acne;other;260;12;;phrase_fullsearch
+se;Swedish;akn;acne (short/typo);type;210;34;;phrase_fullsearch

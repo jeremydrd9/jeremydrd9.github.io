@@ -1,0 +1,59 @@
+database;language;keyword;english_meaning;cluster;volume;kd;intent;source_report
+dk;Danish;akne;acne;type;1600;25;1;phrase_these
+dk;Danish;bumser;pimples;type;720;14;1;phrase_these
+dk;Danish;akne behandling;acne treatment;other;880;24;1;phrase_these
+dk;Danish;hormonel akne;hormonal acne;type;480;15;1;phrase_these
+dk;Danish;cystisk akne;cystic acne;type;390;12;1;phrase_these
+dk;Danish;voksenakne;adult acne;type;30;0;;phrase_these
+dk;Danish;bumser på hagen;pimples on chin;zone;320;11;1;phrase_these
+dk;Danish;bumser i panden;pimples on forehead;zone;170;10;1;phrase_these
+dk;Danish;bumser på kinden;pimples on cheek;zone;30;8;1;phrase_these
+dk;Danish;bumser på ryggen;pimples on back;zone;320;11;1;phrase_these
+dk;Danish;bumser på kæben;pimples on jaw;zone;20;0;;phrase_these
+dk;Danish;slip af med bumser;get rid of pimples;other;20;0;;phrase_these
+dk;Danish;slip af med bumser hurtigt;get rid of pimples fast;other;10;0;;phrase_these
+dk;Danish;akne og kost;acne and diet;trigger;10;0;;phrase_these
+dk;Danish;p-piller akne;birth control acne;trigger;20;0;;phrase_these
+dk;Danish;aknear;acne scars;type;480;12;1;phrase_these
+dk;Danish;aknear behandling;acne scar treatment;type;0;0;;phrase_these
+dk;Danish;hudorme;blackheads;type;880;13;1;phrase_these
+dk;Danish;hudorme på næsen;blackheads on nose;zone;390;10;1;phrase_these
+dk;Danish;komedoner;comedones;type;480;11;1;phrase_these
+dk;Danish;komedogen;comedogenic;tool;30;0;;phrase_these
+dk;Danish;ikke komedogen;non-comedogenic;tool;20;0;;phrase_these
+dk;Danish;hudplejerutine;skincare routine;routine;170;12;1;phrase_these
+dk;Danish;hudplejerutine aften;evening routine;routine;0;0;;phrase_these
+dk;Danish;hudplejerutine rækkefølge;routine order;routine;320;10;1;phrase_these
+dk;Danish;hudtype test;skin type test;tool;110;9;0;phrase_these
+dk;Danish;hudanalyse;skin analysis;tool;320;13;1;phrase_these
+dk;Danish;salicylsyre;salicylic acid;other;3600;33;1;phrase_these
+dk;Danish;azelainsyre;azelaic acid;other;1600;14;1;phrase_these
+dk;Danish;benzoylperoxid;benzoyl peroxide;other;1900;18;1;phrase_these
+dk;Danish;niacinamid;niacinamide;other;3600;15;1;phrase_these
+dk;Danish;retinol;retinol;other;5400;15;1;phrase_these
+dk;Danish;niacinamid og retinol;niacinamide and retinol;pair;20;0;;phrase_these
+dk;Danish;tretinoin;tretinoin;other;4400;16;1;phrase_these
+dk;Danish;adapalen;adapalene;other;720;18;1;phrase_these
+dk;Danish;differin;Differin;brand;390;33;1;phrase_these
+dk;Danish;epiduo;Epiduo;brand;1900;17;1,3;phrase_these
+dk;Danish;skinoren;Skinoren;brand;1000;16;1;phrase_these
+dk;Danish;isotretinoin;isotretinoin;other;5400;23;1;phrase_these
+dk;Danish;accutane;Accutane;brand;2400;29;1;phrase_these
+dk;Danish;aknenormin;Aknenormin;brand;30;26;1;phrase_these
+dk;Danish;la roche-posay akne;La Roche-Posay acne;brand;10;0;;phrase_these
+dk;Danish;skin purging;skin purging;timeline;20;0;;phrase_these
+dk;Danish;hudpleje app;skincare app;app;0;0;;phrase_these
+dk;Danish;solcreme til akne hud;sunscreen for acne skin;trigger;1300;11;;phrase_fullsearch
+dk;Danish;akne creme;acne cream;other;590;15;;phrase_fullsearch
+dk;Danish;akne piller;acne pills;other;320;21;;phrase_fullsearch
+dk;Danish;tetracyclin akne;tetracycline acne;other;320;27;;phrase_fullsearch
+dk;Danish;tetracyklin akne;tetracycline acne (spelling);other;320;23;;phrase_fullsearch
+dk;Danish;akne ar;acne scars;type;260;9;;phrase_fullsearch
+dk;Danish;akne medicin;acne medication;other;260;23;;phrase_fullsearch
+dk;Danish;creme mod akne;cream against acne;other;260;14;;phrase_fullsearch
+dk;Danish;akne på ryggen;acne on back;zone;210;10;;phrase_fullsearch
+dk;Danish;bumse plaster;pimple patch;other;1000;13;;phrase_fullsearch
+dk;Danish;hvorfor får man bumser på ryggen;why back pimples;zone;480;12;;phrase_fullsearch
+dk;Danish;bumser i hovedbunden;pimples on scalp;zone;390;11;;phrase_fullsearch
+dk;Danish;indvendige bumser;blind/inner pimples;type;390;12;;phrase_fullsearch
+dk;Danish;bumser på ballerne;pimples on buttocks;zone;320;10;;phrase_fullsearch

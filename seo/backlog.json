@@ -1,5 +1,5 @@
 {
-  "note": "File de sujets des guides. Ordre = priorité. Statuts : todo, doing, done, draft. Voir seo/PLAYBOOK.md. Champ semrush (10 déc 2026) : {pays: [recherches par mois, difficulté sur 100, requête si différente]}. Ordre refait le 10 déc 2026 : volume élevé et difficulté sous 30 d abord.",
+  "note": "File de sujets des guides. Ordre = priorité. Statuts : todo, doing, done, draft. Voir seo/PLAYBOOK.md. Champ semrush (10 déc 2026) : {pays: [recherches par mois, difficulté sur 100, requête si différente]}. Ordre refait le 10 déc 2026 : volume élevé et difficulté sous 30 d abord. Champ langs_with_demand (étude multi-pays du 10 déc 2026, seo/research/markets/SYNTHESE.md) : pays où le sujet a un volume ; une version n est écrite que dans les langues ouvertes (voir PLAYBOOK).",
   "guides": [
     {
       "key": "purging-vs-breakout",
@@ -15,6 +15,27 @@
       ]
     },
     {
+      "key": "acne-chin-forehead",
+      "topic": "Pimples on chin, forehead, cheeks: what the zone really tells you",
+      "queries": "what causes acne on chin; what causes acne on forehead; acne types and face zones; bouton menton signification; pickel am kinn bedeutung",
+      "cluster": "condition",
+      "status": "todo",
+      "source": "pushrank",
+      "semrush": {
+        "fr": [
+          1000,
+          22,
+          "bouton menton signification"
+        ],
+        "de": [
+          720,
+          21,
+          "pickel am kinn bedeutung"
+        ]
+      },
+      "langs_with_demand": "de 4400, br 3600, mx 2400, pl 1600, fr 1000, es 1000, nl 880, se 880"
+    },
+    {
       "key": "creatine-acne",
       "topic": "Does creatine cause acne",
       "queries": "does creatine cause acne",
@@ -26,6 +47,55 @@
           16
         ]
       }
+    },
+    {
+      "key": "closed-comedones",
+      "topic": "Closed comedones: what they are and how to get rid of them",
+      "queries": "how to get rid of closed comedones; closed comedones; microkystes; unterlagerungen",
+      "cluster": "types",
+      "status": "todo",
+      "semrush": {
+        "us": [
+          2900,
+          31
+        ],
+        "fr": [
+          480,
+          13,
+          "microkystes"
+        ],
+        "de": [
+          170,
+          9,
+          "unterlagerungen"
+        ]
+      },
+      "langs_with_demand": "kr 9900, uk 6600 (KD 22), pl 5400, us 2900, it 2400, es 1600, de 1300, fr 480"
+    },
+    {
+      "key": "fungal-acne-vs-acne",
+      "topic": "Fungal acne vs regular acne: how to tell",
+      "queries": "fungal acne vs closed comedones; fungal acne vs acne; acné fongique; pilzakne",
+      "cluster": "condition",
+      "status": "todo",
+      "semrush": {
+        "us": [
+          880,
+          15,
+          "fungal acne vs closed comedones"
+        ],
+        "fr": [
+          1000,
+          16,
+          "acné fongique"
+        ],
+        "de": [
+          480,
+          19,
+          "pilzakne"
+        ]
+      },
+      "langs_with_demand": "us 880+, de 5400 (fungal akne, KD 12), pl 4400, fr 1000, it 1000, ro 590"
     },
     {
       "key": "tretinoin-timeline",
@@ -55,6 +125,14 @@
       "note": "Requête « before and after » : les gens veulent voir une évolution. Pas de photos de patients sans droits. Frise semaine par semaine tirée des essais + lien vers le suivi photo de l app."
     },
     {
+      "key": "back-acne",
+      "topic": "Back acne: causes and what works",
+      "queries": "acné dans le dos; pickel am rücken; brufoli sulla schiena; espinhas nas costas; trądzik na plecach; granos en la espalda",
+      "cluster": "zone",
+      "status": "todo",
+      "langs_with_demand": "br 5400 (KD 22), mx 4400 (39), de 3600 (30), it 2400 (17), pl 2400 (14), fr 1900 (17), se 880 ; us trop dur (KD 47)"
+    },
+    {
       "key": "stress-acne",
       "topic": "Does stress cause acne",
       "queries": "does stress cause acne",
@@ -73,28 +151,51 @@
       }
     },
     {
-      "key": "fungal-acne-vs-acne",
-      "topic": "Fungal acne vs regular acne: how to tell",
-      "queries": "fungal acne vs closed comedones; fungal acne vs acne; acné fongique; pilzakne",
-      "cluster": "condition",
+      "key": "non-comedogenic-products",
+      "topic": "Non-comedogenic sunscreen, makeup, moisturizer: what the label means and how to check",
+      "queries": "non comedogenic spf; non comedogenic makeup; non comedogenic moisturizers for acne; fond de teint non comédogène; nicht komedogene gesichtscreme",
+      "cluster": "tool",
       "status": "todo",
       "semrush": {
         "us": [
-          880,
-          15,
-          "fungal acne vs closed comedones"
-        ],
+          8100,
+          17
+        ]
+      },
+      "langs_with_demand": "us 8100+4400+2900, fr 2200, de 1600, it 720, br 720",
+      "note": "Relié à l outil comédogène. Pas de classement « meilleur produit »."
+    },
+    {
+      "key": "cystic-acne",
+      "topic": "Cystic acne: what it is, what works, when to see a doctor",
+      "queries": "acné kystique; zystische akne; cystic acne",
+      "cluster": "types",
+      "status": "todo",
+      "semrush": {
         "fr": [
-          1000,
-          16,
-          "acné fongique"
+          1900,
+          23
         ],
         "de": [
-          480,
-          19,
-          "pilzakne"
+          2400,
+          16
         ]
-      }
+      },
+      "note": "Priorité FR et DE, où la difficulté est basse. EN seulement si les suggestions donnent un angle précis."
+    },
+    {
+      "key": "salicylic-acid-cause-acne",
+      "topic": "Can salicylic acid cause acne (and other products that break you out)",
+      "queries": "can salicylic acid cause acne; can irritation cause acne",
+      "cluster": "trigger",
+      "status": "todo",
+      "semrush": {
+        "us": [
+          2400,
+          11
+        ]
+      },
+      "langs_with_demand": "anglais seulement"
     },
     {
       "key": "azelaic-acid-timeline",
@@ -118,65 +219,13 @@
       }
     },
     {
-      "key": "cystic-acne",
-      "topic": "Cystic acne: what it is, what works, when to see a doctor",
-      "queries": "acné kystique; zystische akne; cystic acne",
-      "cluster": "types",
+      "key": "acne-scars-vs-marks",
+      "topic": "Acne scars or marks: how to tell and what works",
+      "queries": "cicatrices de acné; blizny po trądziku; akne ärr; cicatrici acne; akne narben",
+      "cluster": "type",
       "status": "todo",
-      "semrush": {
-        "fr": [
-          1900,
-          23
-        ],
-        "de": [
-          2400,
-          16
-        ]
-      },
-      "note": "Priorité FR et DE, où la difficulté est basse. EN seulement si les suggestions donnent un angle précis."
-    },
-    {
-      "key": "closed-comedones",
-      "topic": "Closed comedones: what they are and how to get rid of them",
-      "queries": "how to get rid of closed comedones; closed comedones; microkystes; unterlagerungen",
-      "cluster": "types",
-      "status": "todo",
-      "semrush": {
-        "us": [
-          2900,
-          31
-        ],
-        "fr": [
-          480,
-          13,
-          "microkystes"
-        ],
-        "de": [
-          170,
-          9,
-          "unterlagerungen"
-        ]
-      }
-    },
-    {
-      "key": "acne-chin-forehead",
-      "topic": "What causes acne on the chin, forehead, cheeks (by zone)",
-      "queries": "what causes acne on chin; what causes acne on forehead; acne types and face zones; bouton menton signification; pickel am kinn bedeutung",
-      "cluster": "condition",
-      "status": "todo",
-      "source": "pushrank",
-      "semrush": {
-        "fr": [
-          1000,
-          22,
-          "bouton menton signification"
-        ],
-        "de": [
-          720,
-          21,
-          "pickel am kinn bedeutung"
-        ]
-      }
+      "langs_with_demand": "mx 2400, pl 2400 (17), de 1900 (30), fr 1600 (30), se 1300 (11), it 1000 (16), br 1000 (13) ; us trop dur (KD 77)",
+      "note": "Fusionne avec scars-vs-hyperpigmentation pour l anglais."
     },
     {
       "key": "salicylic-acid-timeline",
@@ -313,7 +362,8 @@
           4400,
           48
         ]
-      }
+      },
+      "langs_with_demand": "pl 4400 (KD 15), br 2900 (22), fi 1300, ro 1000, cz 1000, nl 880, se 720 ; attendre en en/de/fr (KD 48 à 77)"
     },
     {
       "key": "acne-routine-oily-prone",

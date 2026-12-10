@@ -1,0 +1,106 @@
+database;language;keyword;english_meaning;cluster;volume;kd;intent;source_report
+pl;pl;komedogenny;comedogenic;tool;480;9;informational;phrase_these
+pl;pl;niekomedogenny;non comedogenic;tool;480;15;informational;phrase_these
+pl;pl;składniki komedogenne;comedogenic ingredients;tool;590;14;informational;phrase_these
+pl;pl;czy olej kokosowy jest komedogenny;is coconut oil comedogenic;tool;40;8;informational;phrase_these
+pl;pl;olej arganowy komedogenny;argan oil comedogenic;tool;0;0;;phrase_these
+pl;pl;trądzik grzybiczy;fungal acne;tool;4400;19;informational;phrase_these
+pl;pl;pielęgnacja twarzy;face care;routine;2400;14;informational;phrase_these
+pl;pl;rutyna pielęgnacyjna;care routine;routine;10;0;;phrase_these
+pl;pl;kolejność pielęgnacji twarzy;face care order;routine;390;14;informational;phrase_these
+pl;pl;pielęgnacja cery trądzikowej;acne-prone skin care;routine;140;18;informational;phrase_these
+pl;pl;pielęgnacja cery tłustej;oily skin care;routine;140;12;informational;phrase_these
+pl;pl;niacynamid i retinol;niacinamide and retinol;pair;140;10;informational;phrase_these
+pl;pl;witamina c i retinol;vitamin C and retinol;pair;0;0;;phrase_these
+pl;pl;niacynamid i witamina c;niacinamide and vitamin C;pair;260;10;informational;phrase_these
+pl;pl;kwas salicylowy i retinol;salicylic acid and retinol;pair;0;0;;phrase_these
+pl;pl;test typu cery;skin type test;tool;30;8;informational;phrase_these
+pl;pl;jaki mam typ cery;what skin type do I have;tool;110;10;informational;phrase_these
+pl;pl;analiza skóry;skin analysis;tool;30;12;informational;phrase_these
+pl;pl;analiza twarzy;face analysis;tool;210;14;informational;phrase_these
+pl;pl;adapalen;adapalene;timeline;6600;19;informational;phrase_these
+pl;pl;differin;Differin;timeline;8100;19;informational;phrase_these
+pl;pl;kwas azelainowy;azelaic acid;timeline;33100;24;informational;phrase_these
+pl;pl;nadtlenek benzoilu;benzoyl peroxide;timeline;5400;20;informational;phrase_these
+pl;pl;kwas salicylowy;salicylic acid;timeline;40500;19;informational;phrase_these
+pl;pl;niacynamid;niacinamide;timeline;14800;48;informational;phrase_these
+pl;pl;retinol;retinol;timeline;27100;19;;phrase_these
+pl;pl;effaclar duo;Effaclar Duo;brand;4400;23;informational;phrase_these
+pl;pl;skinoren;Skinoren;brand;14800;32;informational;phrase_these
+pl;pl;epiduo;Epiduo;brand;12100;23;informational;phrase_these
+pl;pl;aknenormin;Aknenormin;brand;590;19;informational;phrase_these
+pl;pl;roaccutane;Roaccutane;timeline;720;22;informational;phrase_these
+pl;pl;izotretynoina;isotretinoin;timeline;5400;25;informational;phrase_these
+pl;pl;izotretynoina efekty;isotretinoin results;timeline;20;0;;phrase_these
+pl;pl;spironolakton trądzik;spironolactone acne;timeline;260;19;informational;phrase_these
+pl;pl;oczyszczanie skóry;skin purging/cleansing;timeline;140;20;informational;phrase_these
+pl;pl;czy mleko powoduje trądzik;does milk cause acne;trigger;20;0;;phrase_these
+pl;pl;czy czekolada powoduje trądzik;does chocolate cause acne;trigger;10;0;;phrase_these
+pl;pl;białko serwatkowe trądzik;whey protein acne;trigger;0;0;;phrase_these
+pl;pl;kreatyna trądzik;creatine acne;trigger;10;0;;phrase_these
+pl;pl;stres a trądzik;stress and acne;trigger;30;0;;phrase_these
+pl;pl;alkohol trądzik;alcohol acne;trigger;30;0;;phrase_these
+pl;pl;tabletki antykoncepcyjne trądzik;birth control acne;trigger;20;0;;phrase_these
+pl;pl;maseczka trądzik;mask acne;trigger;10;0;;phrase_these
+pl;pl;makijaż trądzik;makeup acne;trigger;20;0;;phrase_these
+pl;pl;krem z filtrem trądzik;sunscreen acne;trigger;10;0;;phrase_these
+pl;pl;przyczyny trądziku;causes of acne;trigger;390;11;informational;phrase_these
+pl;pl;trądzik hormonalny;hormonal acne;type;4400;15;informational;phrase_these
+pl;pl;trądzik torbielowaty;cystic acne;type;1600;18;informational;phrase_these
+pl;pl;zaskórniki;blackheads/comedones;type;6600;47;informational;phrase_these
+pl;pl;zaskórniki zamknięte;closed comedones;type;5400;14;informational;phrase_these
+pl;pl;jak pozbyć się zaskórników;how to get rid of comedones;type;480;30;informational;phrase_these
+pl;pl;pryszcze;pimples;type;4400;17;informational;phrase_these
+pl;pl;białe krosty;whiteheads;type;170;12;informational;phrase_these
+pl;pl;krosty;pustules;type;1600;25;informational;phrase_these
+pl;pl;pryszcze na brodzie;pimples on chin;zone;1600;14;informational;phrase_these
+pl;pl;pryszcze na czole;pimples on forehead;zone;590;14;informational;phrase_these
+pl;pl;pryszcze na plecach;pimples on back;zone;1600;27;informational;phrase_these
+pl;pl;pryszcze na klatce piersiowej;pimples on chest;zone;170;11;informational;phrase_these
+pl;pl;blizny po trądziku;acne scars;other;2400;17;informational;phrase_these
+pl;pl;przebarwienia po trądziku;post-acne marks;other;1300;14;informational;phrase_these
+pl;pl;jak szybko pozbyć się pryszcza;get rid of pimple fast;other;390;13;informational;phrase_these
+pl;pl;trądzik dorosłych;adult acne;type;390;10;informational;phrase_these
+pl;pl;trądzik u mężczyzn;acne in men;type;110;18;informational;phrase_these
+pl;pl;trądzik u kobiet;acne in women;type;30;0;;phrase_these
+pl;pl;trądzik różowaty;rosacea;other;40500;30;informational;phrase_these
+pl;pl;aplikacja do analizy skóry;skin analysis app;app;0;0;;phrase_these
+pl;pl;skaner skóry;skin scanner;app;20;0;;phrase_these
+pl;pl;yuka;Yuka;app;5400;28;navigational / transactional;phrase_these
+pl;pl;cerave trądzik;CeraVe acne;brand;390;32;informational;phrase_these
+pl;pl;la roche posay trądzik;La Roche-Posay acne;brand;170;20;informational / transactional;phrase_these
+pl;pl;the ordinary trądzik;The Ordinary acne;brand;30;0;;phrase_these
+pl;pl;paula's choice;Paula's Choice;brand;6600;21;informational;phrase_these
+pl;pl;ziaja trądzik;Ziaja acne;brand;20;0;;phrase_these
+pl;pl;bielenda trądzik;Bielenda acne;brand;20;0;;phrase_these
+pl;pl;dr irena eris trądzik;Dr Irena Eris acne;brand;0;0;;phrase_these
+pl;pl;trądzik dieta;acne diet;trigger;90;15;informational;phrase_these
+pl;pl;trądzik niemowlęcy;infant acne;type;8100;15;;phrase_fullsearch
+pl;pl;trądzik odwrócony;hidradenitis;type;4400;13;;phrase_fullsearch
+pl;pl;maść na trądzik;acne ointment;other;3600;21;;phrase_fullsearch
+pl;pl;krem na trądzik;acne cream;other;2900;27;;phrase_fullsearch
+pl;pl;lek na trądzik;acne medication;other;2900;17;;phrase_fullsearch
+pl;pl;trądzik pospolity;common acne;type;2900;14;;phrase_fullsearch
+pl;pl;trądzik różowaty początki;early rosacea;other;2900;22;;phrase_fullsearch
+pl;pl;krem na trądzik różowaty;rosacea cream;other;2400;17;;phrase_fullsearch
+pl;pl;trądzik na plecach;back acne;zone;2400;14;;phrase_fullsearch
+pl;pl;tabletki na trądzik;acne pills;other;1900;19;;phrase_fullsearch
+pl;pl;trądzik młodzieńczy;teenage acne;type;1900;22;;phrase_fullsearch
+pl;pl;gwiazdki na pryszcze;pimple stars;other;5400;22;;phrase_fullsearch
+pl;pl;plastry na pryszcze;pimple patches;other;5400;17;;phrase_fullsearch
+pl;pl;naklejki na pryszcze;pimple stickers;other;2900;14;;phrase_fullsearch
+pl;pl;plastry na pryszcze rossmann;pimple patches Rossmann;other;2400;27;;phrase_fullsearch
+pl;pl;maść na pryszcze;pimple ointment;other;1900;15;;phrase_fullsearch
+pl;pl;pryszcz podskórny;subcutaneous pimple;type;1900;14;;phrase_fullsearch
+pl;pl;pryszcz na ustach;pimple on lips;zone;1600;14;;phrase_fullsearch
+pl;pl;zaskórniki otwarte;open comedones;type;2400;37;;phrase_fullsearch
+pl;pl;zaskórniki na nosie;blackheads on nose;zone;1300;14;;phrase_fullsearch
+pl;pl;co na zaskórniki;what for blackheads;other;1000;17;;phrase_fullsearch
+pl;pl;zaskórniki na twarzy;blackheads on face;zone;720;27;;phrase_fullsearch
+pl;pl;krem na zaskórniki;cream for blackheads;other;590;15;;phrase_fullsearch
+pl;pl;co na zaskórniki zamknięte;what for closed comedones;other;480;12;;phrase_fullsearch
+pl;pl;kwas salicylowy na zaskórniki;salicylic acid for blackheads;other;480;13;;phrase_fullsearch
+pl;pl;jaki kwas na zaskórniki;which acid for blackheads;other;390;13;;phrase_fullsearch
+pl;pl;maseczki na zaskórniki;masks for blackheads;other;390;16;;phrase_fullsearch
+pl;pl;plastry na zaskórniki;blackhead patches;other;390;14;;phrase_fullsearch
+pl;pl;głębokie zaskórniki;deep blackheads;type;320;13;;phrase_fullsearch

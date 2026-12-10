@@ -1,0 +1,130 @@
+database;language;keyword;english_meaning;cluster;volume;kd;intent;source_report
+it;it;comedogenico;comedogenic;tool;480;15;1;phrase_these
+it;it;olio di cocco comedogenico;coconut oil comedogenic;tool;0;0;;phrase_these
+it;it;ingredienti comedogenici;ingredients comedogenic;tool;20;0;;phrase_these
+it;it;non comedogenico;non-comedogenic;tool;140;13;1;phrase_these
+it;it;acne fungina;fungal acne;tool;1000;20;1;phrase_these
+it;it;malassezia follicolite;malassezia folliculitis;tool;30;0;;phrase_these
+it;it;acne fungina trattamento;fungal acne treatment;tool;40;0;;phrase_these
+it;it;skincare routine;skincare routine;routine;27100;18;1;phrase_these
+it;it;routine skincare;skincare routine;routine;210;11;1;phrase_these
+it;it;routine viso;face routine;routine;110;11;1;phrase_these
+it;it;routine viso acne;face routine acne;routine;10;0;;phrase_these
+it;it;routine pelle grassa;oily skin routine;routine;40;0;;phrase_these
+it;it;routine viso mattina;face routine morning;routine;20;0;;phrase_these
+it;it;routine viso sera;face routine evening;routine;20;0;;phrase_these
+it;it;ordine skincare;skincare order;routine;480;12;1;phrase_these
+it;it;niacinamide e retinolo;niacinamide + retinol;pair;210;13;1;phrase_these
+it;it;vitamina c e retinolo;vitamin C + retinol;pair;90;14;1;phrase_these
+it;it;niacinamide e vitamina c;niacinamide + vitamin C;pair;320;18;1;phrase_these
+it;it;acido salicilico e retinolo;salicylic acid + retinol;pair;140;19;1;phrase_these
+it;it;test tipo di pelle;skin type test;tool;140;11;1;phrase_these
+it;it;analisi della pelle;skin analysis;tool;390;11;1;phrase_these
+it;it;analisi pelle online;online skin analysis;tool;140;21;1;phrase_these
+it;it;tretinoina;tretinoin;other;8100;25;1;phrase_these
+it;it;adapalene;adapalene;other;3600;18;1;phrase_these
+it;it;differin;differin;other;1900;40;1;phrase_these
+it;it;acido azelaico;azelaic acid;other;18100;17;1;phrase_these
+it;it;perossido di benzoile;benzoyl peroxide;other;4400;21;1;phrase_these
+it;it;acido salicilico;salicylic acid;other;27100;23;1;phrase_these
+it;it;niacinamide;niacinamide;other;18100;47;1;phrase_these
+it;it;retinolo;retinol;other;12100;45;1;phrase_these
+it;it;tretinoina prima e dopo;tretinoin prima + dopo;timeline;210;20;1;phrase_these
+it;it;acido azelaico prima e dopo;azelaic acid prima + dopo;timeline;320;14;1;phrase_these
+it;it;retinolo prima e dopo;retinol prima + dopo;timeline;390;15;1;phrase_these
+it;it;effaclar duo;effaclar duo;other;2400;16;1;phrase_these
+it;it;skinoren;skinoren;other;1900;17;1;phrase_these
+it;it;epiduo;epiduo;other;2900;21;1;phrase_these
+it;it;roaccutan;roaccutan;other;880;17;1;phrase_these
+it;it;isotretinoina;isotretinoin;other;18100;27;1;phrase_these
+it;it;spironolattone acne;spironolactone acne;type;260;15;1;phrase_these
+it;it;purging pelle;skin purging;timeline;30;0;;phrase_these
+it;it;purging skincare;purging skincare;timeline;10;0;;phrase_these
+it;it;latte acne;milk acne;trigger;10;0;;phrase_these
+it;it;zucchero acne;sugar acne;trigger;0;0;;phrase_these
+it;it;cioccolato acne;chocolate acne;trigger;0;0;;phrase_these
+it;it;whey protein acne;whey protein acne;trigger;10;0;;phrase_these
+it;it;creatina acne;creatina acne;trigger;20;0;;phrase_these
+it;it;stress acne;stress acne;trigger;30;0;;phrase_these
+it;it;pillola anticoncezionale acne;birth control pill acne;trigger;90;12;1;phrase_these
+it;it;mascherina acne;mask acne;trigger;0;0;;phrase_these
+it;it;sudore acne;sweat acne;trigger;0;0;;phrase_these
+it;it;crema solare acne;sunscreen acne;trigger;110;14;0;phrase_these
+it;it;cause acne;acne causes;trigger;70;16;1;phrase_these
+it;it;acne alimentazione;acne diet;trigger;30;0;;phrase_these
+it;it;acne ormonale;acne hormonal;type;1300;42;1;phrase_these
+it;it;acne cistica;acne cystic;type;1600;20;1;phrase_these
+it;it;comedoni chiusi;closed comedones;type;2400;15;1;phrase_these
+it;it;punti neri;blackheads;type;9900;26;;phrase_these
+it;it;punti bianchi;whiteheads;type;590;16;1;phrase_these
+it;it;acne adulta;acne adult;type;70;13;1;phrase_these
+it;it;acne uomo;acne men;type;10;0;;phrase_these
+it;it;brufoli mento;pimples chin;zone;880;22;1;phrase_these
+it;it;brufoli fronte;pimples forehead;zone;2400;34;1;phrase_these
+it;it;brufoli guance;pimples cheeks;zone;1300;15;1;phrase_these
+it;it;brufoli schiena;pimples back;zone;1900;18;1;phrase_these
+it;it;acne mappa viso;acne face map;type;0;0;;phrase_these
+it;it;cicatrici acne;scars acne;type;1000;16;1;phrase_these
+it;it;macchie post acne;post-acne marks acne;type;480;14;1;phrase_these
+it;it;come eliminare i brufoli;how to get rid of pimples;type;720;22;1;phrase_these
+it;it;come togliere i brufoli velocemente;how to remove pimples fast;type;40;0;;phrase_these
+it;it;brufolo in una notte;pimple overnight;type;20;0;;phrase_these
+it;it;brufoli;pimples;type;5400;20;1;phrase_these
+it;it;acne;acne;type;12100;35;;phrase_these
+it;it;app acne;app acne;app;0;0;;phrase_these
+it;it;app analisi pelle;skin analysis app;tool;20;0;;phrase_these
+it;it;app skincare;app skincare;app;10;0;;phrase_these
+it;it;yuka;yuka;brand;12100;42;1;phrase_these
+it;it;inci beauty;inci beauty;brand;1900;25;2;phrase_these
+it;it;cerave acne;cerave acne;brand;720;17;1;phrase_these
+it;it;la roche posay acne;la roche posay acne;brand;320;21;1;phrase_these
+it;it;the ordinary acne;the ordinary acne;brand;90;25;1;phrase_these
+it;it;paula's choice;paula's choice;brand;5400;27;2;phrase_these
+it;it;bioderma acne;bioderma acne;brand;70;19;1;phrase_these
+it;it;vichy normaderm;vichy normaderm;brand;590;14;3;phrase_these
+it;it;pillola acne;acne pill;type;140;11;1;phrase_these
+it;it;brufoli prima e dopo;pimples prima + dopo;timeline;20;0;;phrase_these
+it;it;patch brufoli;patch pimples;type;6600;23;;phrase_fullsearch
+it;it;brufolo;pimple;type;4400;23;;phrase_fullsearch
+it;it;brufolo sottopelle;pimple under the skin (cystic);type;4400;42;;phrase_fullsearch
+it;it;video schiaccia brufoli giganti;video pop pimples giant;type;4400;31;;phrase_fullsearch
+it;it;brufoli sottopelle;pimples under the skin (cystic);type;3600;31;;phrase_fullsearch
+it;it;brufoli sul mento;pimples on the chin;zone;3600;53;;phrase_fullsearch
+it;it;brufoli sulla fronte;pimples on the forehead;zone;2900;17;;phrase_fullsearch
+it;it;esplosione brufolo video;explosion pimple video;type;2900;31;;phrase_fullsearch
+it;it;brufoli giganti;pimples giant;type;2400;25;;phrase_fullsearch
+it;it;brufoli sul sedere;pimples on the buttocks;zone;2400;18;;phrase_fullsearch
+it;it;brufoli sulla schiena;pimples on the back;zone;2400;17;;phrase_fullsearch
+it;it;cerotti brufoli;patches pimples;type;2400;15;;phrase_fullsearch
+it;it;cerotti per brufoli;patches for pimples;type;2400;25;;phrase_fullsearch
+it;it;crema per brufoli;cream for pimples;type;2400;15;;phrase_fullsearch
+it;it;punti neri video;blackheads video;type;8100;32;;phrase_fullsearch
+it;it;video punti neri giganti;video blackheads giant;type;8100;31;;phrase_fullsearch
+it;it;punti neri giganti;blackheads giant;type;6600;32;;phrase_fullsearch
+it;it;spremitura punti neri video;squeezing blackheads video;type;4400;31;;phrase_fullsearch
+it;it;rimozione punti neri giganti;removal blackheads giant;type;3600;30;;phrase_fullsearch
+it;it;punti neri naso;blackheads nose;zone;2900;18;;phrase_fullsearch
+it;it;come togliere i punti neri dal naso;how to remove blackheads from the nose;zone;2400;10;;phrase_fullsearch
+it;it;punto nero;blackhead;type;2400;20;;phrase_fullsearch
+it;it;punti neri sul naso;blackheads on the nose;zone;1900;17;;phrase_fullsearch
+it;it;punti neri sul naso come toglierli;blackheads on the nose come how to remove them;zone;1900;14;;phrase_fullsearch
+it;it;acne neonatale;acne neonatal;type;2400;15;;phrase_fullsearch
+it;it;acne rosacea;acne rosacea;type;2400;19;;phrase_fullsearch
+it;it;acne comedonica;acne comedonal;type;1900;23;;phrase_fullsearch
+it;it;acne felina;acne feline;type;1900;25;;phrase_fullsearch
+it;it;isotretinoina acne;isotretinoin acne;type;1900;17;;phrase_fullsearch
+it;it;cortisone acne;cortisone acne;type;8100;47;;phrase_fullsearch
+it;it;comedogeno;comedogenic;tool;880;11;;phrase_fullsearch
+it;it;fondotinta non comedogeno;foundation non-comedogenic;tool;720;15;;phrase_fullsearch
+it;it;comedogenico significato;comedogenic meaning;tool;590;16;;phrase_fullsearch
+it;it;comedogeno significato;comedogenic meaning;tool;590;15;;phrase_fullsearch
+it;it;non comedogeno;non-comedogenic;tool;480;14;;phrase_fullsearch
+it;it;non comedogeno significato;non-comedogenic meaning;tool;480;14;;phrase_fullsearch
+it;it;cipria non comedogena;powder non-comedogenic;tool;390;17;;phrase_fullsearch
+it;it;crema idratante non comedogena;moisturiser non-comedogenic;tool;260;12;;phrase_fullsearch
+it;it;fondotinta non comedogenici;foundation non-comedogenic;tool;260;15;;phrase_fullsearch
+it;it;comedogenic checker;comedogenic checker;tool;210;35;;phrase_fullsearch
+it;it;crema non comedogena;cream non-comedogenic;tool;210;15;;phrase_fullsearch
+it;it;comedogena significato;comedogenic meaning;tool;170;12;;phrase_fullsearch
+it;it;crema solare non comedogena;sunscreen non-comedogenic;tool;170;13;;phrase_fullsearch
+it;it;crema viso non comedogena;face cream non-comedogenic;tool;170;14;;phrase_fullsearch

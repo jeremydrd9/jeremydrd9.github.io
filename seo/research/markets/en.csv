@@ -1,0 +1,315 @@
+database;language;keyword;english_meaning;cluster;volume;kd;intent;source_report
+us;en;fungal acne checker;same (English market);tool;6600;22;;phrase_fullsearch
+us;en;acne checker;same (English market);tool;4400;31;;phrase_fullsearch
+us;en;acne ingredient checker;same (English market);tool;4400;37;;phrase_fullsearch
+us;en;acne safe checker;same (English market);tool;2400;30;;phrase_fullsearch
+us;en;acne ingredients checker;same (English market);tool;1900;23;;phrase_fullsearch
+us;en;acne check;same (English market);tool;1600;40;;phrase_fullsearch
+us;en;acne safe ingredient checker;same (English market);tool;1300;32;;phrase_fullsearch
+us;en;acne pore clogger checker;same (English market);tool;880;34;;phrase_fullsearch
+us;en;fungal acne ingredient checker;same (English market);tool;880;5;;phrase_fullsearch
+us;en;fungal acne safe checker;same (English market);tool;880;23;;phrase_fullsearch
+us;en;acne checker ingredients;same (English market);tool;320;34;;phrase_fullsearch
+us;en;acne ingredient check;same (English market);tool;260;27;;phrase_fullsearch
+us;en;acne safe makeup checker;same (English market);tool;260;38;;phrase_fullsearch
+us;en;nyc acne checker;same (English market);tool;260;25;;phrase_fullsearch
+us;en;acne clinic ingredient checker;same (English market);tool;210;32;;phrase_fullsearch
+us;en;acne pore clogging checker;same (English market);tool;210;6;;phrase_fullsearch
+us;en;acne product checker;same (English market);tool;210;33;;phrase_fullsearch
+us;en;acne causing ingredients checker;same (English market);tool;170;34;;phrase_fullsearch
+us;en;acne nyc checker;same (English market);tool;170;40;;phrase_fullsearch
+us;en;acne safe product checker;same (English market);tool;170;33;;phrase_fullsearch
+us;en;acne safe check;same (English market);tool;140;35;;phrase_fullsearch
+us;en;acne safe ingredients checker;same (English market);tool;140;23;;phrase_fullsearch
+us;en;acne clinic checker;same (English market);tool;110;37;;phrase_fullsearch
+us;en;acne clinic pore clogger checker;same (English market);tool;110;31;;phrase_fullsearch
+us;en;acne clogger checker;same (English market);tool;110;0;;phrase_fullsearch
+us;en;acne clogging checker;same (English market);tool;110;32;;phrase_fullsearch
+us;en;acne makeup checker;same (English market);tool;110;3;;phrase_fullsearch
+us;en;acne prone checker;same (English market);tool;110;31;;phrase_fullsearch
+us;en;acne prone ingredient checker;same (English market);tool;110;32;;phrase_fullsearch
+us;en;clearstem acne checker;same (English market);tool;110;16;;phrase_fullsearch
+us;en;does masturbation cause acne;same (English market);trigger;8100;47;;phrase_fullsearch
+us;en;what causes acne;same (English market);trigger;8100;79;;phrase_fullsearch
+us;en;what is acne and what are the causes;same (English market);trigger;6600;64;;phrase_fullsearch
+us;en;acne scarring causes;same (English market);trigger;5400;71;;phrase_fullsearch
+us;en;does materbation cause acne;same (English market);trigger;5400;46;;phrase_fullsearch
+us;en;can masturabation cause acne;same (English market);trigger;4400;46;;phrase_fullsearch
+us;en;does maturbating cause acne;same (English market);trigger;4400;46;;phrase_fullsearch
+us;en;what causes cystic acne;same (English market);trigger;4400;45;;phrase_fullsearch
+us;en;does creatine cause acne;same (English market);trigger;3600;16;;phrase_fullsearch
+us;en;does sugar cause acne;same (English market);trigger;3600;39;;phrase_fullsearch
+us;en;chin acne causes;same (English market);trigger;2900;46;;phrase_fullsearch
+us;en;could dairy cause acne;same (English market);trigger;2900;34;;phrase_fullsearch
+us;en;does whey protein cause acne;same (English market);trigger;2900;37;;phrase_fullsearch
+us;en;what causes back acne;same (English market);trigger;2900;47;;phrase_fullsearch
+us;en;back acne causes;same (English market);trigger;2400;47;;phrase_fullsearch
+us;en;can irritation cause acne;same (English market);trigger;2400;5;;phrase_fullsearch
+us;en;can salicylic acid cause acne;same (English market);trigger;2400;11;;phrase_fullsearch
+us;en;can stress cause acne;same (English market);trigger;2400;29;;phrase_fullsearch
+us;en;causes of acne;same (English market);trigger;2400;6;;phrase_fullsearch
+us;en;does milk cause acne;same (English market);trigger;2400;30;;phrase_fullsearch
+us;en;does testosterone cause acne;same (English market);trigger;2400;43;;phrase_fullsearch
+us;en;forehead acne cause;same (English market);trigger;2400;37;;phrase_fullsearch
+us;en;hormones cause acne;same (English market);trigger;2400;62;;phrase_fullsearch
+us;en;what causes baby acne;same (English market);trigger;2400;50;;phrase_fullsearch
+us;en;does chocolate cause acne;same (English market);trigger;1900;47;;phrase_fullsearch
+us;en;does dairy cause acne;same (English market);trigger;1900;51;;phrase_fullsearch
+us;en;does stress cause acne;same (English market);trigger;1900;9;;phrase_fullsearch
+us;en;what causes forehead acne;same (English market);trigger;1900;34;;phrase_fullsearch
+us;en;what causes fungal acne;same (English market);trigger;1900;43;;phrase_fullsearch
+us;en;can weed cause acne breakouts;same (English market);trigger;1600;12;;phrase_fullsearch
+us;en;does coffee cause acne;same (English market);trigger;1600;38;;phrase_fullsearch
+us;en;does dairy products cause acne;same (English market);trigger;1600;24;;phrase_fullsearch
+us;en;foods that cause acne;same (English market);trigger;1600;45;;phrase_fullsearch
+us;en;what causes acne breakouts on the forehead;same (English market);trigger;1600;35;;phrase_fullsearch
+us;en;what causes back acne in females;same (English market);trigger;1600;41;;phrase_fullsearch
+us;en;what causes chin acne;same (English market);trigger;1600;30;;phrase_fullsearch
+us;en;what foods cause acne;same (English market);trigger;1600;50;;phrase_fullsearch
+us;en;can b12 vitamins cause acne;same (English market);trigger;1300;41;;phrase_fullsearch
+us;en;can dairy cause acne;same (English market);trigger;1300;33;;phrase_fullsearch
+us;en;can detox cause acne;same (English market);trigger;1300;12;;phrase_fullsearch
+us;en;can masterbating cause acne;same (English market);trigger;1300;43;;phrase_fullsearch
+us;en;cheek acne causes;same (English market);trigger;1300;39;;phrase_fullsearch
+us;en;chest acne causes;same (English market);trigger;1300;54;;phrase_fullsearch
+us;en;cystic acne causes;same (English market);trigger;1300;37;;phrase_fullsearch
+us;en;does alcohol cause acne;same (English market);trigger;1300;24;;phrase_fullsearch
+us;en;does smoking weed cause acne;same (English market);trigger;1300;19;;phrase_fullsearch
+us;en;does weed cause acne;same (English market);trigger;1300;10;;phrase_fullsearch
+us;en;what causes acne on cheeks;same (English market);trigger;1300;66;;phrase_fullsearch
+us;en;what causes acne scars;same (English market);trigger;1300;70;;phrase_fullsearch
+us;en;what causes butt acne;same (English market);trigger;1300;44;;phrase_fullsearch
+us;en;non comedogene;same (English market);tool;14800;9;;phrase_fullsearch
+us;en;non comedogenic moisturizer;same (English market);tool;12100;31;;phrase_fullsearch
+us;en;non comedogenic;same (English market);tool;9900;60;;phrase_fullsearch
+us;en;non comedogenic moisturiser;same (English market);tool;8100;32;;phrase_fullsearch
+us;en;non comedogenic spf;same (English market);tool;8100;17;;phrase_fullsearch
+us;en;non comedogenic sunscreen;same (English market);tool;8100;22;;phrase_fullsearch
+us;en;non-comedogenic moisturizer;same (English market);tool;8100;33;;phrase_fullsearch
+us;en;comedogenic;same (English market);tool;6600;33;;phrase_fullsearch
+us;en;non-comedogenic;same (English market);tool;6600;33;;phrase_fullsearch
+us;en;comedogenic non;same (English market);tool;5400;42;;phrase_fullsearch
+us;en;non comedogenic foundation;same (English market);tool;4400;29;;phrase_fullsearch
+us;en;non comedogenic makeup;same (English market);tool;4400;25;;phrase_fullsearch
+us;en;non comedogenic moisturiser for acne;same (English market);tool;4400;30;;phrase_fullsearch
+us;en;non comedogenic sun protection;same (English market);tool;4400;16;;phrase_fullsearch
+us;en;comedogenic checker;same (English market);tool;2900;40;;phrase_fullsearch
+us;en;non comedogenic cream;same (English market);tool;2900;22;;phrase_fullsearch
+us;en;non comedogenic emollients;same (English market);tool;2900;16;;phrase_fullsearch
+us;en;non comedogenic moisturizers for acne;same (English market);tool;2900;14;;phrase_fullsearch
+us;en;non comedogenic moisturizer for face;same (English market);tool;2400;28;;phrase_fullsearch
+us;en;non comedogenic sun lotion;same (English market);tool;2400;15;;phrase_fullsearch
+us;en;comedogenic ingredient checker;same (English market);tool;1900;33;;phrase_fullsearch
+us;en;comedogenic meaning;same (English market);zone;1600;27;;phrase_fullsearch
+us;en;non comedogenic checker;same (English market);tool;1600;2;;phrase_fullsearch
+us;en;non comedogenic concealer;same (English market);tool;1600;11;;phrase_fullsearch
+us;en;non comedogenic hair products;same (English market);tool;1600;17;;phrase_fullsearch
+us;en;non comedogenic skin care products;same (English market);tool;1600;20;;phrase_fullsearch
+us;en;non-comedogenic cleanser;same (English market);tool;1600;27;;phrase_fullsearch
+us;en;best non comedogenic foundation;same (English market);tool;1300;30;;phrase_fullsearch
+us;en;best non comedogenic moisturizer;same (English market);tool;1300;26;;phrase_fullsearch
+us;en;is shea butter comedogenic;same (English market);zone;1300;26;;phrase_fullsearch
+us;en;moisturizer non comedogenic;same (English market);tool;1300;32;;phrase_fullsearch
+us;en;non comedogenic cleanser;same (English market);tool;1300;20;;phrase_fullsearch
+us;en;non comedogenic cream for face;same (English market);tool;1300;30;;phrase_fullsearch
+us;en;non comedogenic face moisturizer;same (English market);tool;1300;34;;phrase_fullsearch
+us;en;non comedogenic face wash;same (English market);tool;1300;27;;phrase_fullsearch
+us;en;non comedogenic skin products;same (English market);tool;1300;20;;phrase_fullsearch
+us;en;non comedogenic skin tint;same (English market);tool;1300;25;;phrase_fullsearch
+us;en;non-comedogenic facial lotion;same (English market);tool;1300;30;;phrase_fullsearch
+us;en;comedogenic ingredients checker;same (English market);tool;1000;38;;phrase_fullsearch
+us;en;is jojoba oil comedogenic;same (English market);tool;1000;4;;phrase_fullsearch
+us;en;is shea butter non comedogenic;same (English market);zone;1000;14;;phrase_fullsearch
+us;en;non comedogenic cleansers;same (English market);tool;1000;23;;phrase_fullsearch
+us;en;non comedogenic face lotion;same (English market);tool;1000;29;;phrase_fullsearch
+us;en;non comedogenic face oils;same (English market);tool;1000;27;;phrase_fullsearch
+us;en;non comedogenic lip products;same (English market);tool;1000;7;;phrase_fullsearch
+us;en;non comedogenic moisturizer for dry skin;same (English market);tool;1000;28;;phrase_fullsearch
+us;en;non comedogenic moisturizer for oily skin;same (English market);tool;1000;29;;phrase_fullsearch
+us;en;non comedogenic shampoo;same (English market);tool;1000;23;;phrase_fullsearch
+us;en;non-comedogenic moisturizers;same (English market);tool;1000;25;;phrase_fullsearch
+us;en;what does non comedogenic mean;same (English market);tool;1000;41;;phrase_fullsearch
+us;en;is coconut oil comedogenic;same (English market);tool;720;22;informational;phrase_these
+us;en;is argan oil comedogenic;same (English market);tool;260;;;phrase_these
+us;en;is glycerin comedogenic;same (English market);tool;210;;;phrase_these
+us;en;is niacinamide comedogenic;same (English market);tool;20;;;phrase_these
+us;en;non comedogenic meaning;same (English market);zone;720;31;informational;phrase_these
+us;en;comedogenic ingredients list;same (English market);tool;50;;;phrase_these
+us;en;comedogenic scale;same (English market);tool;260;;;phrase_these
+us;en;comedogenic rating;same (English market);tool;210;;;phrase_these
+us;en;fungal acne safe products;same (English market);type;320;6;informational;phrase_these
+us;en;fungal acne;same (English market);type;60500;55;informational;phrase_these
+us;en;malassezia folliculitis;same (English market);type;8100;50;informational;phrase_these
+us;en;fungal acne treatment;same (English market);type;6600;26;informational;phrase_these
+us;en;fungal acne vs acne;same (English market);type;30;;;phrase_these
+us;en;fungal acne safe skincare;same (English market);type;40;;;phrase_these
+us;en;skincare ingredient checker;same (English market);tool;2400;51;informational;phrase_these
+us;en;ingredient checker;same (English market);tool;5400;51;informational;phrase_these
+us;en;skincare routine;same (English market);routine;60500;58;informational;phrase_these
+us;en;acne skincare routine;same (English market);routine;880;44;informational;phrase_these
+us;en;skincare routine for acne prone skin;same (English market);routine;720;39;informational;phrase_these
+us;en;skincare routine for oily skin;same (English market);routine;2400;35;informational;phrase_these
+us;en;morning skincare routine;same (English market);routine;1600;28;informational;phrase_these
+us;en;night skincare routine;same (English market);routine;1600;22;informational;phrase_these
+us;en;can you use salicylic acid with retinol;same (English market);pair;1900;9;informational;phrase_these
+us;en;can you mix benzoyl peroxide and retinol;same (English market);pair;90;;;phrase_these
+us;en;can you use vitamin c and niacinamide together;same (English market);pair;480;23;informational;phrase_these
+us;en;can you use benzoyl peroxide with niacinamide;same (English market);pair;70;;;phrase_these
+us;en;what not to mix with benzoyl peroxide;same (English market);pair;50;;;phrase_these
+us;en;skin type test;same (English market);tool;1000;47;informational;phrase_these
+us;en;skin type quiz;same (English market);tool;1600;46;informational;phrase_these
+us;en;acne quiz;same (English market);tool;260;;;phrase_these
+us;en;what type of acne do i have;same (English market);other;480;48;informational;phrase_these
+us;en;acne types;same (English market);type;2900;79;informational;phrase_these
+us;en;skin analysis;same (English market);tool;2900;41;informational;phrase_these
+us;en;free skin analysis;same (English market);tool;260;;;phrase_these
+us;en;ai skin analysis;same (English market);tool;1300;48;informational;phrase_these
+us;en;skin diagnosis;same (English market);tool;170;;;phrase_these
+us;en;adapalene before and after;same (English market);timeline;1300;30;informational;phrase_these
+us;en;retinol before and after;same (English market);timeline;8100;21;informational;phrase_these
+us;en;effaclar duo;same (English market);timeline;2400;34;;phrase_these
+us;en;epiduo before and after;same (English market);timeline;90;;;phrase_these
+us;en;isotretinoin before and after;same (English market);timeline;260;;;phrase_these
+us;en;accutane before and after;same (English market);timeline;8100;41;informational;phrase_these
+us;en;spironolactone for acne;same (English market);timeline;22200;52;informational;phrase_these
+us;en;how long does azelaic acid take to work;same (English market);timeline;720;16;informational;phrase_these
+us;en;how long does benzoyl peroxide take to work;same (English market);timeline;320;44;informational;phrase_these
+us;en;how long does niacinamide take to work;same (English market);timeline;170;;;phrase_these
+us;en;how long does differin take to work;same (English market);timeline;390;12;informational;phrase_these
+us;en;how long does spironolactone take to work;same (English market);timeline;480;19;informational;phrase_these
+us;en;how long does isotretinoin take to work;same (English market);timeline;90;;;phrase_these
+us;en;skin purging;same (English market);timeline;3600;37;informational;phrase_these
+us;en;skin purging how long;same (English market);timeline;20;;;phrase_these
+us;en;retinol purge;same (English market);timeline;1900;28;informational;phrase_these
+us;en;tretinoin purge;same (English market);timeline;2900;46;informational;phrase_these
+us;en;does birth control cause acne;same (English market);trigger;210;;;phrase_these
+us;en;stopping birth control acne;same (English market);other;10;;;phrase_these
+us;en;does sunscreen cause acne;same (English market);trigger;210;;;phrase_these
+us;en;does makeup cause acne;same (English market);trigger;480;16;informational;phrase_these
+us;en;does sweat cause acne;same (English market);trigger;880;18;informational;phrase_these
+us;en;does wearing a mask cause acne;same (English market);trigger;10;;;phrase_these
+us;en;pillowcase acne;same (English market);other;40;;;phrase_these
+us;en;does smoking cause acne;same (English market);trigger;210;;;phrase_these
+us;en;does protein powder cause acne;same (English market);trigger;260;;;phrase_these
+us;en;cystic acne;same (English market);type;60500;50;informational;phrase_these
+us;en;hormonal acne treatment;same (English market);other;8100;51;informational;phrase_these
+us;en;blackheads;same (English market);type;27100;46;;phrase_these
+us;en;whiteheads;same (English market);type;14800;64;informational;phrase_these
+us;en;nodular acne;same (English market);type;9900;49;informational;phrase_these
+us;en;adult acne;same (English market);type;3600;16;informational;phrase_these
+us;en;teenage acne;same (English market);type;1600;26;informational;phrase_these
+us;en;acne on chin meaning;same (English market);zone;1900;43;informational;phrase_these
+us;en;jawline acne meaning;same (English market);zone;40;;;phrase_these
+us;en;acne scars;same (English market);type;27100;77;commercial;phrase_these
+us;en;post inflammatory hyperpigmentation;same (English market);type;9900;50;informational;phrase_these
+us;en;acne marks;same (English market);type;3600;35;informational;phrase_these
+us;en;how to get rid of pimples fast;same (English market);other;4400;39;informational;phrase_these
+us;en;how to get rid of pimples overnight;same (English market);other;6600;23;informational;phrase_these
+us;en;acne app;same (English market);app;30;;;phrase_these
+us;en;skin scanner app;same (English market);app;260;;;phrase_these
+us;en;face scan acne;same (English market);other;10;;;phrase_these
+us;en;skincare app;same (English market);app;390;46;informational;phrase_these
+us;en;yuka;same (English market);app;49500;57;navigational;phrase_these
+us;en;cerave acne;same (English market);brand;2900;49;transactional;phrase_these
+us;en;la roche posay acne;same (English market);brand;1600;28;informational/navigational;phrase_these
+us;en;the ordinary acne;same (English market);brand;260;;;phrase_these
+us;en;paula's choice acne;same (English market);brand;110;;;phrase_these
+us;en;neutrogena acne;same (English market);brand;1000;29;navigational/transactional;phrase_these
+us;en;differin;same (English market);brand;22200;56;informational/commercial;phrase_these
+us;en;acne tracker;same (English market);app;40;;;phrase_these
+us;en;acne journal;same (English market);app;0;;;phrase_these
+us;en;acne diary;same (English market);app;0;;;phrase_these
+us;en;skin diary app;same (English market);app;20;;;phrase_these
+us;en;inkey list acne;same (English market);brand;10;;;phrase_these
+us;en;stridex;same (English market);brand;5400;26;informational;phrase_these
+us;en;acne treatment;same (English market);other;1830000;;;phrase_these
+us;en;fungal acne safe moisturizer;same (English market);tool;3600;18;;phrase_fullsearch
+us;en;fungal acne safe sunscreen;same (English market);tool;880;6;;phrase_fullsearch
+us;en;fungal acne safe cleanser;same (English market);tool;480;4;;phrase_fullsearch
+us;en;fungal acne safe face wash;same (English market);tool;480;15;;phrase_fullsearch
+us;en;fungal acne safe cleansers;same (English market);tool;320;4;;phrase_fullsearch
+us;en;fungal acne safe;same (English market);tool;260;46;;phrase_fullsearch
+us;en;fungal acne safe moisturizer reviews;same (English market);tool;210;18;;phrase_fullsearch
+us;en;fungal acne safe moisturizer product info and reviews;same (English market);tool;170;22;;phrase_fullsearch
+us;en;is mixsoon bean essence fungal acne safe;same (English market);tool;170;23;;phrase_fullsearch
+us;en;is vanicream moisturizer fungal acne safe;same (English market);tool;170;21;;phrase_fullsearch
+us;en;fungal acne safe korean skincare;same (English market);tool;140;23;;phrase_fullsearch
+us;en;fungal acne safe body lotion;same (English market);tool;90;4;;phrase_fullsearch
+us;en;fungal acne safe body wash;same (English market);tool;90;2;;phrase_fullsearch
+us;en;fungal acne safe skincare products;same (English market);tool;90;12;;phrase_fullsearch
+us;en;is vanicream fungal acne safe;same (English market);tool;90;21;;phrase_fullsearch
+us;en;best fungal acne safe moisturizer;same (English market);tool;70;4;;phrase_fullsearch
+us;en;fungal acne safe foundation;same (English market);tool;70;7;;phrase_fullsearch
+us;en;fungal acne safe moisturizer for dry skin;same (English market);tool;70;10;;phrase_fullsearch
+us;en;fungal acne safe moisturizer ingredients;same (English market);tool;70;2;;phrase_fullsearch
+us;en;fungal acne safe moisturizers;same (English market);tool;70;23;;phrase_fullsearch
+uk;en;non comedogenic;same (English market);tool;2900;34;informational;phrase_these
+uk;en;non comedogenic moisturiser;same (English market);tool;1600;22;commercial;phrase_these
+uk;en;non comedogenic sunscreen;same (English market);tool;1600;14;informational;phrase_these
+uk;en;non comedogenic spf;same (English market);tool;880;16;informational/commercial;phrase_these
+uk;en;non comedogenic makeup;same (English market);tool;720;23;informational;phrase_these
+uk;en;non comedogenic foundation;same (English market);tool;880;30;informational;phrase_these
+uk;en;non comedogenic checker;same (English market);tool;590;35;informational;phrase_these
+uk;en;comedogenic checker;same (English market);tool;1000;34;informational;phrase_these
+uk;en;comedogenic ingredient checker;same (English market);tool;90;25;commercial;phrase_these
+uk;en;comedogenic meaning;same (English market);tool;880;21;informational;phrase_these
+uk;en;is coconut oil comedogenic;same (English market);tool;140;30;informational;phrase_these
+uk;en;is jojoba oil comedogenic;same (English market);tool;140;11;informational;phrase_these
+uk;en;is shea butter comedogenic;same (English market);tool;260;16;informational;phrase_these
+uk;en;fungal acne;same (English market);type;9900;48;informational;phrase_these
+uk;en;fungal acne checker;same (English market);tool;1000;15;informational;phrase_these
+uk;en;fungal acne treatment;same (English market);type;1600;34;informational;phrase_these
+uk;en;fungal acne safe moisturizer;same (English market);type;260;18;informational;phrase_these
+uk;en;fungal acne safe products;same (English market);type;30;0;;phrase_these
+uk;en;malassezia folliculitis;same (English market);other;1900;41;informational;phrase_these
+uk;en;pore clogger checker;same (English market);tool;2900;40;informational;phrase_these
+uk;en;acne ingredient checker;same (English market);tool;720;34;commercial;phrase_these
+uk;en;acne checker;same (English market);tool;880;35;commercial;phrase_these
+uk;en;skincare ingredient checker;same (English market);tool;880;44;informational;phrase_these
+uk;en;ingredient checker;same (English market);tool;1900;53;informational;phrase_these
+uk;en;skincare routine;same (English market);routine;22200;43;informational;phrase_these
+uk;en;skincare routine builder;same (English market);routine;90;20;commercial;phrase_these
+uk;en;skincare routine order;same (English market);routine;1600;26;informational;phrase_these
+uk;en;skincare routine for oily skin;same (English market);routine;590;22;informational;phrase_these
+uk;en;night skincare routine;same (English market);routine;320;22;informational;phrase_these
+uk;en;tretinoin before and after;same (English market);timeline;2900;28;informational;phrase_these
+uk;en;how long does tretinoin take to work;same (English market);timeline;320;33;informational;phrase_these
+uk;en;azelaic acid before and after;same (English market);timeline;1300;17;informational;phrase_these
+uk;en;adapalene before and after;same (English market);timeline;320;31;informational;phrase_these
+uk;en;differin gel before and after;same (English market);timeline;390;22;informational;phrase_these
+uk;en;retinol before and after;same (English market);timeline;2400;28;informational;phrase_these
+uk;en;how long does it take for retinol to work;same (English market);other;320;11;informational;phrase_these
+uk;en;accutane before and after;same (English market);timeline;1000;37;informational;phrase_these
+uk;en;how long does accutane take to work;same (English market);timeline;480;39;informational;phrase_these
+uk;en;spironolactone for acne;same (English market);timeline;2900;50;informational;phrase_these
+uk;en;spironolactone before and after;same (English market);timeline;140;23;informational;phrase_these
+uk;en;niacinamide before and after;same (English market);timeline;480;18;informational;phrase_these
+uk;en;salicylic acid before and after;same (English market);timeline;480;12;informational;phrase_these
+uk;en;benzoyl peroxide before and after;same (English market);timeline;260;28;informational;phrase_these
+uk;en;skin purging;same (English market);timeline;1600;42;informational;phrase_these
+uk;en;retinol purge;same (English market);timeline;1000;22;informational;phrase_these
+uk;en;does creatine cause acne;same (English market);trigger;260;18;informational;phrase_these
+uk;en;does sugar cause acne;same (English market);trigger;390;63;informational;phrase_these
+uk;en;does whey protein cause acne;same (English market);trigger;170;36;informational;phrase_these
+uk;en;does stress cause acne;same (English market);trigger;140;33;informational;phrase_these
+uk;en;does dairy cause acne;same (English market);trigger;260;34;informational;phrase_these
+uk;en;does coffee cause acne;same (English market);trigger;170;27;informational;phrase_these
+uk;en;does alcohol cause acne;same (English market);trigger;140;24;informational;phrase_these
+uk;en;causes of acne;same (English market);trigger;720;65;informational;phrase_these
+uk;en;acne face map;same (English market);zone;1000;41;informational;phrase_these
+uk;en;closed comedones;same (English market);type;6600;22;informational;phrase_these
+uk;en;hormonal acne;same (English market);type;5400;78;informational;phrase_these
+uk;en;cystic acne;same (English market);type;9900;55;informational;phrase_these
+uk;en;blackheads;same (English market);type;9900;35;informational;phrase_these
+uk;en;acne scars;same (English market);type;5400;66;informational;phrase_these
+uk;en;can you use niacinamide with retinol;same (English market);pair;480;23;informational;phrase_these
+uk;en;can you use vitamin c with retinol;same (English market);pair;590;24;informational;phrase_these
+uk;en;can you use salicylic acid with retinol;same (English market);pair;590;15;informational;phrase_these
+uk;en;skin type test;same (English market);tool;480;30;informational;phrase_these
+uk;en;skin type quiz;same (English market);tool;390;34;informational;phrase_these
+uk;en;skin analysis;same (English market);tool;2900;22;informational;phrase_these
+uk;en;ai skin analysis;same (English market);tool;390;18;informational;phrase_these
+uk;en;effaclar duo;same (English market);timeline;1600;18;informational;phrase_these
+uk;en;cerave acne;same (English market);brand;390;37;informational/transactional;phrase_these
+uk;en;la roche posay acne;same (English market);brand;170;18;informational;phrase_these
+uk;en;yuka;same (English market);app;8100;29;informational;phrase_these

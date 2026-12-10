@@ -1,0 +1,235 @@
+database;language;keyword;english_meaning;cluster;volume;kd;intent;source_report
+fr;fr;comédogène;comedogenic;tool;1600;16;info;phrase_these
+fr;fr;non comédogène;non comedogenic;tool;590;24;info;phrase_these
+fr;fr;comédogène signification;comedogenic meaning;tool;20;0;-;phrase_these
+fr;fr;comédogène def;comedogenic def;tool;480;30;-;phrase_fullsearch
+fr;fr;comédogène définition;comedogenic definition;tool;390;30;-;phrase_fullsearch
+fr;fr;fond de teint non comédogène;non-comedogenic foundation;tool;880;18;-;phrase_fullsearch
+fr;fr;crème solaire non comédogène;non-comedogenic sunscreen;tool;720;21;-;phrase_fullsearch
+fr;fr;crème non comédogène;non-comedogenic cream;tool;590;17;-;phrase_fullsearch
+fr;fr;crème hydratante non comédogène;non-comedogenic moisturizer;tool;480;18;-;phrase_fullsearch
+fr;fr;huile de coco comédogène;coconut oil comedogenic;tool;140;10;info;phrase_these
+fr;fr;beurre de karité comédogène;shea butter comedogenic;tool;140;10;info;phrase_these
+fr;fr;huile de jojoba comédogène;jojoba oil comedogenic;tool;90;18;info;phrase_these
+fr;fr;huile d'argan comédogène;argan oil comedogenic;tool;30;0;-;phrase_these
+fr;fr;glycérine comédogène;glycerin comedogenic;tool;0;0;-;phrase_these
+fr;fr;niacinamide comédogène;niacinamide comedogenic;tool;0;0;-;phrase_these
+fr;fr;ingrédients comédogènes;comedogenic ingredients;tool;20;0;-;semrush-2026-12-10.md
+fr;fr;liste ingrédients comédogènes;comedogenic ingredients list;tool;0;0;-;phrase_these
+fr;fr;analyse composition cosmétique;cosmetic composition analysis;tool;140;31;info;phrase_these
+fr;fr;analyse inci;INCI analysis;tool;20;0;-;phrase_these
+fr;fr;vérifier composition cosmétique;check cosmetic composition;tool;20;0;-;phrase_these
+fr;fr;scanner cosmétique;cosmetic scanner;app;0;0;-;phrase_these
+fr;fr;application scanner cosmétique;cosmetic scanner app;app;0;0;-;phrase_these
+fr;fr;yuka cosmétique;Yuka cosmetics;app;320;38;info;phrase_these
+fr;fr;inci beauty;INCI Beauty app;app;9900;43;info;phrase_these
+fr;fr;acné fongique;fungal acne;tool;1000;16;-;semrush-2026-12-10.md
+fr;fr;acné fongique traitement;fungal acne treatment;tool;210;16;info;phrase_these
+fr;fr;acné fongique produits;fungal acne products;tool;10;0;-;phrase_these
+fr;fr;malassezia folliculite;malassezia folliculitis;tool;0;0;-;phrase_these
+fr;fr;folliculite pityrosporique;pityrosporum folliculitis;tool;10;0;-;phrase_these
+fr;fr;routine skincare;skincare routine;routine;1600;24;-;semrush-2026-12-10.md
+fr;fr;routine visage;face routine;routine;480;25;info;phrase_these
+fr;fr;routine soin visage;face care routine;routine;880;25;info;phrase_these
+fr;fr;routine visage peau grasse;face routine oily skin;routine;90;15;info;phrase_these
+fr;fr;routine visage acné;face routine acne;routine;20;0;-;phrase_these
+fr;fr;routine peau grasse;oily skin routine;routine;590;19;info;phrase_these
+fr;fr;routine peau acnéique;acne-prone skin routine;routine;210;22;-;semrush-2026-12-10.md
+fr;fr;ordre routine visage;face routine order;routine;90;19;info;phrase_these
+fr;fr;ordre routine skincare;skincare routine order;routine;30;0;-;semrush-2026-12-10.md
+fr;fr;routine du matin visage;morning face routine;routine;20;0;-;phrase_these
+fr;fr;routine du soir visage;evening face routine;routine;20;0;-;phrase_these
+fr;fr;créer routine skincare;build skincare routine;routine;0;0;-;phrase_these
+fr;fr;routine visage homme debutant;beginner men's face routine;routine;1900;19;-;phrase_fullsearch
+fr;fr;routine visage femme;women's face routine;routine;480;13;-;phrase_fullsearch
+fr;fr;routine skincare visage;skincare face routine;routine;390;25;-;phrase_fullsearch
+fr;fr;routine beauté visage;beauty face routine;routine;260;26;-;phrase_fullsearch
+fr;fr;routine coréenne visage;Korean face routine;routine;260;19;-;phrase_fullsearch
+fr;fr;routine soin visage matin et soir;face routine morning and evening;routine;260;15;-;phrase_fullsearch
+fr;fr;routine soin du visage;facial care routine;routine;210;22;-;phrase_fullsearch
+fr;fr;routine soin visage homme;men's face care routine;routine;210;13;-;phrase_fullsearch
+fr;fr;niacinamide et rétinol;niacinamide and retinol;pair;110;15;info;phrase_these
+fr;fr;niacinamide et vitamine c;niacinamide and vitamin C;pair;320;16;-;semrush-2026-12-10.md
+fr;fr;vitamine c et rétinol;vitamin C and retinol;pair;20;0;-;phrase_these
+fr;fr;acide salicylique et rétinol;salicylic acid and retinol;pair;50;11;info;phrase_these
+fr;fr;peroxyde de benzoyle et rétinol;benzoyl peroxide and retinol;pair;0;0;-;phrase_these
+fr;fr;que ne pas mélanger avec rétinol;what not to mix with retinol;pair;0;0;-;phrase_these
+fr;fr;test type de peau;skin type test;tool;110;26;info;phrase_these
+fr;fr;test peau;skin test;tool;90;27;info;phrase_these
+fr;fr;quiz acné;acne quiz;tool;0;0;-;phrase_these
+fr;fr;analyse de peau;skin analysis;tool;210;24;info;phrase_these
+fr;fr;analyse de peau en ligne;online skin analysis;tool;50;9;info;phrase_these
+fr;fr;analyse peau application;skin analysis app;app;0;0;-;phrase_these
+fr;fr;diagnostic peau;skin diagnosis;tool;720;29;-;semrush-2026-12-10.md
+fr;fr;diagnostic peau en ligne;online skin diagnosis;tool;30;0;-;phrase_these
+fr;fr;quel type d'acné;which type of acne;tool;0;0;-;phrase_these
+fr;fr;trétinoïne avant après;tretinoin before after;timeline;390;22;-;semrush-2026-12-10.md
+fr;fr;trétinoïne combien de temps;tretinoin how long;timeline;0;0;-;phrase_these
+fr;fr;adapalène avant après;adapalene before after;timeline;210;21;info;phrase_these
+fr;fr;différine avant après;Differin before after;timeline;10;0;-;phrase_these
+fr;fr;adapalène combien de temps;adapalene how long;timeline;20;0;-;phrase_these
+fr;fr;acide azélaïque avant après;azelaic acid before after;timeline;480;14;-;semrush-2026-12-10.md
+fr;fr;acide azélaïque combien de temps;azelaic acid how long;timeline;0;0;-;phrase_these
+fr;fr;acide azélaïque acné;azelaic acid acne;timeline;10;0;-;phrase_these
+fr;fr;peroxyde de benzoyle avant après;benzoyl peroxide before after;timeline;110;19;info;phrase_these
+fr;fr;acide salicylique avant après;salicylic acid before after;timeline;0;0;-;phrase_these
+fr;fr;niacinamide avant après;niacinamide before after;timeline;40;0;-;phrase_these
+fr;fr;rétinol avant après;retinol before after;timeline;170;17;info;phrase_these
+fr;fr;rétinol combien de temps;retinol how long;timeline;0;0;-;phrase_these
+fr;fr;effaclar duo;Effaclar Duo;brand;2900;19;info;phrase_these
+fr;fr;effaclar duo avant après;Effaclar Duo before after;timeline;20;0;-;phrase_these
+fr;fr;skinoren;Skinoren;brand;2900;19;info;phrase_these
+fr;fr;skinoren avant après;Skinoren before after;timeline;30;0;-;phrase_these
+fr;fr;epiduo;Epiduo;brand;5400;23;info;phrase_these
+fr;fr;epiduo avant après;Epiduo before after;timeline;90;23;info;phrase_these
+fr;fr;roaccutane;Roaccutane;brand;18100;22;info;phrase_these
+fr;fr;roaccutane avant après;Roaccutane before after;timeline;390;15;info;phrase_these
+fr;fr;roaccutane combien de temps;Roaccutane how long;timeline;70;17;info;phrase_these
+fr;fr;isotrétinoïne;isotretinoin;brand;9900;44;info;phrase_these
+fr;fr;spironolactone acné;spironolactone acne;brand;1600;19;info;phrase_these
+fr;fr;doxycycline acné avant après;doxycycline acne before after;timeline;390;12;-;phrase_fullsearch
+fr;fr;cutacnyl avant après;Cutacnyl before after;timeline;210;26;-;phrase_fullsearch
+fr;fr;laser cicatrice acné avant après;laser acne scar before after;timeline;110;9;-;phrase_fullsearch
+fr;fr;purge peau;skin purging;timeline;90;14;info;phrase_these
+fr;fr;purge peau combien de temps;skin purging how long;timeline;30;0;-;phrase_these
+fr;fr;purge ou bouton;purge or breakout;timeline;0;0;-;phrase_these
+fr;fr;purge rétinol;retinol purge;timeline;0;0;-;phrase_these
+fr;fr;lait acné;milk acne;trigger;30;0;-;phrase_these
+fr;fr;produits laitiers acné;dairy acne;trigger;10;0;-;semrush-2026-12-10.md
+fr;fr;chocolat acné;chocolate acne;trigger;40;0;-;phrase_these
+fr;fr;sucre acné;sugar acne;trigger;20;0;-;semrush-2026-12-10.md
+fr;fr;whey acné;whey acne;trigger;30;0;-;semrush-2026-12-10.md
+fr;fr;créatine acné;creatine acne;trigger;0;0;-;phrase_these
+fr;fr;stress acné;stress acne;trigger;20;0;-;phrase_these
+fr;fr;café acné;coffee acne;trigger;20;0;-;phrase_these
+fr;fr;alcool acné;alcohol acne;trigger;20;0;-;phrase_these
+fr;fr;tabac acné;smoking acne;trigger;0;0;-;phrase_these
+fr;fr;pilule acné;pill acne;trigger;590;21;info;phrase_these
+fr;fr;arrêt de la pilule acné;stopping the pill acne;trigger;0;0;-;phrase_these
+fr;fr;arrêt pilule boutons;stopping pill pimples;trigger;0;0;-;phrase_these
+fr;fr;sport acné;sport acne;trigger;10;0;-;phrase_these
+fr;fr;masque acné;mask acne;trigger;140;13;info;phrase_these
+fr;fr;maquillage acné;makeup acne;trigger;50;0;-;phrase_these
+fr;fr;crème solaire acné;sunscreen acne;trigger;20;0;-;phrase_these
+fr;fr;cause acné;acne cause;trigger;40;0;-;phrase_these
+fr;fr;causes acné;acne causes;trigger;10;0;-;phrase_these
+fr;fr;alimentation acné;diet acne;trigger;140;17;info;phrase_these
+fr;fr;aliments qui donnent de l'acné;foods that give acne;trigger;0;0;-;phrase_these
+fr;fr;acné adulte;adult acne;type;2900;22;-;phrase_these
+fr;fr;acné ado;teen acne;type;110;17;info;phrase_these
+fr;fr;acné homme;acne in men;type;20;0;-;phrase_these
+fr;fr;acné femme;acne in women;type;50;24;info;phrase_these
+fr;fr;acné kystique;cystic acne;type;1900;23;-;semrush-2026-12-10.md
+fr;fr;acné hormonale;hormonal acne;type;1600;49;-;semrush-2026-12-10.md
+fr;fr;acné inflammatoire;inflammatory acne;type;1600;20;-;phrase_fullsearch
+fr;fr;acné rétentionnelle;retentional acne (comedonal);type;1600;26;-;phrase_fullsearch
+fr;fr;bouton acné;acne pimple;type;1600;17;-;phrase_fullsearch
+fr;fr;bouton d'acné;acne pimple (of);type;1300;24;-;phrase_fullsearch
+fr;fr;acné nodulaire;nodular acne;type;720;19;info;phrase_these
+fr;fr;microkystes;microcysts;type;480;13;-;semrush-2026-12-10.md
+fr;fr;papules acné;acne papules;type;0;0;-;phrase_these
+fr;fr;points noirs;blackheads;type;4400;33;info;phrase_these
+fr;fr;point noir;blackhead;type;8100;29;-;phrase_fullsearch
+fr;fr;extraction point noir;blackhead extraction;type;3600;20;-;phrase_fullsearch
+fr;fr;point noir visage;facial blackhead;type;2900;29;-;phrase_fullsearch
+fr;fr;comment enlever les points noirs;how to remove blackheads;type;2400;10;-;phrase_fullsearch
+fr;fr;points blancs;whiteheads;type;140;16;info;phrase_these
+fr;fr;acné dans le dos;acne in the back;zone;1900;17;-;phrase_fullsearch
+fr;fr;acné dos;back acne;zone;1300;23;-;phrase_these
+fr;fr;acné sur le dos;acne on the back;zone;1300;14;-;phrase_fullsearch
+fr;fr;acné poitrine;chest acne;zone;90;9;info;phrase_these
+fr;fr;bouton menton signification;chin pimple meaning;zone;1000;22;-;semrush-2026-12-10.md
+fr;fr;bouton front signification;forehead pimple meaning;zone;590;15;info;phrase_these
+fr;fr;bouton joue signification;cheek pimple meaning;zone;480;15;info;phrase_these
+fr;fr;bouton mâchoire signification;jaw pimple meaning;zone;0;0;-;phrase_these
+fr;fr;bouton sous la peau;pimple under the skin;zone;1600;24;info;phrase_these
+fr;fr;bouton rouge dur;hard red pimple;zone;70;21;info;phrase_these
+fr;fr;cicatrices acné;acne scars;type;720;35;info;phrase_these
+fr;fr;cicatrice acné;acne scar;type;1600;30;-;phrase_fullsearch
+fr;fr;marques acné;acne marks;type;10;0;-;phrase_these
+fr;fr;comment enlever un bouton rapidement;remove a pimple fast;type;90;20;info;phrase_these
+fr;fr;application acné;acne app;app;0;0;-;phrase_these
+fr;fr;cerave acné;CeraVe acne;brand;480;31;-;semrush-2026-12-10.md
+fr;fr;la roche posay acné;La Roche-Posay acne;brand;210;21;info;phrase_these
+fr;fr;the ordinary acné;The Ordinary acne;brand;70;25;info;phrase_these
+fr;fr;paula's choice acné;Paula's Choice acne;brand;0;0;-;phrase_these
+fr;fr;bioderma acné;Bioderma acne;brand;170;21;info;phrase_these
+fr;fr;avene acné;Avène acne;brand;390;27;info;phrase_these
+fr;fr;acné kystique traitement;cystic acne treatment;type;40;0;-;phrase_these
+fr;fr;acné du nourrisson;infant acne;other;9900;18;-;phrase_fullsearch
+fr;fr;acné nourrisson;infant acne;other;1300;20;-;phrase_fullsearch
+fr;fr;acné du chat;cat acne;other;1900;17;-;phrase_fullsearch
+be;fr;acné kystique;cystic acne;type;140;12;info;phrase_these
+be;fr;acné fongique;fungal acne;tool;50;0;-;phrase_these
+be;fr;acné hormonale;hormonal acne;type;70;0;-;phrase_these
+be;fr;acné adulte;adult acne;type;40;0;-;phrase_these
+be;fr;acné inflammatoire;inflammatory acne;type;50;0;-;phrase_these
+be;fr;acné rétentionnelle;retentional acne;type;50;0;-;phrase_these
+be;fr;acné dans le dos;acne in the back;zone;110;11;info;phrase_these
+be;fr;acné nodulaire;nodular acne;type;10;0;-;phrase_these
+be;fr;microkystes;microcysts;type;20;0;-;phrase_these
+be;fr;points noirs;blackheads;type;210;10;info;phrase_these
+be;fr;comment enlever les points noirs;how to remove blackheads;type;110;15;info;phrase_these
+be;fr;extraction point noir;blackhead extraction;type;50;0;-;phrase_these
+be;fr;bouton sous la peau;pimple under the skin;zone;140;16;info;phrase_these
+be;fr;bouton menton signification;chin pimple meaning;zone;70;0;-;phrase_these
+be;fr;bouton front signification;forehead pimple meaning;zone;20;0;-;phrase_these
+be;fr;bouton joue signification;cheek pimple meaning;zone;20;0;-;phrase_these
+be;fr;comédogène;comedogenic;tool;170;19;info;phrase_these
+be;fr;non comédogène;non comedogenic;tool;90;0;-;phrase_these
+be;fr;crème non comédogène;non-comedogenic cream;tool;40;0;-;phrase_these
+be;fr;fond de teint non comédogène;non-comedogenic foundation;tool;50;0;-;phrase_these
+be;fr;routine skincare;skincare routine;routine;390;13;info;phrase_these
+be;fr;routine soin visage;face care routine;routine;110;17;info;phrase_these
+be;fr;routine peau grasse;oily skin routine;routine;30;0;-;phrase_these
+be;fr;diagnostic peau;skin diagnosis;tool;20;0;-;phrase_these
+be;fr;analyse de peau;skin analysis;tool;90;0;-;phrase_these
+be;fr;inci beauty;INCI Beauty app;app;590;29;info;phrase_these
+be;fr;yuka cosmétique;Yuka cosmetics;app;10;0;-;phrase_these
+be;fr;effaclar duo;Effaclar Duo;brand;880;14;info;phrase_these
+be;fr;skinoren;Skinoren;brand;1000;14;info;phrase_these
+be;fr;epiduo;Epiduo;brand;1300;17;info;phrase_these
+be;fr;roaccutane;Roaccutane;brand;1900;29;info;phrase_these
+be;fr;isotrétinoïne;isotretinoin;brand;260;32;info;phrase_these
+be;fr;spironolactone acné;spironolactone acne;brand;40;0;-;phrase_these
+be;fr;pilule acné;pill acne;trigger;10;0;-;phrase_these
+be;fr;cerave acné;CeraVe acne;brand;70;0;-;phrase_these
+be;fr;avene acné;Avène acne;brand;10;0;-;phrase_these
+be;fr;cicatrices acné;acne scars;type;30;0;-;phrase_these
+be;fr;acide azélaïque avant après;azelaic acid before after;timeline;20;0;-;phrase_these
+be;fr;trétinoïne avant après;tretinoin before after;timeline;20;0;-;phrase_these
+ch;fr;acné kystique;cystic acne;type;140;14;info;phrase_these
+ch;fr;acné fongique;fungal acne;tool;260;42;info;phrase_these
+ch;fr;acné hormonale;hormonal acne;type;170;8;info;phrase_these
+ch;fr;acné adulte;adult acne;type;110;12;info;phrase_these
+ch;fr;acné inflammatoire;inflammatory acne;type;30;0;-;phrase_these
+ch;fr;acné rétentionnelle;retentional acne;type;20;0;-;phrase_these
+ch;fr;acné dans le dos;acne in the back;zone;30;0;-;phrase_these
+ch;fr;acné nodulaire;nodular acne;type;20;0;-;phrase_these
+ch;fr;microkystes;microcysts;type;20;0;-;phrase_these
+ch;fr;points noirs;blackheads;type;320;26;info;phrase_these
+ch;fr;comment enlever les points noirs;how to remove blackheads;type;90;15;info;phrase_these
+ch;fr;extraction point noir;blackhead extraction;type;10;0;-;phrase_these
+ch;fr;bouton sous la peau;pimple under the skin;zone;50;0;-;phrase_these
+ch;fr;bouton menton signification;chin pimple meaning;zone;30;0;-;phrase_these
+ch;fr;bouton front signification;forehead pimple meaning;zone;20;0;-;phrase_these
+ch;fr;bouton joue signification;cheek pimple meaning;zone;20;0;-;phrase_these
+ch;fr;comédogène;comedogenic;tool;20;0;-;phrase_these
+ch;fr;non comédogène;non comedogenic;tool;20;0;-;phrase_these
+ch;fr;crème non comédogène;non-comedogenic cream;tool;20;0;-;phrase_these
+ch;fr;fond de teint non comédogène;non-comedogenic foundation;tool;30;0;-;phrase_these
+ch;fr;routine skincare;skincare routine;routine;1300;32;info;phrase_these
+ch;fr;routine soin visage;face care routine;routine;20;0;-;phrase_these
+ch;fr;routine peau grasse;oily skin routine;routine;30;0;-;phrase_these
+ch;fr;diagnostic peau;skin diagnosis;tool;20;0;-;phrase_these
+ch;fr;analyse de peau;skin analysis;tool;30;0;-;phrase_these
+ch;fr;inci beauty;INCI Beauty app;app;390;22;transactional;phrase_these
+ch;fr;yuka cosmétique;Yuka cosmetics;app;20;0;-;phrase_these
+ch;fr;effaclar duo;Effaclar Duo;brand;590;13;info;phrase_these
+ch;fr;skinoren;Skinoren;brand;1600;33;info;phrase_these
+ch;fr;epiduo;Epiduo;brand;720;49;info;phrase_these
+ch;fr;roaccutane;Roaccutane;brand;1600;22;info;phrase_these
+ch;fr;isotrétinoïne;isotretinoin;brand;110;30;info;phrase_these
+ch;fr;pilule acné;pill acne;trigger;20;0;-;phrase_these
+ch;fr;avene acné;Avène acne;brand;20;0;-;phrase_these
+ch;fr;cicatrices acné;acne scars;type;140;27;info;phrase_these

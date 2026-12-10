@@ -5,3 +5,4 @@
 - 2026-12-09 : premier guide, purge ou vraie poussée (EN/FR/DE). Sans source : durée « 4 à 6 semaines », purge par la niacinamide, la vitamine C ou les acides.
 - 2026-12-09 : mode d'emploi, file de sujets et tâches planifiées mis en place.
 - 2026-12-10 : étude Semrush (seo/research/semrush-2026-12-10.md). File de sujets refaite par volume et difficulté, 8 sujets ajoutés (délais des traitements, acné kystique, comédons fermés). Titres de 3 outils EN, 1 outil DE et du guide purge DE alignés sur les requêtes. Plan des 90 jours dans STRATEGIE-SEO.md.
+- 2026-12-10 : étude Semrush multi-pays (23 pays, 17 langues, 1 835 mots-clés) dans seo/research/markets/. Synthèse et plan par langue dans SYNTHESE.md. File de sujets réordonnée, ordre d'ouverture des langues ajouté au mode d'emploi. Suivi de positions Semrush remplacé par 30 cibles.

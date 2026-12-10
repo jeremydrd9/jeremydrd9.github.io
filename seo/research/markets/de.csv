@@ -1,0 +1,251 @@
+database;language;keyword;english_meaning;cluster;volume;kd;intent;source_report
+de;German;skincare routine;skincare routine;routine;49500;30;info;file
+de;German;komedogen;comedogenic;tool;8100;15;info;file
+de;German;hormonelle akne;hormonal acne;type;4400;48;info;file
+de;German;fungal acne;fungal acne (English loan);tool;2900;40;info;file
+de;German;zystische akne;cystic acne;type;2400;16;info;file
+de;German;erstverschlimmerung;initial worsening / purging;timeline;880;10;info;file
+de;German;pickel am kinn bedeutung;pimple on chin meaning;zone;720;21;info;file
+de;German;stress pickel;stress pimples;trigger;590;13;info;file
+de;German;salicylsäure schwangerschaft;salicylic acid pregnancy;other;590;16;info;file
+de;German;azelainsäure vorher nachher;azelaic acid before after;timeline;480;19;info;file
+de;German;pilzakne;fungal acne (German);tool;480;19;info;file
+de;German;malassezia follikulitis;malassezia folliculitis;tool;480;15;info;file
+de;German;skincare routine reihenfolge;skincare routine order;routine;390;22;info;file
+de;German;tretinoin vorher nachher;tretinoin before after;timeline;320;16;info;file
+de;German;hauttyp test;skin type test;tool;320;10;info;file
+de;German;komedogene inhaltsstoffe;comedogenic ingredients;tool;140;14;info;phrase_these
+de;German;komedogene öle;comedogenic oils;tool;40;0;;phrase_these
+de;German;komedogenität;comedogenicity;tool;90;28;info;phrase_these
+de;German;komedogen bedeutung;comedogenic meaning;tool;1300;17;info;phrase_these
+de;German;nicht komedogen;non comedogenic;tool;1300;20;info;phrase_these
+de;German;nicht komedogen bedeutung;non comedogenic meaning;tool;260;20;info;phrase_these
+de;German;ist kokosöl komedogen;is coconut oil comedogenic;tool;20;0;;phrase_these
+de;German;ist jojobaöl komedogen;is jojoba oil comedogenic;tool;40;0;;phrase_these
+de;German;ist arganöl komedogen;is argan oil comedogenic;tool;30;0;;phrase_these
+de;German;ist glycerin komedogen;is glycerin comedogenic;tool;20;0;;phrase_these
+de;German;inhaltsstoffe checker;ingredient checker;tool;170;13;info;phrase_these
+de;German;inci checker;INCI checker;tool;90;14;comm;phrase_these
+de;German;kosmetik inhaltsstoffe prüfen;check cosmetic ingredients;tool;170;52;info;phrase_these
+de;German;codecheck;CodeCheck app (brand);app;5400;69;nav;phrase_these
+de;German;yuka app;Yuka app (brand);app;4400;35;info;phrase_these
+de;German;inci beauty;INCI Beauty app (brand);app;390;23;comm;phrase_these
+de;German;hautpflege routine;skincare routine (German);routine;590;22;info;phrase_these
+de;German;hautpflege routine reihenfolge;skincare routine order (German);routine;90;30;info;phrase_these
+de;German;hautpflege routine akne;acne skincare routine;routine;20;0;;phrase_these
+de;German;hautpflege routine unreine haut;routine for blemished skin;routine;40;0;;phrase_these
+de;German;skincare routine unreine haut;skincare routine blemished skin;routine;40;0;;phrase_these
+de;German;morgenroutine hautpflege;morning routine skincare;routine;20;0;;phrase_these
+de;German;abendroutine hautpflege;evening routine skincare;routine;30;0;;phrase_these
+de;German;niacinamid und retinol;niacinamide and retinol;pair;140;13;info;phrase_these
+de;German;vitamin c und retinol;vitamin C and retinol;pair;140;14;info;phrase_these
+de;German;niacinamid und vitamin c;niacinamide and vitamin C;pair;140;8;info;phrase_these
+de;German;salicylsäure und retinol;salicylic acid and retinol;pair;90;11;info;phrase_these
+de;German;benzoylperoxid und retinol;benzoyl peroxide and retinol;pair;20;0;;phrase_these
+de;German;retinol nicht kombinieren;do not combine retinol;pair;0;0;;phrase_these
+de;German;hauttyp bestimmen;determine skin type;tool;1600;33;info;phrase_these
+de;German;hauttyp test online;skin type test online;tool;20;0;;phrase_these
+de;German;hautanalyse;skin analysis;tool;2900;15;info;phrase_these
+de;German;hautanalyse app;skin analysis app;app;70;20;info;phrase_these
+de;German;hautanalyse online;skin analysis online;tool;1000;25;info;phrase_these
+de;German;welcher hauttyp bin ich;which skin type am I;tool;1000;31;info;phrase_these
+de;German;akne test;acne test;tool;30;0;;phrase_these
+de;German;adapalen vorher nachher;adapalene before after;timeline;140;23;info;phrase_these
+de;German;adapalen wirkung;adapalene effect;timeline;50;0;;phrase_these
+de;German;differin vorher nachher;Differin before after;timeline;20;0;;phrase_these
+de;German;azelainsäure wirkung;azelaic acid effect;timeline;1900;14;info;phrase_these
+de;German;azelainsäure wie lange;azelaic acid how long;timeline;0;0;;phrase_these
+de;German;benzoylperoxid vorher nachher;benzoyl peroxide before after;timeline;170;21;info;phrase_these
+de;German;salicylsäure vorher nachher;salicylic acid before after;timeline;170;12;info;phrase_these
+de;German;niacinamid vorher nachher;niacinamide before after;timeline;170;6;info;phrase_these
+de;German;retinol vorher nachher;retinol before after;timeline;1600;10;info;phrase_these
+de;German;retinol wie lange bis wirkung;how long until retinol works;timeline;20;0;;phrase_these
+de;German;tretinoin erfahrungen;tretinoin experiences;timeline;50;0;;phrase_these
+de;German;isotretinoin vorher nachher;isotretinoin before after;timeline;390;19;info;phrase_these
+de;German;roaccutan vorher nachher;Roaccutane before after;timeline;20;0;;phrase_these
+de;German;roaccutan erfahrungen;Roaccutane experiences;timeline;10;0;;phrase_these
+de;German;isotretinoin wie lange;isotretinoin how long;timeline;50;0;;phrase_these
+de;German;spironolacton akne;spironolactone acne;timeline;880;18;info;phrase_these
+de;German;aknenormin;Aknenormin (isotretinoin brand);brand;8100;32;info;phrase_these
+de;German;skinoren;Skinoren (azelaic acid brand);brand;8100;47;info;phrase_these
+de;German;epiduo;Epiduo;brand;4400;38;info;phrase_these
+de;German;effaclar duo;Effaclar Duo (La Roche-Posay);brand;1900;17;info;phrase_these
+de;German;purging haut;skin purging (German);timeline;90;8;info;phrase_these
+de;German;skin purging;skin purging;timeline;720;9;info;phrase_these
+de;German;erstverschlimmerung retinol;retinol initial worsening;timeline;20;0;;phrase_these
+de;German;erstverschlimmerung dauer;initial worsening duration;timeline;30;0;;phrase_these
+de;German;macht milch pickel;does milk cause pimples;trigger;40;0;;phrase_these
+de;German;macht zucker pickel;does sugar cause pimples;trigger;30;0;;phrase_these
+de;German;macht schokolade pickel;does chocolate cause pimples;trigger;50;0;;phrase_these
+de;German;macht kreatin pickel;does creatine cause pimples;trigger;10;0;;phrase_these
+de;German;macht kaffee pickel;does coffee cause pimples;trigger;20;0;;phrase_these
+de;German;macht alkohol pickel;does alcohol cause pimples;trigger;20;0;;phrase_these
+de;German;pille absetzen akne;stopping the pill acne;trigger;140;10;info;phrase_these
+de;German;pille absetzen pickel;stopping the pill pimples;trigger;140;10;info;phrase_these
+de;German;pille akne;pill acne;trigger;260;13;info;phrase_these
+de;German;testosteron akne;testosterone acne;trigger;170;50;info;phrase_these
+de;German;pickel durch sport;pimples from sport;trigger;70;0;;phrase_these
+de;German;pickel durch maske;pimples from mask;trigger;20;0;;phrase_these
+de;German;pickel durch make up;pimples from makeup;trigger;20;0;;phrase_these
+de;German;pickel durch sonnencreme;pimples from sunscreen;trigger;110;10;info;phrase_these
+de;German;ursachen akne;acne causes;trigger;260;9;info;phrase_these
+de;German;akne ursachen;acne causes;trigger;390;63;info;phrase_these
+de;German;akne ernährung;acne diet;trigger;480;24;info;phrase_these
+de;German;pickel ursachen;pimple causes;trigger;260;22;info;phrase_these
+de;German;akne tarda;adult-onset acne;type;1300;27;info;phrase_these
+de;German;erwachsenenakne;adult acne;type;320;23;info;phrase_these
+de;German;pubertätsakne;puberty acne;type;90;22;info;phrase_these
+de;German;akne männer;acne men;type;70;44;info;phrase_these
+de;German;akne frauen;acne women;type;10;0;;phrase_these
+de;German;mitesser;blackheads;type;9900;27;info;phrase_these
+de;German;mitesser entfernen;remove blackheads;type;14800;22;info;phrase_these
+de;German;geschlossene komedonen;closed comedones;type;1300;15;info;phrase_these
+de;German;mikrozysten;microcysts;type;30;0;;phrase_these
+de;German;akne app;acne app;app;20;0;;phrase_these
+de;German;hautscanner app;skin scanner app;app;70;0;;phrase_these
+de;German;pickel am kinn;pimples on chin;zone;4400;14;info;phrase_these
+de;German;pickel stirn;pimples on forehead;zone;1600;14;info;phrase_these
+de;German;pickel am kiefer;pimples on jaw;zone;210;15;info;phrase_these
+de;German;pickel rücken;pimples on back;zone;720;24;info;phrase_these
+de;German;akne narben;acne scars;type;1900;30;info;phrase_these
+de;German;akne inversa;hidradenitis (not acne);other;22200;35;;phrase_fullsearch
+de;German;akne;acne;type;14800;65;;phrase_fullsearch
+de;German;neugeborenen akne;newborn acne (irrelevant);other;6600;22;;phrase_fullsearch
+de;German;fungal akne;fungal acne (German spelling);tool;5400;12;;phrase_fullsearch
+de;German;akne vulgaris;acne vulgaris;type;3600;40;;phrase_fullsearch
+de;German;akne creme;acne cream;other;2900;45;;phrase_fullsearch
+de;German;duac akne gel;Duac acne gel;brand;2900;43;;phrase_fullsearch
+de;German;baby akne;baby acne (irrelevant);other;2400;21;;phrase_fullsearch
+de;German;akne am rücken;acne on back;zone;1900;28;;phrase_fullsearch
+de;German;akne behandlung;acne treatment;other;1900;53;;phrase_fullsearch
+de;German;akne tabletten;acne tablets;other;1600;45;;phrase_fullsearch
+de;German;akne conglobata;acne conglobata;type;1300;13;;phrase_fullsearch
+de;German;wala akne kapseln;Wala acne capsules;brand;1000;17;;phrase_fullsearch
+de;German;was hilft gegen akne;what helps against acne;other;1000;14;;phrase_fullsearch
+de;German;was ist akne;what is acne;other;1000;19;;phrase_fullsearch
+de;German;akne gesicht;acne face;zone;1000;53;;phrase_fullsearch
+de;German;creme akne;cream acne;other;1300;16;;phrase_fullsearch
+de;German;pickel ausdrücken;pop pimples;other;14800;35;;phrase_fullsearch
+de;German;pickel patches;pimple patches;other;14800;28;;phrase_fullsearch
+de;German;pickel;pimple;other;12100;33;;phrase_fullsearch
+de;German;pickel am po;pimples on butt;zone;8100;17;;phrase_fullsearch
+de;German;unterirdische pickel;deep underground pimples;type;5400;24;;phrase_fullsearch
+de;German;hitze pickel;heat pimples;other;3600;42;;phrase_fullsearch
+de;German;pickel am rücken;pimples on back;zone;3600;30;;phrase_fullsearch
+de;German;pickel auf der kopfhaut;pimples on scalp;zone;3600;17;;phrase_fullsearch
+de;German;zinksalbe pickel;zinc ointment pimples;other;3600;25;;phrase_fullsearch
+de;German;zugsalbe pickel;drawing ointment pimples;other;3600;37;;phrase_fullsearch
+de;German;pickel am hals;pimples on neck;zone;2900;12;;phrase_fullsearch
+de;German;pickel unter der haut;pimples under the skin;type;2900;22;;phrase_fullsearch
+de;German;was gegen pickel hilft;what helps against pimples;other;2900;17;;phrase_fullsearch
+de;German;was hilft gegen pickel;what helps against pimples;other;2900;18;;phrase_fullsearch
+de;German;pickel patches dm;pimple patches dm;brand;2400;31;;phrase_fullsearch
+de;German;mitesser nase entfernen;remove nose blackheads;type;3600;26;;phrase_fullsearch
+de;German;mitesser ausdrücken;squeeze blackheads;type;2900;27;;phrase_fullsearch
+de;German;mitesser entfernen nase;remove blackheads nose;type;2900;17;;phrase_fullsearch
+de;German;mitesser auf der nase entfernen;remove blackheads on nose;type;1900;12;;phrase_fullsearch
+de;German;tiefsitzende mitesser entfernen;remove deep blackheads;type;1900;23;;phrase_fullsearch
+de;German;mitesser auf der nase;blackheads on nose;type;1300;10;;phrase_fullsearch
+de;German;nicht komedogene gesichtscreme;non comedogenic face cream;tool;1600;15;;phrase_fullsearch
+de;German;gesichtscreme nicht komedogen;face cream non comedogenic;tool;880;17;;phrase_fullsearch
+de;German;nicht komedogene sonnencreme;non comedogenic sunscreen;tool;720;18;;phrase_fullsearch
+de;German;nicht komedogenes make up;non comedogenic makeup;tool;720;17;;phrase_fullsearch
+de;German;komedogene produkte;comedogenic products;tool;390;13;;phrase_fullsearch
+de;German;komedogene stoffe;comedogenic substances;tool;320;18;;phrase_fullsearch
+de;German;was bedeutet komedogen;what does comedogenic mean;tool;320;19;;phrase_fullsearch
+de;German;was bedeutet nicht komedogen;what does non comedogenic mean;tool;320;12;;phrase_fullsearch
+de;German;microneedling vorher nachher;microneedling before after;other;4400;8;;phrase_fullsearch
+de;German;hautpflege routine männer;skincare routine men;routine;110;9;;phrase_fullsearch
+de;German;koreanische hautpflege routine;Korean skincare routine;routine;90;10;;phrase_fullsearch
+at;German;komedogen;comedogenic;tool;720;13;info;phrase_these
+at;German;komedogen bedeutung;comedogenic meaning;tool;140;14;info;phrase_these
+at;German;nicht komedogen;non comedogenic;tool;210;18;info;phrase_these
+at;German;nicht komedogene gesichtscreme;non comedogenic face cream;tool;110;14;;phrase_these
+at;German;zystische akne;cystic acne;type;320;14;info;phrase_these
+at;German;fungal akne;fungal acne (German spelling);tool;1300;16;;phrase_these
+at;German;hormonelle akne;hormonal acne;type;590;42;info;phrase_these
+at;German;akne tarda;adult-onset acne;type;170;24;info;phrase_these
+at;German;akne conglobata;acne conglobata;type;210;12;;phrase_these
+at;German;geschlossene komedonen;closed comedones;type;170;13;info;phrase_these
+at;German;mitesser entfernen;remove blackheads;type;1600;18;info;phrase_these
+at;German;mitesser;blackheads;type;1300;27;info;phrase_these
+at;German;mitesser nase entfernen;remove nose blackheads;type;590;18;;phrase_these
+at;German;pickel am kinn;pimples on chin;zone;590;15;info;phrase_these
+at;German;pickel am hals;pimples on neck;zone;320;12;;phrase_these
+at;German;pickel stirn;pimples on forehead;zone;480;19;info;phrase_these
+at;German;pickel unter der haut;pimples under the skin;type;320;16;;phrase_these
+at;German;unterirdische pickel;deep underground pimples;type;720;22;;phrase_these
+at;German;pickel ausdrücken;pop pimples;other;1000;16;;phrase_these
+at;German;pickel patches;pimple patches;other;1900;22;;phrase_these
+at;German;akne narben;acne scars;type;590;15;info;phrase_these
+at;German;hautanalyse;skin analysis;tool;320;18;info;phrase_these
+at;German;hautanalyse online;skin analysis online;tool;140;16;info;phrase_these
+at;German;hauttyp bestimmen;determine skin type;tool;210;21;info;phrase_these
+at;German;hauttyp test;skin type test;tool;90;25;info;phrase_these
+at;German;welcher hauttyp bin ich;which skin type am I;tool;140;24;info;phrase_these
+at;German;skincare routine;skincare routine;routine;880;24;info;phrase_these
+at;German;hautpflege routine;skincare routine (German);routine;30;32;info;phrase_these
+at;German;azelainsäure wirkung;azelaic acid effect;timeline;170;13;info;phrase_these
+at;German;retinol vorher nachher;retinol before after;timeline;210;10;info;phrase_these
+at;German;tretinoin vorher nachher;tretinoin before after;timeline;20;0;info;phrase_these
+at;German;isotretinoin vorher nachher;isotretinoin before after;timeline;20;0;info;phrase_these
+at;German;spironolacton akne;spironolactone acne;timeline;110;16;info;phrase_these
+at;German;aknenormin;Aknenormin (isotretinoin brand);brand;390;22;info;phrase_these
+at;German;skinoren;Skinoren (azelaic acid brand);brand;1900;27;info;phrase_these
+at;German;effaclar duo;Effaclar Duo (La Roche-Posay);brand;480;15;info;phrase_these
+at;German;epiduo;Epiduo;brand;320;52;info;phrase_these
+at;German;skin purging;skin purging;timeline;110;17;info;phrase_these
+at;German;erstverschlimmerung;initial worsening / purging;timeline;10;0;info;phrase_these
+at;German;stress pickel;stress pimples;trigger;20;0;info;phrase_these
+at;German;pille absetzen akne;stopping the pill acne;trigger;20;0;info;phrase_these
+at;German;pille akne;pill acne;trigger;20;0;info;phrase_these
+at;German;akne ernährung;acne diet;trigger;70;20;info;phrase_these
+at;German;was hilft gegen akne;what helps against acne;other;90;39;;phrase_these
+at;German;yuka app;Yuka app (brand);app;390;27;info;phrase_these
+ch;German;komedogen;comedogenic;tool;390;19;info;phrase_these
+ch;German;komedogen bedeutung;comedogenic meaning;tool;30;0;info;phrase_these
+ch;German;nicht komedogen;non comedogenic;tool;140;10;info;phrase_these
+ch;German;nicht komedogene gesichtscreme;non comedogenic face cream;tool;110;12;;phrase_these
+ch;German;zystische akne;cystic acne;type;170;12;info;phrase_these
+ch;German;fungal akne;fungal acne (German spelling);tool;880;14;;phrase_these
+ch;German;hormonelle akne;hormonal acne;type;320;43;info;phrase_these
+ch;German;akne tarda;adult-onset acne;type;140;31;info;phrase_these
+ch;German;akne conglobata;acne conglobata;type;110;21;;phrase_these
+ch;German;geschlossene komedonen;closed comedones;type;110;13;info;phrase_these
+ch;German;mitesser entfernen;remove blackheads;type;1300;15;info;phrase_these
+ch;German;mitesser;blackheads;type;1000;17;info;phrase_these
+ch;German;mitesser nase entfernen;remove nose blackheads;type;390;18;;phrase_these
+ch;German;pickel am kinn;pimples on chin;zone;320;13;info;phrase_these
+ch;German;pickel am hals;pimples on neck;zone;260;12;;phrase_these
+ch;German;pickel stirn;pimples on forehead;zone;210;15;info;phrase_these
+ch;German;pickel unter der haut;pimples under the skin;type;210;15;;phrase_these
+ch;German;unterirdische pickel;deep underground pimples;type;390;14;;phrase_these
+ch;German;pickel ausdrücken;pop pimples;other;1000;19;;phrase_these
+ch;German;pickel patches;pimple patches;other;880;16;;phrase_these
+ch;German;akne narben;acne scars;type;480;31;info;phrase_these
+ch;German;hautanalyse;skin analysis;tool;210;10;info;phrase_these
+ch;German;hautanalyse online;skin analysis online;tool;20;0;info;phrase_these
+ch;German;hauttyp bestimmen;determine skin type;tool;140;26;info;phrase_these
+ch;German;hauttyp test;skin type test;tool;30;0;info;phrase_these
+ch;German;welcher hauttyp bin ich;which skin type am I;tool;20;0;info;phrase_these
+ch;German;skincare routine;skincare routine;routine;1300;32;info;phrase_these
+ch;German;hautpflege routine;skincare routine (German);routine;40;0;info;phrase_these
+ch;German;azelainsäure wirkung;azelaic acid effect;timeline;20;0;info;phrase_these
+ch;German;retinol vorher nachher;retinol before after;timeline;140;11;info;phrase_these
+ch;German;salicylsäure vorher nachher;salicylic acid before after;timeline;30;0;info;phrase_these
+ch;German;tretinoin vorher nachher;tretinoin before after;timeline;20;0;info;phrase_these
+ch;German;isotretinoin vorher nachher;isotretinoin before after;timeline;20;0;info;phrase_these
+ch;German;spironolacton akne;spironolactone acne;timeline;30;0;info;phrase_these
+ch;German;aknenormin;Aknenormin (isotretinoin brand);brand;210;33;info;phrase_these
+ch;German;skinoren;Skinoren (azelaic acid brand);brand;1600;33;info;phrase_these
+ch;German;effaclar duo;Effaclar Duo (La Roche-Posay);brand;590;13;info;phrase_these
+ch;German;epiduo;Epiduo;brand;720;49;info;phrase_these
+ch;German;skin purging;skin purging;timeline;70;12;info;phrase_these
+ch;German;erstverschlimmerung;initial worsening / purging;timeline;10;0;info;phrase_these
+ch;German;stress pickel;stress pimples;trigger;20;0;info;phrase_these
+ch;German;pille absetzen akne;stopping the pill acne;trigger;10;0;info;phrase_these
+ch;German;pille akne;pill acne;trigger;20;0;info;phrase_these
+ch;German;akne ernährung;acne diet;trigger;20;0;info;phrase_these
+ch;German;was hilft gegen akne;what helps against acne;other;90;17;;phrase_these
+ch;German;malassezia follikulitis;malassezia folliculitis;tool;20;0;info;phrase_these
+ch;German;yuka app;Yuka app (brand);app;1900;33;info;phrase_these

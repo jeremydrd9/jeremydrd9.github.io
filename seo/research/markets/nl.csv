@@ -1,0 +1,92 @@
+database;language;keyword;english_meaning;cluster;volume;kd;intent;source_report
+nl;nl;comedogeen;comedogenic;tool;170;11;informational;phrase_these
+nl;nl;niet comedogeen;non comedogenic;tool;210;12;informational;phrase_these
+nl;nl;malassezia folliculitis;fungal acne medical term;tool;390;23;informational;phrase_these
+nl;nl;skincare routine;skincare routine;routine;18100;20;informational;phrase_these
+nl;nl;vitamine c en retinol;vitamin C and retinol;pair;140;11;informational;phrase_these
+nl;nl;niacinamide en vitamine c;niacinamide and vitamin C;pair;110;10;informational;phrase_these
+nl;nl;huidtype test;skin type test;tool;210;13;informational;phrase_these
+nl;nl;huidanalyse;skin analysis;tool;480;20;informational;phrase_these
+nl;nl;adapaleen;adapalene;timeline;1300;48;informational;phrase_these
+nl;nl;differin;Differin;timeline;1000;44;informational;phrase_these
+nl;nl;azelaïnezuur;azelaic acid;timeline;2900;19;informational;phrase_these
+nl;nl;benzoylperoxide;benzoyl peroxide;timeline;9900;24;informational;phrase_these
+nl;nl;salicylzuur;salicylic acid;timeline;12100;18;informational;phrase_these
+nl;nl;niacinamide;niacinamide;timeline;12100;18;informational;phrase_these
+nl;nl;retinol;retinol;timeline;12100;38;informational;phrase_these
+nl;nl;effaclar duo;Effaclar Duo;brand;720;12;informational;phrase_these
+nl;nl;skinoren;Skinoren;brand;880;17;informational;phrase_these
+nl;nl;epiduo;Epiduo;brand;390;22;informational;phrase_these
+nl;nl;roaccutane;Roaccutane;timeline;1900;25;informational;phrase_these
+nl;nl;isotretinoïne;isotretinoin;timeline;5400;29;informational;phrase_these
+nl;nl;purging huid;skin purging;timeline;110;8;informational;phrase_these
+nl;nl;stress acne;stress acne;trigger;140;12;informational;phrase_these
+nl;nl;hormonale acne;hormonal acne;type;880;14;informational;phrase_these
+nl;nl;cystische acne;cystic acne;type;170;13;informational;phrase_these
+nl;nl;mee-eters;blackheads;type;390;14;informational;phrase_these
+nl;nl;mee-eters verwijderen;remove blackheads;type;320;14;informational;phrase_these
+nl;nl;witte puistjes;whiteheads;type;110;11;informational;phrase_these
+nl;nl;puistjes;pimples;type;1300;19;informational;phrase_these
+nl;nl;puistjes op kin;pimples on chin;zone;880;14;informational;phrase_these
+nl;nl;puistjes op voorhoofd;pimples on forehead;zone;720;13;informational;phrase_these
+nl;nl;puistjes op rug;pimples on back;zone;390;13;informational;phrase_these
+nl;nl;puistjes op borst;pimples on chest;zone;320;11;informational;phrase_these
+nl;nl;acne littekens;acne scars;other;720;22;informational;phrase_these
+nl;nl;yuka app;Yuka app;app;480;39;informational;phrase_these
+nl;nl;cerave acne;CeraVe acne;brand;480;14;informational;phrase_these
+nl;nl;la roche posay acne;La Roche-Posay acne;brand;260;18;informational / navigational;phrase_these
+nl;nl;paula's choice;Paula's Choice;brand;18100;20;navigational;phrase_these
+nl;nl;tretinoïne voor en na;tretinoin before and after;timeline;90;34;informational;phrase_these
+nl;nl;the ordinary acne;The Ordinary acne;brand;90;24;informational;phrase_these
+nl;nl;huidanalyse online;skin analysis online;tool;70;11;informational;phrase_these
+nl;nl;puistje in oog;pimple in eye;zone;1300;23;;phrase_fullsearch
+nl;nl;puistje ooglid;pimple on eyelid;zone;1300;21;;phrase_fullsearch
+nl;nl;puistjes billen;pimples buttocks;zone;1000;14;;phrase_fullsearch
+nl;nl;puistjes kin;pimples chin;zone;1000;14;;phrase_fullsearch
+nl;nl;puistje op ooglid;pimple on eyelid;zone;880;17;;phrase_fullsearch
+nl;nl;puistjes op billen;pimples on buttocks;zone;880;14;;phrase_fullsearch
+nl;nl;kin puistjes;chin pimples;zone;720;14;;phrase_fullsearch
+nl;nl;puistjes voorhoofd;forehead pimples;zone;720;14;;phrase_fullsearch
+nl;nl;puistjes uitknijpen filmpjes;pimple popping videos;other;720;31;;phrase_fullsearch
+nl;nl;puistjes op schaam lip;pimples on labia;zone;590;12;;phrase_fullsearch
+nl;nl;puistjes tandpasta;pimples toothpaste;other;590;14;;phrase_fullsearch
+nl;nl;puistjes uitknijpen;popping pimples;other;590;14;;phrase_fullsearch
+nl;nl;creme voor puistjes;cream for pimples;other;480;14;;phrase_fullsearch
+nl;nl;hoofdhuid puistjes;scalp pimples;zone;480;14;;phrase_fullsearch
+nl;nl;puistjes rond mond;pimples around mouth;zone;480;20;;phrase_fullsearch
+nl;nl;wat helpt tegen puistjes;what helps against pimples;other;480;14;;phrase_fullsearch
+nl;nl;puistje op lip;pimple on lip;zone;390;17;;phrase_fullsearch
+nl;nl;puistjes nek;pimples neck;zone;390;10;;phrase_fullsearch
+nl;nl;puistjes op wangen;pimples on cheeks;zone;390;12;;phrase_fullsearch
+nl;nl;comedogene ingrediënten;comedogenic ingredients;tool;20;;;phrase_these (kd not requested)
+nl;nl;schimmelacne;fungal acne;tool;50;;;phrase_these (kd not requested)
+nl;nl;huidverzorging routine;skincare routine;routine;50;;;phrase_these (kd not requested)
+nl;nl;skincare routine volgorde;skincare routine order;routine;90;;;phrase_these (kd not requested)
+nl;nl;skincare routine acne;acne skincare routine;routine;10;;;phrase_these (kd not requested)
+nl;nl;niacinamide en retinol;niacinamide and retinol;pair;70;;;phrase_these (kd not requested)
+nl;nl;salicylzuur en retinol;salicylic acid and retinol;pair;30;;;phrase_these (kd not requested)
+nl;nl;benzoylperoxide en retinol;benzoyl peroxide and retinol;pair;0;;;phrase_these (kd not requested)
+nl;nl;acne test;acne test;tool;20;;;phrase_these (kd not requested)
+nl;nl;wat voor acne heb ik;what acne do I have;tool;0;;;phrase_these (kd not requested)
+nl;nl;spironolacton acne;spironolactone acne;timeline;70;;;phrase_these (kd not requested)
+nl;nl;huid purging;skin purging;timeline;0;;;phrase_these (kd not requested)
+nl;nl;hoe lang duurt purging;how long purging lasts;timeline;20;;;phrase_these (kd not requested)
+nl;nl;wei eiwit acne;whey protein acne;trigger;0;;;phrase_these (kd not requested)
+nl;nl;creatine acne;creatine acne;trigger;20;;;phrase_these (kd not requested)
+nl;nl;alcohol acne;alcohol acne;trigger;10;;;phrase_these (kd not requested)
+nl;nl;de pil acne;the pill acne;trigger;20;;;phrase_these (kd not requested)
+nl;nl;stoppen met de pil acne;stopping the pill acne;trigger;0;;;phrase_these (kd not requested)
+nl;nl;mondkapje acne;mask acne;trigger;0;;;phrase_these (kd not requested)
+nl;nl;kussensloop acne;pillowcase acne;trigger;10;;;phrase_these (kd not requested)
+nl;nl;make-up acne;makeup acne;trigger;0;;;phrase_these (kd not requested)
+nl;nl;zonnebrand acne;sunscreen acne;trigger;70;;;phrase_these (kd not requested)
+nl;nl;acne oorzaken;acne causes;trigger;40;;;phrase_these (kd not requested)
+nl;nl;pigmentvlekken na acne;post-acne marks;other;0;;;phrase_these (kd not requested)
+nl;nl;puistjes snel weg;pimples gone fast;other;0;;;phrase_these (kd not requested)
+nl;nl;acne app;acne app;app;0;;;phrase_these (kd not requested)
+nl;nl;huid scan app;skin scan app;app;20;;;phrase_these (kd not requested)
+nl;nl;ai huidanalyse;AI skin analysis;app;20;;;phrase_these (kd not requested)
+nl;nl;acne bij volwassenen;adult acne;type;30;;;phrase_these (kd not requested)
+nl;nl;acne bij mannen;acne in men;type;0;;;phrase_these (kd not requested)
+nl;nl;acne vrouwen;acne women;type;0;;;phrase_these (kd not requested)
+nl;nl;acne voeding;acne diet;trigger;30;;;phrase_these (kd not requested)
