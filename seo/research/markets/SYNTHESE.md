@@ -72,6 +72,8 @@ Ce que ça dit :
 
 ## 3. Le plan
 
+> Mise à jour du 10 déc 2026 au soir : Jérémy a décidé d'ouvrir toutes les langues tout de suite. Les 4 outils sont en ligne dans les 17 langues. Les étapes 2 à 4 ci-dessous ne sont plus des vagues : elles donnent seulement l'ordre de priorité des guides par pays.
+
 Le rythme de publication ne change pas (2 guides par semaine, voir PLAYBOOK). Ce qui change : dans quelles langues chaque page sort, et l'ordre des sujets.
 
 **Étape 1, maintenant : finir le socle anglais, allemand, français**
