@@ -14,6 +14,9 @@ export const OG_LOCALE: Record<Lang, string> = {
   da: 'da_DK', nb: 'nb_NO', fi: 'fi_FI', cs: 'cs_CZ', ro: 'ro_RO', el: 'el_GR', he: 'he_IL', ko: 'ko_KR',
 };
 export const RTL: readonly Lang[] = ['he'];
+/** Drapeau d'une langue (public/assets/flags/<langue>.svg, flag-icons, licence MIT), le même que dans l'app. */
+export const flagImg = (l: Lang, size = 18) =>
+  `<img class="flag" src="/assets/flags/${l}.svg" alt="" width="${size}" height="${Math.round(size * 0.75)}" loading="lazy">`;
 export const OG_IMAGE = SITE + '/assets/og-image.jpg?v=2';
 
 /** Chemin d'une page dans une langue : l'anglais est à la racine, les autres sous /<langue>/. */

@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { parse, type HTMLElement } from 'node-html-parser';
-import { CONTENT_LANGS, LANGS, LANG_NAMES, OG_LOCALE, RTL, SITE, type Lang } from '../consts';
+import { CONTENT_LANGS, LANGS, LANG_NAMES, OG_LOCALE, RTL, SITE, flagImg, type Lang } from '../consts';
 import { legacyDicts } from './i18n';
 import { navItems, navLinksHtml, navMenuHtml } from './nav';
 
@@ -112,15 +112,16 @@ export function renderLegacy(name: string, lang: Lang, extras?: FooterExtras): s
 
   // Sélecteur de langue : une entrée par langue du site, chaque bouton connaît l'URL de la page dans sa langue
   const menu = root.querySelector('#langMenu');
-  if (menu) menu.set_content(LANGS.map((l) => `<button data-lang="${l}" role="menuitem">${LANG_NAMES[l]}</button>`).join(''));
+  if (menu) menu.set_content(LANGS.map((l) => `<button data-lang="${l}" role="menuitem"><span>${flagImg(l)}${LANG_NAMES[l]}</span></button>`).join(''));
   const footLangs = root.querySelector('footer h5[data-i18n="foot.languages"]')?.parentNode.querySelector('ul');
-  if (footLangs) footLangs.set_content(LANGS.map((l) => `<li><button type="button" data-lang="${l}">${LANG_NAMES[l]}</button></li>`).join(''));
+  if (footLangs) footLangs.set_content(LANGS.map((l) => `<li><button type="button" data-lang="${l}">${flagImg(l, 16)}${LANG_NAMES[l]}</button></li>`).join(''));
   for (const b of root.querySelectorAll('[data-lang]')) {
     const l = b.getAttribute('data-lang') as Lang;
     b.setAttribute('data-href', page.langs.includes(l) ? legacyUrl(name, l) : legacyUrl('index', l));
     b.setAttribute('aria-current', l === lang ? 'true' : 'false');
   }
   root.querySelector('#langLabel')?.set_content(lang.toUpperCase());
+  root.querySelector('#langBtn svg')?.replaceWith(flagImg(lang, 20).replace(' loading="lazy"', ''));
 
   // Tête de page
   root.querySelector('html')!.setAttribute('lang', lang);

@@ -655,3 +655,9 @@ footer { border-top: 1px solid var(--fg-10); padding: 40px 0 120px; background: 
 
 /* Coréen : ne pas couper au milieu d'un mot */
 :lang(ko) { word-break: keep-all; overflow-wrap: anywhere; }
+
+/* Drapeaux des langues */
+.flag { display: inline-block; vertical-align: -2px; border-radius: 3px; box-shadow: 0 0 0 1px rgba(0,0,0,.08); object-fit: cover; }
+.lang-menu button > span { display: inline-flex; align-items: center; gap: 10px; }
+.lang-btn .flag { vertical-align: middle; }
+footer [data-lang] .flag { margin-inline-end: 8px; }
