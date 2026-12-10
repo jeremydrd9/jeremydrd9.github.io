@@ -36,6 +36,48 @@
    "status": "todo"
   },
   {
+   "key": "acne-chin-forehead",
+   "topic": "What causes acne on the chin, forehead, cheeks (by zone)",
+   "queries": "what causes acne on chin; what causes acne on forehead; acne types and face zones",
+   "cluster": "condition",
+   "status": "todo",
+   "source": "pushrank"
+  },
+  {
+   "key": "hormonal-acne",
+   "topic": "Hormonal acne: signs, causes and what helps",
+   "queries": "hormonal acne",
+   "cluster": "hormones",
+   "status": "todo",
+   "source": "pushrank"
+  },
+  {
+   "key": "acne-routine-oily-prone",
+   "topic": "Skincare routine for acne-prone skin (step by step, links the routine order tool)",
+   "queries": "skincare routine for acne prone skin; skincare routine for acne; how to build an acne skincare routine",
+   "cluster": "routine",
+   "status": "todo",
+   "source": "pushrank",
+   "note": "base possible : brouillon Pushrank seo/pushrank-drafts/"
+  },
+  {
+   "key": "acne-causes",
+   "topic": "What causes acne: what research shows and what is a myth (pillar page linking every 'does X cause acne' guide)",
+   "queries": "common causes of acne; what causes acne",
+   "cluster": "condition",
+   "status": "todo",
+   "source": "pushrank",
+   "note": "base : seo/pushrank-drafts/ (common causes), tableau de preuves à resourcer"
+  },
+  {
+   "key": "scars-vs-hyperpigmentation",
+   "topic": "Acne scars vs hyperpigmentation (PIH, PIE): how to tell",
+   "queries": "acne scars vs hyperpigmentation",
+   "cluster": "condition",
+   "status": "todo",
+   "source": "pushrank"
+  },
+  {
    "key": "dairy-milk-acne",
    "topic": "Does milk / dairy cause acne",
    "queries": "does milk cause acne; does dairy cause acne",
@@ -188,6 +230,22 @@
    "queries": "how long does purging last on tretinoin",
    "cluster": "treatment",
    "status": "todo"
+  },
+  {
+   "key": "acne-triggers-diary",
+   "topic": "How to find your acne triggers (diary method), hub page after 4+ 'does X cause acne' guides",
+   "queries": "acne triggers; acne triggers and skin care",
+   "cluster": "lifestyle",
+   "status": "todo",
+   "source": "pushrank"
+  },
+  {
+   "key": "acne-scan-explained",
+   "topic": "How an AI acne face scan works and its limits (only features listed in the PLAYBOOK, never 'photo')",
+   "queries": "how acne face scanning works; AI acne scanner app",
+   "cluster": "app",
+   "status": "todo",
+   "source": "pushrank"
   }
  ],
  "later": [

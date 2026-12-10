@@ -1,0 +1,154 @@
+---
+import type { Lang } from '../../consts';
+import AppCard from '../../components/AppCard.astro';
+import { BRANDS, GENERIC, PRODUCTS, logo } from './products';
+import { STRINGS } from './strings';
+import { STRINGS as MIX } from '../mix/strings';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const s = { ...MIX[lang], ...STRINGS[lang] } as Record<string, string>;
+const host = (u: string) => new URL(u).hostname.replace(/^www\./, '');
+/* Données envoyées au navigateur : seulement ce dont l'outil a besoin. */
+/* Un hydratant avec SPF se range comme une crème solaire : matin seulement, en dernier. */
+const data = PRODUCTS.map((p) => ({ k: p.id, b: p.brand, bk: p.brandKey, n: p.name, c: p.spf && p.category === 'moisturizer' ? 'sunscreen' as const : p.category, a: p.actives, t: p.texture, st: p.strength, src: host(p.source), d: p.checked }));
+/* Exemple : une routine courante, prise dans la base si les produits y sont. */
+const pick = (brandKey: string, word: string) => PRODUCTS.find((p) => p.brandKey === brandKey && p.name.toLowerCase().includes(word))?.id;
+const example = [pick('cerave', 'foaming facial'), pick('the-ordinary', 'niacinamide'), pick('differin', 'gel'), pick('panoxyl', 'creamy'), pick('cerave', 'pm'), pick('elta-md', 'clear')].filter(Boolean);
+---
+<section class="tool rt" id="routine" data-strings={JSON.stringify(s)} data-products={JSON.stringify(data)} data-example={example.join(',')}>
+  <div class="tool-box">
+    <p class="rt-h">{s.brands}</p>
+    <div class="rt-brands" role="group" aria-label={s.brands}>
+      <button type="button" class="rt-brand rt-all" data-brand="" aria-pressed="true">{s.all}</button>
+      {BRANDS.map((b) => <button type="button" class="rt-brand" data-brand={b.key} aria-pressed="false" title={b.name}><img src={logo(b.key)} alt={b.name} loading="lazy" height="28"></button>)}
+    </div>
+    <label class="rt-h" for="rt-q">{s.search}</label>
+    <input id="rt-q" class="rt-q" type="search" placeholder={s.ph} autocomplete="off">
+    <ul class="rt-list" aria-live="polite"></ul>
+    <p class="rt-none" hidden>{s.none}</p>
+    <details class="rt-generic">
+      <summary>{s.generic}</summary>
+      <div class="chips">{GENERIC.map((g) => <button type="button" class="chip rt-g" data-g={g.id}><span>{s['g_' + g.id]}</span></button>)}</div>
+    </details>
+    <div class="rt-mine" hidden><p class="rt-h">{s.mine}</p><ul></ul></div>
+    <div class="tool-actions">
+      <button type="button" class="tool-link" data-act="example">{s.example}</button>
+      <button type="button" class="tool-link" data-act="clear" hidden>{s.clear}</button>
+    </div>
+  </div>
+  <p class="tool-hint rt-empty">{s.empty}</p>
+  <div class="tool-out" aria-live="polite" hidden>
+    <div class="rt-cols">
+      <div class="rt-col" data-when="am"><h2><span aria-hidden="true">☀️</span> {s.am}</h2><ol></ol></div>
+      <div class="rt-col" data-when="pm"><h2><span aria-hidden="true">🌙</span> {s.pm}</h2><ol></ol></div>
+    </div>
+    <div class="flags rt-clashes" hidden><h3>{s.clashes}</h3><ul></ul></div>
+    <div class="flags rt-tips" hidden><h3>{s.tips}</h3><ul></ul></div>
+    <AppCard lang={lang} title={s.ctaH} text={s.ctaP} />
+  </div>
+</section>
+
+<script>
+  import { build, type Item } from './order';
+  import { GENERIC } from './products';
+  import type { Id } from '../mix/rules';
+
+  type P = { k: string; b: string; bk: string; n: string; c: Item['category']; a: Id[]; t?: string; st?: Record<string, string>; src: string; d: string };
+  const root = document.getElementById('routine')!;
+  const S: Record<string, string> = JSON.parse(root.dataset.strings!);
+  const DATA: P[] = JSON.parse(root.dataset.products!);
+  const $ = <T extends HTMLElement>(q: string) => root.querySelector<T>(q)!;
+  const el = (tag: string, cls = '', text?: string) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+  const img = (bk: string, name: string) => { const i = document.createElement('img'); i.src = `/assets/brands/${bk}.png`; i.alt = name; i.loading = 'lazy'; i.height = 22; return i; };
+  const fill = (t: string, v: Record<string, string>) => t.replace(/\{(\w)\}/g, (_, x) => v[x] ?? '');
+  const chosen: string[] = [];
+  let brand = '', sent = '';
+
+  const product = (k: string) => DATA.find((p) => p.k === k);
+  const label = (k: string) => { const p = product(k); return p ? `${p.b} ${p.n}` : S['g_' + k]; };
+  const item = (k: string): Item => {
+    const p = product(k); if (p) return { key: k, category: p.c, actives: p.a, texture: p.t };
+    const g = GENERIC.find((x) => x.id === k)!; return { key: k, category: g.category, actives: g.actives };
+  };
+
+  function list() {
+    const q = $<HTMLInputElement>('.rt-q').value.trim().toLowerCase();
+    const words = q.split(/\s+/).filter(Boolean);
+    const rows = DATA.filter((p) => (!brand || p.bk === brand) && words.every((w) => `${p.b} ${p.n} ${S['cat_' + p.c]} ${p.a.map((a) => S['a_' + a]).join(' ')}`.toLowerCase().includes(w)));
+    const shown = brand || q ? rows : rows.slice(0, 8);
+    $('.rt-list').replaceChildren(...shown.map((p) => {
+      const li = el('li', 'rt-p'), main = el('div', 'rt-p-main');
+      main.append(el('strong', '', p.n), el('span', 'rt-p-cat', S['cat_' + p.c] + (p.a.length ? ' · ' + p.a.filter((a) => a !== 'moisturizer').map((a) => S['a_' + a] + (p.st?.[a] ? ' ' + p.st[a] : '')).join(', ') : '')));
+      const btn = el('button', 'rt-add', chosen.includes(p.k) ? S.added : S.add) as HTMLButtonElement;
+      btn.type = 'button'; btn.disabled = chosen.includes(p.k);
+      btn.addEventListener('click', () => add(p.k));
+      li.append(img(p.bk, p.b), main, btn);
+      return li;
+    }));
+    $('.rt-none').hidden = shown.length > 0;
+  }
+  function add(k: string) { if (!chosen.includes(k)) chosen.push(k); render(); }
+  function remove(k: string) { chosen.splice(chosen.indexOf(k), 1); render(); }
+
+  function step(k: string, n: number, note?: string, alt?: string) {
+    const li = el('li', 'rt-step'), p = product(k), body = el('div', 'rt-step-main');
+    li.append(el('span', 'rt-n', String(n)));
+    body.append(el('span', 'rt-step-cat', S['cat_' + item(k).category]));
+    body.append(el('strong', '', p ? p.n : S['g_' + k]));
+    if (alt) body.append(el('span', 'rt-alt', fill(S.alt, { x: label(alt) })));
+    if (note) body.append(el('span', 'ing-note', S[note]));
+    if (p) li.append(img(p.bk, p.b));
+    li.append(body);
+    return li;
+  }
+
+  function render() {
+    list();
+    const mine = $('.rt-mine');
+    mine.hidden = !chosen.length;
+    mine.querySelector('ul')!.replaceChildren(...chosen.map((k) => {
+      const p = product(k), li = el('li', 'rt-chip');
+      if (p) li.append(img(p.bk, p.b));
+      li.append(el('span', '', p ? p.n : S['g_' + k]));
+      const x = el('button', 'rt-x', '×'); x.setAttribute('aria-label', S.remove + ' ' + label(k));
+      x.addEventListener('click', () => remove(k)); li.append(x);
+      return li;
+    }));
+    for (const b of root.querySelectorAll<HTMLButtonElement>('.rt-g')) b.setAttribute('aria-pressed', String(chosen.includes(b.dataset.g!)));
+    $('[data-act="clear"]').hidden = !chosen.length;
+    const out = $('.tool-out');
+    $('.rt-empty').hidden = chosen.length >= 2;
+    if (chosen.length < 2) { out.hidden = true; return; }
+    const plan = build(chosen.map(item));
+    for (const w of ['am', 'pm'] as const) {
+      const col = root.querySelector<HTMLElement>(`.rt-col[data-when="${w}"]`)!;
+      col.querySelector('ol')!.replaceChildren(...plan[w].map((x, i) => step(x.item.key, i + 1, x.note, x.alt)));
+      col.hidden = !plan[w].length;
+    }
+    const cl = $('.rt-clashes');
+    cl.hidden = !plan.clashes.length;
+    cl.querySelector('ul')!.replaceChildren(...plan.clashes.map((c) => {
+      const li = el('li', 'ing'), m = el('div', 'ing-main');
+      m.append(el('strong', '', `${label(c.a.key)} + ${label(c.b.key)}`), el('span', 'ing-note', S['p_' + c.rule.id] ?? ''), el('span', 'ing-proof', S['e_' + c.rule.proof] ?? ''));
+      li.append(m, el('span', 'rate ' + (c.rule.level === 'split' ? 'rate-mid' : 'rate-low'), S[c.when === 'am' ? 'clash_am' : 'clash_pm']));
+      return li;
+    }));
+    const tp = $('.rt-tips');
+    tp.hidden = !plan.tips.length;
+    tp.querySelector('ul')!.replaceChildren(...plan.tips.map((t) => { const li = el('li', 'ing'); li.append(el('span', 'ing-note', S[t])); return li; }));
+    out.hidden = false;
+    const key = chosen.join(',');
+    if (key !== sent) { sent = key; (window as any).posthog?.capture?.('tool_used', { tool: 'routine', products: chosen.length, branded: chosen.filter((k) => product(k)).length, clashes: plan.clashes.length }); }
+  }
+
+  for (const b of root.querySelectorAll<HTMLButtonElement>('.rt-brand')) b.addEventListener('click', () => {
+    brand = b.dataset.brand!;
+    for (const x of root.querySelectorAll('.rt-brand')) x.setAttribute('aria-pressed', String(x === b));
+    list();
+  });
+  $('.rt-q').addEventListener('input', list);
+  for (const b of root.querySelectorAll<HTMLButtonElement>('.rt-g')) b.addEventListener('click', () => chosen.includes(b.dataset.g!) ? remove(b.dataset.g!) : add(b.dataset.g!));
+  $('[data-act="example"]').addEventListener('click', () => { chosen.splice(0, chosen.length, ...root.dataset.example!.split(',').filter(Boolean)); render(); $('.tool-out').scrollIntoView({ behavior: 'smooth', block: 'nearest' }); });
+  $('[data-act="clear"]').addEventListener('click', () => { chosen.length = 0; render(); });
+  render();
+</script>

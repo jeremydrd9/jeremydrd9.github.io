@@ -1,0 +1,439 @@
+{
+  "products": [
+    {
+      "id": "cerave-foaming-facial-cleanser",
+      "brand": "CeraVe",
+      "brandKey": "cerave",
+      "name": "Foaming Facial Cleanser",
+      "market": "US",
+      "category": "cleanser",
+      "actives": [
+        "niacinamide",
+        "ha"
+      ],
+      "strength": {},
+      "spf": null,
+      "texture": "gel",
+      "inci": "AQUA / WATER / EAU, COCAMIDOPROPYL HYDROXYSULTAINE, GLYCERIN, SODIUM LAUROYL SARCOSINATE, PEG-150 PENTAERYTHRITYL TETRASTEARATE, NIACINAMIDE, PEG-6 CAPRYLIC/CAPRIC GLYCERIDES, SODIUM METHYL COCOYL TAURATE, PROPYLENE GLYCOL, CERAMIDE NP, CERAMIDE AP, CERAMIDE EOP, CARBOMER, METHYLPARABEN, SODIUM CHLORIDE, SODIUM LAUROYL LACTYLATE, CHOLESTEROL, DISODIUM EDTA, PROPYLPARABEN, CITRIC ACID, TETRASODIUM EDTA, HYDROLYZED HYALURONIC ACID, PHYTOSPHINGOSINE, XANTHAN GUM.",
+      "source": "https://www.cerave.com/skincare/cleansers/foaming-facial-cleanser",
+      "sourceType": "brand",
+      "checked": "2026-12-10"
+    },
+    {
+      "id": "cerave-hydrating-facial-cleanser",
+      "brand": "CeraVe",
+      "brandKey": "cerave",
+      "name": "Hydrating Facial Cleanser",
+      "market": "US",
+      "category": "cleanser",
+      "actives": [
+        "ha"
+      ],
+      "strength": {},
+      "spf": null,
+      "texture": "cream",
+      "inci": "Aqua / Water / Eau, Glycerin, Cetearyl Alcohol, Peg-40 Stearate, Stearyl Alcohol, Potassium Phosphate, Ceramide NP, Ceramide AP, Ceramide EOP, Carbomer, Glyceryl Stearate, Behentrimonium Methosulfate, Sodium Lauroyl Lactylate, Sodium Hyaluronate, Cholesterol, Phenoxyethanol, Disodium EDTA, Dipotassium Phosphate, Tocopherol, Phytosphingosine, Xanthan Gum, Cetyl Alcohol, Polysorbate 20, Ethylhexylglycerin",
+      "source": "https://www.cerave.com/skincare/cleansers/hydrating-facial-cleanser",
+      "sourceType": "brand",
+      "checked": "2026-12-10"
+    },
+    {
+      "id": "cerave-acne-foaming-cream-cleanser",
+      "brand": "CeraVe",
+      "brandKey": "cerave",
+      "name": "Acne Foaming Cream Cleanser",
+      "market": "US",
+      "category": "cleanser",
+      "actives": [
+        "bpo",
+        "niacinamide",
+        "ha"
+      ],
+      "strength": {
+        "bpo": "4%"
+      },
+      "spf": null,
+      "texture": "cream",
+      "inci": "Active Ingredient : Benzoyl Peroxide 4% Inactive Ingredients : Water, Glycerin, Propylene Glycol, Cocamidopropyl Hydroxysultaine, Sodium C14-16 Olefin Sulfonate, Xanthan Gum, Potassium Hydroxide, Ceramide NP, Ceramide AP, Ceramide EOP, Carbomer, Niacinamide, Glycolic Acid, Sodium Chloride, Sodium Citrate, Sodium Hyaluronate, Sodium Lauroyl Lactylate, Sodium Hydroxide, Cholesterol, Phenoxyethanol, Propanediol, Citric Acid, Tetrasodium EDTA, Diethylhexyl Sodium Sulfosuccinate, Phytosphingosine, Ethylhexylglycerin, Benzoic Acid",
+      "source": "https://www.cerave.com/skincare/cleansers/acne-benzoyl-peroxide-cleanser",
+      "sourceType": "brand",
+      "checked": "2026-12-10"
+    },
+    {
+      "id": "cerave-renewing-sa-cleanser",
+      "brand": "CeraVe",
+      "brandKey": "cerave",
+      "name": "Renewing SA Cleanser",
+      "market": "US",
+      "category": "cleanser",
+      "actives": [
+        "salicylic",
+        "niacinamide",
+        "ha"
+      ],
+      "strength": {},
+      "spf": null,
+      "texture": "gel",
+      "inci": "Aqua/Water/Eau, Cocamidopropyl Hydroxysultaine, Glycerin, Sodium Lauroyl Sarcosinate, Niacinamide, Gluconolactone, Peg-150 Pentaerythrityl Tetrastearate, Sodium Methyl Cocoyl Taurate, Zea Mays Oil/Corn Oil, Ceramide NP, Ceramide AP, Ceramide EOP, Carbomer, Calcium Gluconate, Sodium Chloride, Salicylic Acid, Sodium Benzoate, Sodium Lauroyl Lactylate, Cholecalciferol, Cholesterol, Phenoxyethanol, Disodium Edta, Tetrasodium Edta, Hydrolyzed Hyaluronic Acid, Phytosphingosine, Xanthan Gum, Ethylhexylglycerin",
+      "source": "https://www.cerave.com/skincare/cleansers/renewing-sa-cleanser",
+      "sourceType": "brand",
+      "checked": "2026-12-10",
+      "textureInferred": true
+    },
+    {
+      "id": "cerave-pm-facial-moisturizing-lotion",
+      "brand": "CeraVe",
+      "brandKey": "cerave",
+      "name": "PM Facial Moisturizing Lotion",
+      "market": "US",
+      "category": "moisturizer",
+      "actives": [
+        "niacinamide",
+        "ha",
+        "moisturizer"
+      ],
+      "strength": {},
+      "spf": null,
+      "texture": "lotion",
+      "inci": "AQUA / WATER / EAU, GLYCERIN, CAPRYLIC/CAPRIC TRIGLYCERIDE, NIACINAMIDE, CETEARYL ALCOHOL, POTASSIUM PHOSPHATE, CERAMIDE NP, CERAMIDE AP, CERAMIDE EOP, CARBOMER, DIMETHICONE , CETEARETH-20, BEHENTRIMONIUM METHOSULFATE, SODIUM LAUROYL LACTYLATE, SODIUM HYALURONATE, CHOLESTEROL, PHENOXYETHANOL, DISODIUM EDTA, DIPOTASSIUM PHOSPHATE, CAPRYLYL GLYCOL, PHYTOSPHINGOSINE, XANTHAN GUM, POLYGLYCERYL-3 DIISOSTEARATE, ETHYLHEXYLGLYCERIN",
+      "source": "https://www.cerave.com/skincare/moisturizers/pm-facial-moisturizing-lotion",
+      "sourceType": "brand",
+      "checked": "2026-12-10"
+    },
+    {
+      "id": "cerave-am-facial-moisturizing-lotion-spf-30",
+      "brand": "CeraVe",
+      "brandKey": "cerave",
+      "name": "AM Facial Moisturizing Lotion SPF 30",
+      "market": "US",
+      "category": "moisturizer",
+      "actives": [
+        "niacinamide",
+        "ha",
+        "moisturizer"
+      ],
+      "strength": {},
+      "spf": 30,
+      "texture": "lotion",
+      "inci": "ACTIVE INGREDIENTS : HOMOSALATE (10%), OCTINOXATE (5%), OCTOCRYLENE (2%), ZINC OXIDE (8%) INACTIVE INGREDIENTS : WATER, NIACINAMIDE , CETEARYL ALCOHOL, GLYCERIN, PROPANEDIOL, DIMETHICONE , BEHENTRIMONIUM METHOSULFATE, BHT, CERAMIDE NP, CERAMIDE AP, CERAMIDE EOP, CARBOMER, TRIETHOXYCAPRYLYLSILANE, TRIETHYL CITRATE, SODIUM LAUROYL LACTYLATE, SODIUM HYALURONATE, CHOLESTEROL, ALUMINUM STARCH OCTENYLSUCCINATE, PHENOXYETHANOL, HYDROXYETHYLCELLULOSE, HYDROXYACETOPHENONE, CAPRYLYL GLYCOL, TRISODIUM ETHYLENEDIAMINE DISUCCINATE, PHYTOSPHINGOSINE, XANTHAN GUM, BENZOIC ACID",
+      "source": "https://www.cerave.com/skincare/moisturizers/am-facial-moisturizing-lotion-with-sunscreen",
+      "sourceType": "brand",
+      "checked": "2026-12-10"
+    },
+    {
+      "id": "cerave-resurfacing-retinol-serum",
+      "brand": "CeraVe",
+      "brandKey": "cerave",
+      "name": "Resurfacing Retinol Serum",
+      "market": "US",
+      "category": "serum",
+      "actives": [
+        "retinol",
+        "niacinamide",
+        "ha"
+      ],
+      "strength": {},
+      "spf": null,
+      "texture": "serum",
+      "inci": "AQUA/WATER/EAU, PROPANEDIOL, DIMETHICONE , CETEARYL ETHYLHEXANOATE, NIACINAMIDE, AMMONIUM POLYACRYLOYLDIMETHYL TAURATE, DIPOTASSIUM GLYCYRRHIZATE, HYDROGENATED LECITHIN, POTASSIUM PHOSPHATE, CERAMIDE NP, CERAMIDE AP, CERAMIDE EOP, CARBOMER, CETEARYL ALCOHOL, BEHENTRIMONIUM METHOSULFATE, DIMETHICONOL, LECITHIN, SODIUM CITRATE, RETINOL, SODIUM HYALURONATE, SODIUM LAUROYL LACTYLATE, CHOLESTEROL, PHENOXYETHANOL, ALCOHOL, ISOPROPYL MYRISTATE, CAPRYLYL GLYCOL, CITRIC ACID, TRISODIUM ETHYLENEDIAMINE DISUCCINATE, PENTYLENE GLYCOL, PHYTOSPHINGOSINE, XANTHAN GUM, POLYSORBATE 20, ETHYLHEXYLGLYCERIN",
+      "source": "https://www.cerave.com/skincare/facial-serums/resurfacing-retinol-serum",
+      "sourceType": "brand",
+      "checked": "2026-12-10"
+    },
+    {
+      "id": "la-roche-posay-effaclar-medicated-gel-cleanser",
+      "brand": "La Roche-Posay",
+      "brandKey": "la-roche-posay",
+      "name": "Effaclar Medicated Acne Face Wash",
+      "market": "US",
+      "category": "cleanser",
+      "actives": [
+        "salicylic"
+      ],
+      "strength": {
+        "salicylic": "2%"
+      },
+      "spf": null,
+      "texture": "gel",
+      "inci": "ACTIVE INGREDIENTS: 2% SALICYLIC ACID. INACTIVE INGREDIENTS: WATER • SODIUM LAURETH SULFATE • DECYL GLUCOSIDE • GLYCERIN • SODIUM CHLORIDE • COCO-BETAINE • PEG-150 PENTAERYTHRITYL TETRASTEARATE • HEXYLENE GLYCOL • SODIUM HYDROXIDE • PEG-6 CAPRYLIC/CAPRIC GLYCERIDES • ZINC GLUCONATE • TETRASODIUM EDTA • POLYQUATERNIUM-47 • MENTHOL • CAPRYLOYL SALICYLIC ACID • CITRIC ACID.",
+      "source": "https://www.laroche-posay.us/our-products/face/acne-products/effaclar-medicated-acne-face-wash-3606000640757.html",
+      "sourceType": "brand",
+      "checked": "2026-12-10"
+    },
+    {
+      "id": "la-roche-posay-effaclar-adapalene-gel",
+      "brand": "La Roche-Posay",
+      "brandKey": "la-roche-posay",
+      "name": "Effaclar Adapalene Gel 0.1% Topical Retinoid For Acne",
+      "market": "US",
+      "category": "treatment",
+      "actives": [
+        "adapalene"
+      ],
+      "strength": {
+        "adapalene": "0.1%"
+      },
+      "spf": null,
+      "texture": "gel",
+      "inci": "ACTIVE INGREDIENTS: ADAPALENE USP 0.1% (RETINOID) (ACNE TREATMENT). INACTIVE INGREDIENTS: CARBOMER HOMOPOLYMER • EDETATE DISODIUM • METHYLPARABEN • POLOXAMER 182 • PROPYLENE GYLCOL • PURIFIED WATER • SODIUM HYDROXIDE",
+      "source": "https://www.laroche-posay.us/our-products/face/acne-products/effaclar-adapalene-gel-0.1%25-topical-retinoid-for-acne-3606000527553.html",
+      "sourceType": "brand",
+      "checked": "2026-12-10"
+    },
+    {
+      "id": "la-roche-posay-toleriane-double-repair-face-moisturizer",
+      "brand": "La Roche-Posay",
+      "brandKey": "la-roche-posay",
+      "name": "Toleriane Double Repair Face Moisturizer",
+      "market": "US",
+      "category": "moisturizer",
+      "actives": [
+        "niacinamide",
+        "moisturizer"
+      ],
+      "strength": {},
+      "spf": null,
+      "texture": "cream",
+      "inci": "AQUA / WATER / EAU • GLYCERIN • SQUALANE • DIMETHICONE • ZEA MAYS STARCH / CORN STARCH • NIACINAMIDE • AMMONIUM POLYACRYLOYLDIMETHYL TAURATE • MYRISTYL MYRISTATE • STEARIC ACID • CERAMIDE NP • POTASSIUM CETYL PHOSPHATE • GLYCERYL STEARATE SE • SODIUM HYDROXIDE • MYRISTIC ACID • PALMITIC ACID • CAPRYLOYL GLYCINE • CAPRYLYL GLYCOL • XANTHAN GUM.",
+      "source": "https://www.laroche-posay.us/our-products/face/face-moisturizer/toleriane-double-repair-face-moisturizer-tolerianedoublerepair.html",
+      "sourceType": "brand",
+      "checked": "2026-12-10"
+    },
+    {
+      "id": "la-roche-posay-anthelios-clear-skin-spf-60",
+      "brand": "La Roche-Posay",
+      "brandKey": "la-roche-posay",
+      "name": "Anthelios Clear Skin Oil Free Sunscreen SPF 60",
+      "market": "US",
+      "category": "sunscreen",
+      "actives": [],
+      "strength": {},
+      "spf": 60,
+      "texture": "lotion",
+      "inci": "ACTIVE INGREDIENTS: AVOBENZONE 3% • HOMOSALATE 15% • OCTISALATE 5% • OCTOCRYLENE 7%. INACTIVE INGREDIENTS: WATER • SILICA • DICAPRYLYL CARBONATE • STYRENE/ACRYLATES COPOLYMER • BUTYLOCTYL SALICYLATE • METHYL METHACRYLATE CROSSPOLYMER • NYLON-12 • PEG-100 STEARATE • GLYCERYL STEARATE • PERLITE • BEESWAX • AMMONIUM POLYACRYLOYLDIMETHYL TAURATE • PHENOXYETHANOL • PEG-8 LAURATE • BEHENYL ALCOHOL • SODIUM STEAROYL GLUTAMATE • CHLORPHENESIN • P-ANISIC ACID • XANTHAN GUM • TOCOPHEROL • DISODIUM EDTA • ARACHIDYL ALCOHOL • DIETHYLHEXYL SYRINGYLIDENEMALONATE • PROPYLENE GLYCOL • CASSIA ALATA LEAF EXTRACT • MALTODEXTRIN • STEARYL ALCOHOL • T-BUTYL ALCOHOL • CAPRYLIC/CAPRIC TRIGLYCERIDE",
+      "source": "https://www.laroche-posay.us/our-products/sun/face-sunscreen/anthelios-clear-skin-oil-free-sunscreen-spf-60-antheliosclearskin.html",
+      "sourceType": "brand",
+      "checked": "2026-12-10",
+      "textureInferred": true
+    },
+    {
+      "id": "la-roche-posay-effaclar-gel-moussant-purifiant",
+      "brand": "La Roche-Posay",
+      "brandKey": "la-roche-posay",
+      "name": "Effaclar Gel Moussant Purifiant",
+      "market": "EU",
+      "category": "cleanser",
+      "actives": [],
+      "strength": {},
+      "spf": null,
+      "texture": "gel",
+      "inci": "AQUA / WATER,SODIUM LAURETH SULFATE,PEG-8,COCO-BETAINE,HEXYLENE GLYCOL,SODIUM CHLORIDE,PEG-120 METHYL GLUCOSE DIOLEATE,ZINC PCA,SODIUM HYDROXIDE,CAPRYLYL GLYCOL,CITRIC ACID,SODIUM BENZOATE,PHENOXYETHANOL,PARFUM / FRAGRANCE",
+      "source": "https://www.laroche-posay.be/fr-be/effaclar/effaclar-gel-moussant-purifiant",
+      "sourceType": "brand",
+      "checked": "2026-12-10"
+    },
+    {
+      "id": "neutrogena-oil-free-acne-wash",
+      "brand": "Neutrogena",
+      "brandKey": "neutrogena",
+      "name": "Oil-Free Acne Wash with Salicylic Acid",
+      "market": "US",
+      "category": "cleanser",
+      "actives": [
+        "salicylic"
+      ],
+      "strength": {
+        "salicylic": "2%"
+      },
+      "spf": null,
+      "texture": "gel",
+      "inci": "Active Ingredient : Salicylic Acid (2%). Purpose : Acne Treatment. Inactive Ingredient : Water, Sodium C14-16 Olefin Sulfonate, Cocamidopropyl Betaine, Sodium Chloride, Peg-80 Sorbitan Laurate, Citric Acid, Disodium Edta, C12-15 Alkyl Lactate, Benzalkonium Chloride, Fragrance, Cocamidopropyl Pg-Dimonium Chloride Phosphate, Glycerin, Aloe Barbadensis Leaf Extract, Chamomilla Recutita (Matricaria) Flower Extract, Propylene Glycol, Sodium Hydroxide, Yellow 5, Red 40",
+      "source": "https://www.neutrogena.com/products/skincare/neutrogena-oil-free-acne-wash/6818662",
+      "sourceType": "brand",
+      "checked": "2026-12-10",
+      "textureInferred": true
+    },
+    {
+      "id": "neutrogena-hydro-boost-water-gel",
+      "brand": "Neutrogena",
+      "brandKey": "neutrogena",
+      "name": "Hydro Boost Hyaluronic Acid Water Gel with Signature Fragrance",
+      "market": "US",
+      "category": "moisturizer",
+      "actives": [
+        "ha",
+        "moisturizer"
+      ],
+      "strength": {},
+      "spf": null,
+      "texture": "gel",
+      "inci": "Water, Dimethicone, Glycerin, Dimethicone/Vinyl Dimethicone Crosspolymer, Phenoxyethanol, Polyacrylamide, Cetearyl Olivate, Sorbitan Olivate, Dimethiconol, C13-14 Isoparaffin, Dimethicone Crosspolymer, Chlorphenesin, Carbomer, Laureth-7, Sodium Hyaluronate, Ethylhexylglycerin, Fragrance, C12-14 Pareth-12, Sodium Hydroxide, Blue 1",
+      "source": "https://www.neutrogena.com/products/skincare/neutrogena-hydro-boost-water-gel-with-hyaluronic-acid/6811047",
+      "sourceType": "brand",
+      "checked": "2026-12-10"
+    },
+    {
+      "id": "cetaphil-gentle-skin-cleanser",
+      "brand": "Cetaphil",
+      "brandKey": "cetaphil",
+      "name": "Cetaphil Gentle Skin Cleanser",
+      "market": "US",
+      "category": "cleanser",
+      "actives": [
+        "niacinamide"
+      ],
+      "strength": {},
+      "spf": null,
+      "texture": "cream",
+      "inci": "Water, Glycerin, Cetearyl Alcohol, Panthenol, Niacinamide, Pantolactone, Xanthan Gum, Sodium Cocoyl Isethionate, Sodium Benzoate, Citric Acid",
+      "source": "https://www.cetaphil.com/us/products/product-categories/all-cleansers/cetaphil-gentle-skin-cleanser/302990110227.html",
+      "sourceType": "brand",
+      "checked": "2026-12-10"
+    },
+    {
+      "id": "differin-adapalene-gel-0-1",
+      "brand": "Differin",
+      "brandKey": "differin",
+      "name": "Adapalene Gel Retinoid",
+      "market": "US",
+      "category": "treatment",
+      "actives": [
+        "adapalene"
+      ],
+      "strength": {
+        "adapalene": "0.1%"
+      },
+      "spf": null,
+      "texture": "gel",
+      "inci": "Active ingredient: Adapalene 0.1% (retinoid). Inactive Ingredients carbomer 940, edetate disodium, methylparaben, poloxamer 182, propylene glycol, purified water and sodium hydroxide. May contain hydrochloric acid to adjust pH.",
+      "source": "https://differin.com/shop/differin-gel/3029949.html",
+      "sourceType": "brand",
+      "checked": "2026-12-10",
+      "inciSource": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0739d631-171b-42a8-bd55-0022b8df2d8a",
+      "inciSourceType": "label"
+    },
+    {
+      "id": "differin-daily-deep-cleanser-bpo-5",
+      "brand": "Differin",
+      "brandKey": "differin",
+      "name": "5% Benzoyl Peroxide Daily Deep Cleanser",
+      "market": "US",
+      "category": "cleanser",
+      "actives": [
+        "bpo"
+      ],
+      "strength": {
+        "bpo": "5%"
+      },
+      "spf": null,
+      "texture": "cream",
+      "inci": "Active Ingredients Benzoyl Peroxide 5%. Inactive Ingredients Carbomer, Glycerin, Lauryl Methacrylate/Glycol Dimethacrylate Crosspolymer, Sodium C14-16 Olefin Sulfonate, Sodium Hydroxide, Water",
+      "source": "https://differin.com/shop/differin-daily-cleanser/302994606009.html",
+      "sourceType": "brand",
+      "checked": "2026-12-10",
+      "textureInferred": true,
+      "inciSource": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=192b231b-51f1-457c-9a82-ef75671c0d34",
+      "inciSourceType": "label"
+    },
+    {
+      "id": "panoxyl-acne-foaming-wash-bpo-10",
+      "brand": "PanOxyl",
+      "brandKey": "panoxyl",
+      "name": "PanOxyl Acne Foaming Wash",
+      "market": "US",
+      "category": "cleanser",
+      "actives": [
+        "bpo"
+      ],
+      "strength": {
+        "bpo": "10%"
+      },
+      "spf": null,
+      "texture": "foam",
+      "inci": "Active Ingredient Benzoyl Peroxide – 10% Inactive Ingredients Carbomer homopolymer type C, carbomer interpolymer type A, decyl glucoside, dimethicone, dioctyl sodium sulfosuccinate, glycerin, palmitic acid, polyacrylate crosspolymer-6, polyoxyl 40 stearate, propanediol, purified water, silica, sodium chloride, sodium citrate, sodium hydroxide, sodium laurylglucosides hydroxypropylsulfonate, sorbitan stearate, stearic acid, t-butyl alcohol, xanthan gum",
+      "source": "https://panoxyl.com/acne-products/acne-foaming-wash-benzoyl-peroxide/",
+      "sourceType": "brand",
+      "checked": "2026-12-10"
+    },
+    {
+      "id": "panoxyl-acne-creamy-wash-bpo-4",
+      "brand": "PanOxyl",
+      "brandKey": "panoxyl",
+      "name": "PanOxyl Acne Creamy Wash",
+      "market": "US",
+      "category": "cleanser",
+      "actives": [
+        "bpo"
+      ],
+      "strength": {
+        "bpo": "4%"
+      },
+      "spf": null,
+      "texture": "cream",
+      "inci": "Active Ingredient Benzoyl Peroxide – 4% Inactive Ingredients Carbomer homopolymer type C, carbomer interpolymer type A, decyl glucoside, dimethicone, dioctyl sodium sulfosuccinate, glycerin, palmitic acid, polyacrylate crosspolymer-6, polyoxyl 40 stearate, propanediol, purified water, silica, sodium chloride, sodium citrate, sodium hydroxide, sodium laurylglucosides hydroxypropylsulfonate, sorbitan stearate, sorbitol, stearic acid, t-butyl alcohol, xanthan gum",
+      "source": "https://panoxyl.com/acne-products/acne-creamy-wash/",
+      "sourceType": "brand",
+      "checked": "2026-12-10"
+    },
+    {
+      "id": "elta-md-uv-clear-spf-46",
+      "brand": "EltaMD",
+      "brandKey": "elta-md",
+      "name": "UV Clear Broad Spectrum SPF 46",
+      "market": "US",
+      "category": "sunscreen",
+      "actives": [
+        "niacinamide",
+        "ha"
+      ],
+      "strength": {},
+      "spf": 46,
+      "texture": "lotion",
+      "inci": "Active Ingredient(s) & Concentration: Octinoxate 7.5%,Zinc Oxide 9.0% Inactive Ingredients: Water, Cyclopentasiloxane, Niacinamide, Octyldodecyl Neopentanoate, Hydroxyethyl Acrylate/Sodium Acryloyldimethyl Taurate Copolymer, Butylene Glycol, Phenoxyethanol, Polyisobutene, Triethoxycaprylylsilane, Tocopheryl Acetate, PEG-7 Trimethylolpropane Coconut Ether, Oleth-3 Phosphate, Iodopropynyl Butylcarbamate, Lactic Acid, Sodium Hyaluronate, Phosphoric Acid.",
+      "source": "https://eltamd.com/products/uv-clear-broad-spectrum-spf-46",
+      "sourceType": "brand",
+      "checked": "2026-12-10",
+      "textureInferred": true
+    },
+    {
+      "id": "bioderma-sebium-gel-moussant",
+      "brand": "Bioderma",
+      "brandKey": "bioderma",
+      "name": "Sébium Gel moussant",
+      "market": "EU",
+      "category": "cleanser",
+      "actives": [],
+      "strength": {},
+      "spf": null,
+      "texture": "gel",
+      "inci": "AQUA/WATER/EAU - SODIUM COCOAMPHOACETATE - SODIUM LAURETH SULFATE - METHYLPROPANEDIOL - DISODIUM EDTA - LACTIC ACID - ZINC SULFATE - SODIUM CHLORIDE - COPPER SULFATE - FRAGRANCE (PARFUM) - POTASSIUM SORBATE - XYLITOL - FRUCTOOLIGOSACCHARIDES - MANNITOL - RHAMNOSE - PROPYLENE GLYCOL - SODIUM HYDROXIDE - GINKGO BILOBA LEAF EXTRACT",
+      "source": "https://www.bioderma.fr/p/sebium-gel-moussant",
+      "sourceType": "brand",
+      "checked": "2026-12-10"
+    },
+    {
+      "id": "avene-cleanance-gel-nettoyant",
+      "brand": "Avène",
+      "brandKey": "avene",
+      "name": "Cleanance Gel nettoyant",
+      "market": "EU",
+      "category": "cleanser",
+      "actives": [],
+      "strength": {},
+      "spf": null,
+      "texture": "gel",
+      "inci": "AVENE THERMAL SPRING WATER (AVENE AQUA). WATER (AQUA). ZINC COCETH SULFATE. LAURYL BETAINE. DECYL GLUCOSIDE. CETEARETH-60 MYRISTYL GLYCOL. PEG-7 GLYCERYL COCOATE. POLYSORBATE 20. CITRIC ACID. FRAGRANCE (PARFUM). GREEN 5 (CI 61570). ISOPROPYL ALCOHOL. PEG-40 HYDROGENATED CASTOR OIL. PEG-6. PPG-26-BUTETH-26. SILYBUM MARIANUM FRUIT EXTRACT. SODIUM BENZOATE. SODIUM CHLORIDE. SODIUM HYDROXIDE. TRISODIUM ETHYLENEDIAMINE DISUCCINATE. YELLOW 5 (CI 19140). ZINC GLUCONATE",
+      "source": "https://www.eau-thermale-avene.fr/p/cleanance-gel-nettoyant-3282770139204-14c39aab",
+      "sourceType": "brand",
+      "checked": "2026-12-10"
+    }
+  ],
+  "skipped": [
+    {
+      "product": "La Roche-Posay Effaclar Duo Dual Action Acne Spot Treatment (US, benzoyl peroxide)",
+      "reason": "Discontinued in the US: laroche-posay.us redirects the product to /discontinued-products/ (page still lists 5.5% benzoyl peroxide). Not added as a recommendable product.",
+      "source": "https://www.laroche-posay.us/discontinued-products/effaclar-duo-acne-spot-treatment-effaclarduoacnespottreatment.html",
+      "checked": "2026-12-10"
+    }
+  ]
+}

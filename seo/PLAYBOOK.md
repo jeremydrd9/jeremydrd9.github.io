@@ -13,6 +13,8 @@ Jérémy a demandé que tout tourne sans lui (9 déc 2026) : tu publies sans att
 4. **Citations.** Paraphrase les sources. Pas de copie de phrases entières.
 5. **Le contrôle doit passer.** `npm run build` lance `scripts/check-content.mjs` puis la construction. Si ça échoue, corrige. Ne contourne jamais le contrôle et n'ajoute un domaine à la liste des sources autorisées que s'il s'agit d'un organisme officiel ou d'une revue scientifique.
 6. **Rien d'autre que le site.** Ne touche pas à l'app, à Pushrank, à la Search Console, aux réglages GitHub. Ne publie rien ailleurs.
+6 bis. **Signature : « l'équipe AcneTrack »** (décision de Jérémy du 10 déc 2026). Jamais de nom de personne, jamais de faux expert ni de faux relecteur.
+6 ter. **Brouillons Pushrank.** `seo/pushrank-drafts/` contient des brouillons IA exportés de Pushrank et leur revue (`REVIEW.md`). Tu peux en reprendre la structure et les angles quand un sujet de la file y correspond, jamais les affirmations sans les sourcer toi-même.
 7. **En cas de doute sérieux** (source contradictoire, sujet sensible comme grossesse, médicament sur ordonnance, mineurs), écris le guide en `draft: true`, note pourquoi dans `seo/LOG.md`, et passe au sujet suivant.
 
 ## Normes de rédaction (SEO et moteurs IA)

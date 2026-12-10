@@ -35,7 +35,7 @@ const tools = defineCollection({
   schema: z.object({
     ...base,
     lead: z.string(),
-    tool: z.enum(['comedogenic', 'fungal', 'mix']),
+    tool: z.enum(['comedogenic', 'fungal', 'mix', 'routine']),
     card: z.string().max(140),
     sources: z.array(z.object({ title: z.string(), publisher: z.string(), url: z.string().url() })).min(2),
     faq: z.array(z.object({ q: z.string(), a: z.string() })).min(3),

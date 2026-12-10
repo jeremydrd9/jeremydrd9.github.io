@@ -1,0 +1,421 @@
+{
+ "products": [
+  {
+   "id": "good-molecules-niacinamide-brightening-toner",
+   "brand": "Good Molecules",
+   "brandKey": "good-molecules",
+   "name": "Niacinamide Brightening Toner",
+   "market": "US",
+   "category": "toner",
+   "actives": [
+    "niacinamide"
+   ],
+   "strength": {
+    "niacinamide": "3%"
+   },
+   "spf": null,
+   "texture": "water",
+   "inci": "Aqua/Water/Eau, Glycerin, Niacinamide, 1,2-hexanediol, Arbutin, Propanediol, Betaine, Glycyrrhiza Glabra (Licorice) Root Extract, 3-o-ethyl Ascorbic Acid, Ethylhexylglycerin, Carbomer, Tromethamine, Trisodium Ethylenediamine Disuccinate, Theobroma Cacao (Cocoa) Seed Extract, Sodium Hyaluronate, Dextrin, Tocopherol",
+   "source": "https://www.goodmolecules.com/s/good-molecules-niacinamide-brightening-toner-120ml",
+   "sourceType": "brand",
+   "checked": "2026-12-10"
+  },
+  {
+   "id": "the-ordinary-niacinamide-10-zinc-1",
+   "brand": "The Ordinary",
+   "brandKey": "the-ordinary",
+   "name": "Niacinamide 10% + Zinc 1%",
+   "market": "US",
+   "category": "serum",
+   "actives": [
+    "niacinamide"
+   ],
+   "strength": {
+    "niacinamide": "10%"
+   },
+   "spf": null,
+   "texture": "serum",
+   "inci": "Aqua (Water), Niacinamide, Pentylene Glycol, Zinc PCA, Dimethyl Isosorbide, Tamarindus Indica Seed Gum, Xanthan Gum, Isoceteth-20, Ethoxydiglycol, Phenoxyethanol, Chlorphenesin.",
+   "source": "https://theordinary.com/en-us/niacinamide-10-zinc-1-serum-100436.html",
+   "sourceType": "brand",
+   "checked": "2026-12-10"
+  },
+  {
+   "id": "the-ordinary-salicylic-acid-2-solution",
+   "brand": "The Ordinary",
+   "brandKey": "the-ordinary",
+   "name": "Salicylic Acid 2% Solution",
+   "market": "US",
+   "category": "exfoliant",
+   "actives": [
+    "salicylic"
+   ],
+   "strength": {
+    "salicylic": "2%"
+   },
+   "spf": null,
+   "texture": "serum",
+   "inci": "Active Ingredients: Salicylic Acid 2% (Acne Treatment) Inactive Ingredients: Water, Chlorphenesin, Citric Acid, Glycerin, Isoceteth-20, Pentylene Glycol, Phenoxyethanol, Saccharide Isomerate, Sodium Citrate, Sodium Hydroxide, Xanthan Gum.",
+   "source": "https://theordinary.com/en-us/salicylic-acid-2-solution-acne-control-100098.html",
+   "sourceType": "brand",
+   "checked": "2026-12-10"
+  },
+  {
+   "id": "the-ordinary-azelaic-acid-suspension-10",
+   "brand": "The Ordinary",
+   "brandKey": "the-ordinary",
+   "name": "Azelaic Acid Suspension 10%",
+   "market": "US",
+   "category": "treatment",
+   "actives": [
+    "azelaic"
+   ],
+   "strength": {
+    "azelaic": "10%"
+   },
+   "spf": null,
+   "texture": "cream",
+   "inci": "Aqua (Water), Isodecyl Neopentanoate, Dimethicone, Azelaic Acid, Dimethicone/Bis-Isobutyl Ppg-20 Crosspolymer, Dimethyl Isosorbide, Hydroxyethyl Acrylate/Sodium Acryloyldimethyl Taurate Copolymer, Polysilicone-11, Isohexadecane, Tocopherol, Trisodium Ethylenediamine Disuccinate, Isoceteth-20, Polysorbate 60, Triethanolamine, Ethoxydiglycol, Phenoxyethanol, Chlorphenesin.",
+   "source": "https://theordinary.com/en-us/azelaic-acid-suspension-10-exfoliator-100407.html",
+   "sourceType": "brand",
+   "checked": "2026-12-10"
+  },
+  {
+   "id": "the-ordinary-glycolic-acid-7-exfoliating-toner",
+   "brand": "The Ordinary",
+   "brandKey": "the-ordinary",
+   "name": "Glycolic Acid 7% Exfoliating Toner",
+   "market": "US",
+   "category": "exfoliant",
+   "actives": [
+    "aha"
+   ],
+   "strength": {
+    "aha": "7%"
+   },
+   "spf": null,
+   "texture": "water",
+   "inci": "Aqua (Water), Glycolic Acid, Rosa Damascena Flower Water, Centaurea Cyanus Flower Water, Aloe Barbadensis Leaf Water, Propanediol, Glycerin, Triethanolamine, Aminomethyl Propanol, Panax Ginseng Root Extract, Tasmannia Lanceolata Fruit/Leaf Extract, Aspartic Acid, Alanine, Glycine, Serine, Valine, Isoleucine, Proline, Threonine, Histidine, Phenylalanine, Glutamic Acid, Arginine, Pca, Sodium Pca, Sodium Lactate, Fructose, Glucose, Sucrose, Urea, Hexyl Nicotinate, Dextrin, Citric Acid, Polysorbate 20, Gellan Gum, Trisodium Ethylenediamine Disuccinate, Sodium Chloride, Hexylene Glycol, Potassium Sorbate, Sodium Benzoate, 1,2-Hexanediol, Caprylyl Glycol.",
+   "source": "https://theordinary.com/en-us/glycolic-acid-7-exfoliating-toner-100418.html",
+   "sourceType": "brand",
+   "checked": "2026-12-10"
+  },
+  {
+   "id": "the-ordinary-natural-moisturizing-factors-ha",
+   "brand": "The Ordinary",
+   "brandKey": "the-ordinary",
+   "name": "Natural Moisturizing Factors + HA",
+   "market": "US",
+   "category": "moisturizer",
+   "actives": [
+    "ha",
+    "moisturizer"
+   ],
+   "strength": {},
+   "spf": null,
+   "texture": "cream",
+   "inci": "Aqua/Water/Eau, Caprylic/Capric Triglyceride, Cetyl Alcohol, Propanediol, Glycerin, Stearyl Alcohol, Sodium Hyaluronate, Arginine, Aspartic Acid, Glycine, Alanine, Serine, Valine, Isoleucine, Proline, Threonine, Histidine, Phenylalanine, Glucose, Maltose, Fructose, Trehalose, Sodium PCA, PCA, Sodium Lactate, Urea, Allantoin, Linoleic Acid, Oleic Acid, Phytosteryl Canola Glycerides, Palmitic Acid, Stearic Acid, Lecithin, Triolein, Tocopherol, Carbomer, Isoceteth-20, Polysorbate 60, Sodium Chloride, Citric Acid, Trisodium Ethylenediamine Disuccinate, Pentylene Glycol, Triethanolamine, Sodium Hydroxide, Ethylhexylglycerin, Phenoxyethanol, Chlorphenesin.",
+   "source": "https://theordinary.com/en-us/natural-moisturizing-factors-ha-moisturizer-100435.html",
+   "sourceType": "brand",
+   "checked": "2026-12-10"
+  },
+  {
+   "id": "the-ordinary-retinol-0-5-in-squalane",
+   "brand": "The Ordinary",
+   "brandKey": "the-ordinary",
+   "name": "Retinol 0.5% in Squalane",
+   "market": "US",
+   "category": "serum",
+   "actives": [
+    "retinol"
+   ],
+   "strength": {
+    "retinol": "0.5%"
+   },
+   "spf": null,
+   "texture": "serum",
+   "inci": "Squalane, Caprylic/Capric Triglyceride, Simmondsia Chinensis (Jojoba) Seed Oil, Retinol, Solanum Lycopersicum (Tomato) Fruit Extract, Rosmarinus Officinalis (Rosemary) Leaf Extract, Hydroxymethoxyphenyl Decanone, BHT.",
+   "source": "https://theordinary.com/en-us/retinol-05-in-squalane-serum-100440.html",
+   "sourceType": "brand",
+   "checked": "2026-12-10"
+  },
+  {
+   "id": "paulas-choice-skin-perfecting-2-bha-liquid-exfoliant",
+   "brand": "Paula's Choice",
+   "brandKey": "paulas-choice",
+   "name": "Skin Perfecting 2% BHA Liquid Exfoliant",
+   "market": "US",
+   "category": "exfoliant",
+   "actives": [
+    "salicylic"
+   ],
+   "strength": {
+    "salicylic": "2%"
+   },
+   "spf": null,
+   "texture": "liquid",
+   "inci": "Water, Methylpropanediol, Butylene Glycol, Salicylic Acid, Polysorbate 20, Camellia Oleifera, Sodium Hydroxide, Tetrasodium EDTA",
+   "source": "https://www.paulaschoice.com/skin-perfecting-2pct-bha-liquid-exfoliant/201.html",
+   "sourceType": "brand",
+   "checked": "2026-12-10"
+  },
+  {
+   "id": "paulas-choice-10-azelaic-acid-booster",
+   "brand": "Paula's Choice",
+   "brandKey": "paulas-choice",
+   "name": "10% Azelaic Acid Booster",
+   "market": "US",
+   "category": "treatment",
+   "actives": [
+    "azelaic",
+    "salicylic"
+   ],
+   "strength": {
+    "azelaic": "10%",
+    "salicylic": "0.5%"
+   },
+   "spf": null,
+   "texture": "cream",
+   "inci": "Water, Azelaic Acid, C12-15 Alkyl Benzoate, Caprylic/Capric Triglyceride, Methyl Glucose Sesquistearate, Glycerin, Cetearyl Alcohol, Glyceryl Stearate, Dimethicone, Salicylic Acid, Adenosine, Glycyrrhiza Glabra (Licorice) Root Extract, Boerhavia Diffusa Root Extract, Allantoin, Bisabolol, Cyclopentasiloxane, Xanthan Gum, Sclerotium Gum, Propanediol, Butylene Glycol, Phenoxyethanol",
+   "source": "https://www.paulaschoice.com/10pct-azelaic-acid-booster/775.html",
+   "sourceType": "brand",
+   "checked": "2026-12-10"
+  },
+  {
+   "id": "cosrx-low-ph-good-morning-gel-cleanser",
+   "brand": "COSRX",
+   "brandKey": "cosrx",
+   "name": "Low pH Good Morning Gel Cleanser",
+   "market": "KR",
+   "category": "cleanser",
+   "actives": [],
+   "strength": {},
+   "spf": null,
+   "texture": "gel",
+   "inci": "Water, Cocamidopropyl Betaine, Sodium Lauroyl Methyl Isethionate, Sodium Chloride, Polysorbate 20, Styrax Japonicus Branch/Fruit/Leaf Extract, Butylene Glycol, Saccharomyces Ferment, Cryptomeria Japonica Leaf Extract, Nelumbo Nucifera Leaf Extract, Pinus Palustris Leaf Extract, Ulmus Davidiana Root Extract, Oenothera Biennis (Evening Primrose) Flower Extract, Pueraria Lobata Root Extract, Melaleuca Alternifolia (Tea Tree) Leaf Oil, Allantoin, Caprylyl Glycol, Ethylhexylglycerin, Betaine Salicylate, Citric Acid, Ethyl Hexanediol, 1,2-Hexanediol, Trisodium Ethylenediamine Disuccinate, Sodium Benzoate, Disodium EDTA",
+   "source": "https://www.cosrx.com/products/low-ph-good-morning-gel-cleanser",
+   "sourceType": "brand",
+   "checked": "2026-12-10"
+  },
+  {
+   "id": "cosrx-bha-blackhead-power-liquid",
+   "brand": "COSRX",
+   "brandKey": "cosrx",
+   "name": "BHA Blackhead Power Liquid",
+   "market": "KR",
+   "category": "exfoliant",
+   "actives": [
+    "salicylic",
+    "niacinamide",
+    "ha"
+   ],
+   "strength": {},
+   "spf": null,
+   "texture": "liquid",
+   "inci": "Salix Alba (Willow) Bark Water, Butylene Glycol, Betaine Salicylate, Niacinamide, 1,2-Hexanediol, Arginine, Panthenol, Sodium Hyaluronate, Xanthan Gum, Ethyl Hexanediol",
+   "source": "https://www.cosrx.com/products/bha-blackhead-power-liquid",
+   "sourceType": "brand",
+   "checked": "2026-12-10"
+  },
+  {
+   "id": "cosrx-advanced-snail-96-mucin-power-essence",
+   "brand": "COSRX",
+   "brandKey": "cosrx",
+   "name": "Advanced Snail 96 Mucin Power Essence",
+   "market": "KR",
+   "category": "serum",
+   "actives": [
+    "ha"
+   ],
+   "strength": {},
+   "spf": null,
+   "texture": "serum",
+   "inci": "Snail Secretion Filtrate, Betaine, Butylene Glycol, 1,2-Hexanediol, Sodium Polyacrylate, Phenoxyethanol, Sodium Hyaluronate, Allantoin, Ethyl Hexanediol, Carbomer, Panthenol, Arginine, Aqua/Water",
+   "source": "https://www.cosrx.com/products/advanced-snail-96-mucin-power-essence-new-original",
+   "sourceType": "brand",
+   "checked": "2026-12-10"
+  },
+  {
+   "id": "beauty-of-joseon-relief-sun-rice-niacinamide",
+   "brand": "Beauty of Joseon",
+   "brandKey": "beauty-of-joseon",
+   "name": "Relief Sun : Rice + Niacinamide (SPF50+ PA++++)",
+   "market": "KR",
+   "category": "sunscreen",
+   "actives": [
+    "niacinamide"
+   ],
+   "strength": {},
+   "spf": 50,
+   "texture": "cream",
+   "inci": "AQUA, DIBUTYL ADIPATE, PROPANEDIOL, DIETHYLAMINO HYDROXYBENZOYL HEXYL BENZOATE, POLYMETHYLSILSESQUIOXANE, ETHYLHEXYL TRIAZONE, METHYLENE BIS-BENZOTRIAZOLYL TETRAMETHYLBUTYLPHENOL (NANO), NIACINAMIDE, COCO-CAPRYLATE/CAPRATE, CAPRYLYL METHICONE, DIETHYLHEXYL BUTAMIDO TRIAZONE, GLYCERIN, 1,2-HEXANEDIOL, BUTYLENE GLYCOL, PENTYLENE GLYCOL, BEHENYL ALCOHOL, POLY C10-30 ALKYL ACRYLATE, POLYGLYCERYL-3 METHYLGLUCOSE DISTEARATE, DECYL GLUCOSIDE, ORYZA SATIVA (RICE) EXTRACT, TROMETHAMINE, CARBOMER, ACRYLATES/C10-30 ALKYL ACRYLATE CROSSPOLYMER, SODIUM STEAROYL GLUTAMATE, POLYACRYLATE CROSSPOLYMER-6, ETHYLHEXYLGLYCERIN, ADENOSINE, XANTHAN GUM, T-BUTYL ALCOHOL, TOCOPHEROL, ORYZA SATIVA (RICE) GERM EXTRACT, CAMELLIA SINENSIS LEAF EXTRACT, SACCHARUM OFFICINARUM (SUGARCANE) EXTRACT, MACROCYSTIS PYRIFERA (KELP) EXTRACT, LACTOBACILLUS/PUMPKIN FERMENT EXTRACT, BACILLUS/SOYBEAN FERMENT EXTRACT, ASPERGILLUS FERMENT, COCOS NUCIFERA (COCONUT) FRUIT EXTRACT, PANAX GINSENG ROOT EXTRACT, MONASCUS/RICE FERMENT, LACTOBACILLUS/RICE FERMENT, SACCHAROMYCES/RICE FERMENT FILTRATE",
+   "source": "https://beautyofjoseon.com/products/relief-sun-rice-probiotics",
+   "sourceType": "brand",
+   "note": "Former name Relief Sun: Rice + Probiotics; the brand page at the same URL now titles it Rice + Niacinamide. Page served to a UAE visitor (global store).",
+   "checked": "2026-12-10"
+  },
+  {
+   "id": "the-inkey-list-salicylic-acid-cleanser",
+   "brand": "The Inkey List",
+   "brandKey": "the-inkey-list",
+   "name": "Salicylic Acid Cleanser",
+   "market": "US",
+   "category": "cleanser",
+   "actives": [
+    "salicylic"
+   ],
+   "strength": {
+    "salicylic": "2%"
+   },
+   "spf": null,
+   "texture": "gel",
+   "inci": "Active Ingredients: Salicylic Acid 2% Inactive Ingredients: Water (Aqua/Eau), Propanediol, Glycerin, Sodium Methyl Cocoyl Taurate, Cocamidopropyl Betaine, PEG-120 Methyl Glucose Dioleate, PEG-150 Pentaerythrityl Tetrastearate, PEG-6 Caprylic/Capric Glycerides, Betaine, Zinc PCA, Phenoxyethanol, Sodium Chloride, Allantoin, Sodium Hydroxide, Coco-Glucoside, Glyceryl Oleate, Benzyl Alcohol, Coconut Acid, Ethylhexylglycerin, Sodium Benzoate, Citric Acid, Dehydroacetic Acid, Trisodium Ethylenediamine Disuccinate, Tocopherol, Hydrogenated Palm Glycerides Citrate.",
+   "source": "https://www.theinkeylist.com/products/salicylic-acid-cleanser",
+   "sourceType": "brand",
+   "checked": "2026-12-10"
+  },
+  {
+   "id": "naturium-niacinamide-serum-12-plus-zinc-2",
+   "brand": "Naturium",
+   "brandKey": "naturium",
+   "name": "Niacinamide Serum 12% Plus Zinc 2%",
+   "market": "US",
+   "category": "serum",
+   "actives": [
+    "niacinamide",
+    "ha"
+   ],
+   "strength": {
+    "niacinamide": "12%"
+   },
+   "spf": null,
+   "texture": "serum",
+   "inci": "Water, Niacinamide, Propanediol, Glycerin, Zinc PCA, Polyacrylate Crosspolymer-11, Sodium Hyaluronate, Dimethicone, Caprylyl Glycol, Phenoxyethanol, Xanthan Gum, Potassium Sorbate, Glyceryl Polyacrylate, Tocopheryl Acetate, Hexylene Glycol, Citric Acid.",
+   "source": "https://naturium.com/products/niacinamide-serum-12-plus-zinc-2",
+   "sourceType": "brand",
+   "checked": "2026-12-10"
+  },
+  {
+   "id": "drunk-elephant-protini-polypeptide-cream",
+   "brand": "Drunk Elephant",
+   "brandKey": "drunk-elephant",
+   "name": "Protini™ Polypeptide Firming Refillable Moisturizer",
+   "market": "US",
+   "category": "moisturizer",
+   "actives": [
+    "ha",
+    "moisturizer"
+   ],
+   "strength": {},
+   "spf": null,
+   "texture": "cream",
+   "inci": "Water/Aqua/Eau, Dicaprylyl Carbonate, Glycerin, Cetearyl Alcohol, Cetearyl Olivate, Sorbitan Olivate, Sclerocarya Birrea Seed Oil, Bacillus/Folic Acid Ferment Extract, Nymphaea Alba Root Extract, sh-Oligopeptide-1, sh-Oligopeptide-2, sh-Polypeptide-1, sh-Polypeptide-9, sh-Polypeptide-11, Copper Palmitoyl Heptapeptide-14, Heptapeptide-15 Palmitate, Palmitoyl Tetrapeptide-7, Palmitoyl Tripeptide-1, Alanine, Arginine, Glycine, Histidine, Isoleucine, Phenylalanine, Proline, Serine, Threonine, Valine, Acetyl Glutamine, Coconut Alkanes, Coco-Caprylate/Caprate, Sodium Hyaluronate, Aspartic Acid, Linoleic Acid, Linolenic Acid, Lecithin, Butylene Glycol, Polyvinyl Alcohol, Sodium Lactate, Sodium PCA, PCA, Sorbitan Isostearate, Carbomer, Polysorbate 20, Polysorbate 60, Lactic Acid/Glycolic Acid Copolymer, Hydroxyethyl Acrylate/Sodium Acryloyldimethyl Taurate Copolymer, Xanthan Gum, Isomalt, 1,2-Hexanediol, Caprylyl Glycol, Chlorphenesin, Phenoxyethanol, Tocopherol, Sodium Benzoate, Phenylpropanol, Glyceryl Caprylate, Symphytum Officinale Callus Culture Extract",
+   "source": "https://www.drunkelephant.com/collections/moisturizers/protini-polypeptide-firming-refillable-moisturizer-999DE00000103.html",
+   "sourceType": "brand",
+   "note": "Formerly sold as Protini Polypeptide Cream; current brand page name.",
+   "checked": "2026-12-10"
+  },
+  {
+   "id": "round-lab-1025-dokdo-toner",
+   "brand": "Round Lab",
+   "brandKey": "round-lab",
+   "name": "1025 Dokdo Toner",
+   "market": "KR",
+   "category": "toner",
+   "actives": [],
+   "strength": {},
+   "spf": null,
+   "texture": "water",
+   "inci": "Water(Aqua), Butylene Glycol, Glycerin, Pentylene Glycol, Propanediol, Chondrus Crispus Extract, Saccharum Officinarum (Sugarcane) Extract, Sea Water(Maris Aqua), 1,2-Hexanediol, Protease, Betaine, Panthenol, Ethylhexylglycerin, Allantoin, Xanthan Gum, Disodium EDTA.",
+   "source": "https://www.ulta.com/p/1025-dokdo-toner-pimprod2052236?sku=2643237",
+   "sourceType": "retailer",
+   "note": "Brand global site (roundlabglobal.com) unreachable from this session; Ulta product page used.",
+   "checked": "2026-12-10"
+  },
+  {
+   "id": "eucerin-dermopure-clinical-nettoyant-purifiant",
+   "brand": "Eucerin",
+   "brandKey": "eucerin",
+   "name": "DERMOPURE CLINICAL Nettoyant Purifiant",
+   "market": "EU",
+   "category": "cleanser",
+   "actives": [
+    "salicylic"
+   ],
+   "strength": {},
+   "spf": null,
+   "texture": "gel",
+   "inci": null,
+   "source": "https://www.eucerin.fr/nos-produits/dermopure-clinical/nettoyant-purifiant",
+   "sourceType": "brand",
+   "inciSource": "https://www.notino.fr/eucerin/dermopure-clinical-purifying-cleanser-gel-purifiant-en-profondeur-pour-peaux-grasses-sujettes-a-lacne/p-16327256/",
+   "inciSourceType": "retailer",
+   "note": "Old DermoPure Gel Nettoyant URL on eucerin.fr redirects to this DermoPure Clinical product (8 ingredients incl. salicylic acid). Brand page shows no INCI; INCI from notino.fr, printed with 'VODA' (Czech for water) as first ingredient. INCI retiré : liste en tchèque sur notino, à reprendre sur le site Eucerin.",
+   "checked": "2026-12-10"
+  },
+  {
+   "id": "vichy-normaderm-gel-nettoyant-purifiant-intense",
+   "brand": "Vichy",
+   "brandKey": "vichy",
+   "name": "NORMADERM Gel Nettoyant Purifiant Intense",
+   "market": "EU",
+   "category": "cleanser",
+   "actives": [
+    "salicylic"
+   ],
+   "strength": {},
+   "spf": null,
+   "texture": "gel",
+   "inci": "AQUA / WATER / EAU • SODIUM LAURETH SULFATE • PEG-8 • COCO-BETAINE • HEXYLENE GLYCOL • SODIUM CHLORIDE • PEG-120 METHYL GLUCOSE DIOLEATE • CI 19140 • CI 42053 • GLYCOLIC ACID • TRIETHANOLAMINE • SALICYLIC ACID • SODIUM BENZOATE • SODIUM HYDROXIDE • DIPOTASSIUM GLYCYRRHIZATE • CAPRYLYL GLYCOL • CAPRYLOYL SALICYLIC ACID • CITRIC ACID • PARFUM",
+   "source": "https://www.vichy.fr/tous-les-produits/soins-de-la-peau/nettoyants-et-toniques-visage/acne/normaderm-gel-nettoyant-purifiant-en-profondeur",
+   "sourceType": "brand",
+   "note": "Current vichy.fr name of the former Normaderm Phytosolution Gel Purifiant Intense (same EAN 3337875663083 shown on the page).",
+   "checked": "2026-12-10"
+  },
+  {
+   "id": "svr-sebiaclear-gel-moussant",
+   "brand": "SVR",
+   "brandKey": "svr",
+   "name": "SEBIACLEAR Gel Moussant",
+   "market": "EU",
+   "category": "cleanser",
+   "actives": [
+    "salicylic"
+   ],
+   "strength": {},
+   "spf": null,
+   "texture": "gel",
+   "inci": "AQUA/WATER/EAU, GLYCERIN, GLUCONOLACTONE, DECYL GLUCOSIDE, DISODIUM COCOYL GLUTAMATE, COCO-BETAINE, SALICYLIC ACID, ACRYLATES/C10-30 ALKYL ACRYLATE CROSSPOLYMER, SODIUM HYDROXIDE, PARFUM/FRAGRANCE",
+   "source": "https://fr.svr.com/products/sebiaclear-gel-moussant-23",
+   "sourceType": "brand",
+   "note": "Also contains 4% gluconolactone (PHA, stated on page), not an id in the actives list.",
+   "checked": "2026-12-10"
+  },
+  {
+   "id": "garnier-pure-active-gel-nettoyant-charbon",
+   "brand": "Garnier",
+   "brandKey": "garnier",
+   "name": "Pure-Active Gel Nettoyant Charbon",
+   "market": "EU",
+   "category": "cleanser",
+   "actives": [
+    "salicylic"
+   ],
+   "strength": {},
+   "spf": null,
+   "texture": "gel",
+   "inci": "AQUA / WATER • SODIUM LAURETH SULFATE • DECYL GLUCOSIDE • GLYCERIN • SODIUM CHLORIDE • COCO-BETAINE • SALICYLIC ACID • CAPRYLOYL SALICYLIC ACID • CHARCOAL POWDER • CITRIC ACID • COPPER PCA • HEXYLENE GLYCOL • MENTHOL • PEG-150 PENTAERYTHRITYL TETRASTEARATE • PEG-6 CAPRYLIC/CAPRIC GLYCERIDES • PENTASODIUM ETHYLENEDIAMINE TETRAMETHYLENE PHOSPHONATE • PERLITE • POLYGLYCERIN-10 • POLYGLYCERYL-10 MYRISTATE • POLYGLYCERYL-10 STEARATE • POLYQUATERNIUM-47 • PROPYLENE GLYCOL • SODIUM BENZOATE • SODIUM DEHYDROACETATE • SODIUM HYDROXIDE • SORBITOL • TETRASODIUM EDTA • VACCINIUM MYRTILLUS FRUIT EXTRACT • ZINC GLUCONATE • PARFUM / FRAGRANCE",
+   "source": "https://www.garnier.fr/nos-marques/soin-du-visage/pure-active/pureactive-gel-nettoyant-charbon",
+   "sourceType": "brand",
+   "note": "Chosen because the garnier.fr Pure Active 'Gel nettoyant assainissant' page is now an empty shell (no ingredients, no size). Contains menthol and fragrance.",
+   "checked": "2026-12-10"
+  }
+ ],
+ "skipped": [
+  {
+   "brand": "Paula's Choice",
+   "name": "CLEAR Regular Strength Daily Skin Clearing Treatment with 2.5% Benzoyl Peroxide",
+   "reason": "Discontinued: the official US product URL (610-6100) now redirects to CLEAR Extra Strength Anti-Redness Exfoliating Solution (checked 2026-12-10); no live page to source from."
+  }
+ ]
+}
