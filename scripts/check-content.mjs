@@ -41,7 +41,9 @@ for (const file of files(ROOT)) {
   }
   if (draft) continue;
   const words = body.replace(/[#*|>\-\[\]()]/g, ' ').split(/\s+/).filter(Boolean).length;
-  if (words < MIN_WORDS[collection]) fail(`trop court : ${words} mots (minimum ${MIN_WORDS[collection]})`);
+  // Coréen et finnois agglutinent : moins de mots pour le même contenu.
+  const min = Math.round(MIN_WORDS[collection] * (['ko', 'fi'].includes(lang) ? 0.7 : 1));
+  if (words < min) fail(`trop court : ${words} mots (minimum ${min})`);
   const internal = [...body.matchAll(/\]\((\/[^)]*)\)/g)].length;
   if (internal < MIN_INTERNAL_LINKS) fail(`liens internes : ${internal} (minimum ${MIN_INTERNAL_LINKS})`);
   if (!/^faq:\s*\n\s+- q:/m.test(front)) fail('FAQ manquante');

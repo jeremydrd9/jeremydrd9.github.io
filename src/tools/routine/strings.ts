@@ -1,3 +1,4 @@
+import { withLocales } from '../../i18n/locales';
 import type { Lang } from '../../consts';
 
 /* cat_ = type d'étape, g_ = étape sans marque, n_ = note sous une étape, t_ = conseil sous le résultat.
@@ -88,3 +89,4 @@ export const STRINGS: Partial<Record<Lang, Record<string, string>>> = {
     ctaP: 'AcneTrack scannt dein Gesicht, fragt nach deiner Haut und deinen Gewohnheiten und erstellt eine Routine für morgens und abends, passend zu deinem Aknetyp, mit den richtigen Produkten in der richtigen Reihenfolge.',
   },
 };
+withLocales(STRINGS, 'routine');

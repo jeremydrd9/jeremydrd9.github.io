@@ -1,3 +1,4 @@
+import { withLocales } from './locales';
 /* Chaînes d'interface des pages de contenu (guides, outils, pages de confiance).
    Les textes de la page d'accueil restent dans i18n.js. */
 export const UI: Record<string, Record<string, string>> = {
@@ -77,3 +78,4 @@ export const UI: Record<string, Record<string, string>> = {
     'c.tool.disclaimer': 'Dieses Tool ist eine allgemeine Information und keine medizinische Beratung. Eine Bewertung beschreibt einen Inhaltsstoff in einem Labortest, nicht das Verhalten eines fertigen Produkts auf deiner Haut.',
   },
 };
+withLocales(UI, 'ui');

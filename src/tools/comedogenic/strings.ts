@@ -1,3 +1,4 @@
+import { withLocales } from '../../i18n/locales';
 import type { Lang } from '../../consts';
 
 export const EXAMPLE = 'Aqua, Glycerin, Cocos Nucifera (Coconut) Oil, Cetearyl Alcohol, Isopropyl Myristate, Niacinamide, Dimethicone, Sodium Lauryl Sulfate, Tocopherol, Parfum';
@@ -70,3 +71,4 @@ export const STRINGS: Record<Lang, Record<string, string>> = {
     thName: 'Inhaltsstoff', thAlso: 'Auch gelistet als', thRating: 'Bewertung', tableNote: 'Die Bewertungen stammen aus Quelle 1 unten, außer den mit 3 oder 4 markierten, die aus den Quellen 3 und 4 stammen. Eine Spanne bedeutet, dass das Ergebnis vom Rohstoff abhing.', filter: 'Inhaltsstoff suchen',
   },
 };
+withLocales(STRINGS, 'comedogenic');

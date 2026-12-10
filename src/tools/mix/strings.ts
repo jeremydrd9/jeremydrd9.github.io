@@ -1,3 +1,4 @@
+import { withLocales } from '../../i18n/locales';
 import type { Lang } from '../../consts';
 
 /* a_ = nom de l'actif, p_ = explication d'une paire (id de rules.ts), e_ = niveau de preuve, v_/s_ = verdict. */
@@ -135,3 +136,4 @@ export const STRINGS: Record<Lang, Record<string, string>> = {
     ctaH: 'Lust auf eine Routine, die zu dir passt?', ctaP: 'Die AcneTrack-App scannt dein Gesicht, stellt dir ein paar Fragen und baut deine Morgen- und Abendroutine in der richtigen Reihenfolge.', ctaBtn: 'App holen',
   },
 };
+withLocales(STRINGS, 'mix');

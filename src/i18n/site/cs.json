@@ -151,7 +151,7 @@
  "faq.a7": "<p>V aplikaci naskenuješ obličej. AI sken analyzuje a určí typ akné, zasažené zóny a jak zanícená tvoje pleť vypadá. Tvoje odpovědi v krátkém dotazníku doplní, co sken neukáže, a obojí se promítne do tvého skóre akné a plánu.</p>",
  "faq.a8": "<p>Ano. Sken obličeje a dotazník jsou zdarma na iPhonu i Androidu. Celý plán a nástroje jsou součástí předplatného.</p>",
  "faq.a9": "<p>Je to odhad, ne diagnóza. Výsledek závisí na tom, jak skenuješ: denní světlo, žádný filtr a žádný make-up dávají nejspolehlivější výsledek. Sken neukáže, co se děje pod kůží, a proto se AcneTrack ptá i na tvou rutinu, stravu, spánek a léčbu.</p>",
- "faq.a10": "<p>Ano. Aplikace skenuje skincare produkty pomocí kamery. Na tomto webu naše <a href=\"/tools/\">nástroje zdarma</a> zkontrolují seznam složek, jestli neobsahuje komedogenní složky a spouštěče plísňového akné.</p>",
+ "faq.a10": "<p>Ano. Aplikace skenuje skincare produkty pomocí kamery. Na tomto webu naše <a href=\"/cs/tools/\">nástroje zdarma</a> zkontrolují seznam složek, jestli neobsahuje komedogenní složky a spouštěče plísňového akné.</p>",
  "faq.foot": "Máš jinou otázku? <a href=\"mailto:contact@acne-track.com\">contact@acne-track.com</a>",
  "about.meta.title": "O AcneTracku: aplikace, která ti pomůže pochopit akné",
  "about.meta.description": "AcneTrack je aplikace pro iOS a Android, která ti pomůže pochopit, co způsobuje tvoje akné, a dodržovat plán pro tvou pleť. Naše mise, přesvědčení a kontakt.",

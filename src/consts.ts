@@ -10,7 +10,7 @@ export const LANG_NAMES: Record<Lang, string> = {
   he: 'עברית', ko: '한국어',
 };
 export const OG_LOCALE: Record<Lang, string> = {
-  en: 'en_US', fr: 'fr_FR', de: 'de_DE', es: 'es_ES', it: 'it_IT', pt: 'pt_PT', nl: 'nl_NL', pl: 'pl_PL', sv: 'sv_SE',
+  en: 'en_US', fr: 'fr_FR', de: 'de_DE', es: 'es_ES', it: 'it_IT', pt: 'pt_BR', nl: 'nl_NL', pl: 'pl_PL', sv: 'sv_SE',
   da: 'da_DK', nb: 'nb_NO', fi: 'fi_FI', cs: 'cs_CZ', ro: 'ro_RO', el: 'el_GR', he: 'he_IL', ko: 'ko_KR',
 };
 export const RTL: readonly Lang[] = ['he'];

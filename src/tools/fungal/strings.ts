@@ -1,3 +1,4 @@
+import { withLocales } from '../../i18n/locales';
 import type { Lang } from '../../consts';
 
 export const EXAMPLE = 'Aqua, Glycerin, Caprylic/Capric Triglyceride, Olea Europaea (Olive) Fruit Oil, Cetearyl Alcohol, Isopropyl Palmitate, Polysorbate 60, Dimethicone, Squalane, Galactomyces Ferment Filtrate, Stearic Acid, Parfum';
@@ -78,3 +79,4 @@ export const STRINGS: Record<Lang, Record<string, string>> = {
     ctaH: 'Nicht sicher, ob es Pilzakne ist?', ctaP: 'Die AcneTrack-App scannt dein Gesicht, stellt dir ein paar Fragen und hilft dir zu verstehen, welche Art von Pickeln du hast.', ctaBtn: 'App holen',
   },
 };
+withLocales(STRINGS, 'fungal');
