@@ -78,4 +78,5 @@ export const UI: Record<string, Record<string, string>> = {
     'c.tool.disclaimer': 'Dieses Tool ist eine allgemeine Information und keine medizinische Beratung. Eine Bewertung beschreibt einen Inhaltsstoff in einem Labortest, nicht das Verhalten eines fertigen Produkts auf deiner Haut.',
   },
 };
-withLocales(UI, 'ui');
+// Pas de repli anglais ici : t() cherche d'abord dans les traductions historiques du site.
+withLocales(UI, 'ui', false);
