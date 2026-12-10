@@ -162,6 +162,39 @@ Il tourne dans le cloud sur le repo du site (tâches planifiées Claude Code), d
 - 1 étude par trimestre.
 - Rafraîchissement continu piloté par Search Console.
 
+## 10 bis. Plan des 90 jours (10 déc 2026, chiffré avec Semrush)
+
+Les chiffres viennent de `seo/research/semrush-2026-12-10.md`. Ce plan remplace les phases 1 et 2 ci-dessus, trop rapides : on publie peu, sur ce qui a une demande mesurée et une difficulté basse.
+
+**Ce que les données changent**
+1. La plus grosse demande accessible est sur les outils qu'on a déjà : environ 40 000 recherches par mois aux États-Unis sur les vérificateurs (pore clogger checker 14 800, fungal acne checker 6 600), face à de petites cliniques. Le travail est de rendre ces 4 pages meilleures que les leurs, pas d'en créer 50 autres.
+2. Le seul concurrent de notre taille qui a des top 5 (SkinTheory) les obtient sur les résultats d'un traitement semaine par semaine. Demande : tretinoin before and after 22 200, azelaic acid 4 400, difficulté 27. On n'a aucune page là-dessus.
+3. L'allemand est plus facile à volume égal (komedogen 8 100 à difficulté 15, zystische akne 2 400 à 16).
+4. Le français cherche les types d'acné (kystique 1 900, fongique 1 000, bouton menton 1 000), pas les aliments. Un guide « est-ce que X donne de l'acné » n'a pas de version française sauf si les suggestions Google en montrent une.
+5. Acné hormonale (difficulté 77) et les requêtes générales attendent.
+
+**Semaines 1 à 4 : les outils d'abord**
+- Titres des outils alignés sur les mots tapés (fait le 10 déc : pore clogger checker, fungal acne checker, skincare routine builder, komedogen).
+- Photos officielles des produits dans l'outil de routine.
+- Outil n° 5 : délai d'un traitement (« combien de temps avant que ça marche »), une frise semaine par semaine par actif, tirée des essais et des notices.
+- Enrichir les 3 vérificateurs : exemples de listes d'ingrédients réelles, réponses aux questions de la première page de Google, base d'ingrédients plus large que celle des concurrents.
+- Guides, 2 par semaine, dans l'ordre de `seo/backlog.json` : créatine, trétinoïne semaine par semaine, stress, acné fongique ou comédons fermés, acide azélaïque, acné kystique (FR et DE), comédons fermés, boutons du menton.
+- Suivi de positions Semrush : remplacer les mots-clés par défaut par nos 30 cibles (US, FR, DE).
+
+**Semaines 5 à 8 : le groupe « délais »**
+- Un guide par actif relié à l'outil n° 5 : acide salicylique, adapalène, niacinamide, peroxyde de benzoyle.
+- Outil n° 6 : vérificateur de produit (le nom d'un produit, sa liste officielle, le verdict comédogène et acné fongique).
+- Première revue des positions : toute page entre les positions 8 et 20 passe avant un nouveau sujet (on l'enrichit).
+- Si les « premiers résultats » du mode d'emploi sont atteints : 3 guides par semaine, puis 5 pages générées par semaine.
+
+**Semaines 9 à 12 : les liens**
+- Sans liens, les outils plafonnent autour de la position 10 à 20. Trois leviers honnêtes : une étude tirée des données anonymes de l'app, un widget du vérificateur que d'autres sites peuvent intégrer, les annuaires d'outils. Les messages de prise de contact sont envoyés par Jérémy.
+- Pages par produit (« is X fungal acne safe »), par lots de 20, si l'indexation tient.
+
+**Objectif à 90 jours (estimation, pas une promesse)** : 5 à 10 requêtes d'outils dans le top 20 aux États-Unis, 3 guides « délais » dans le top 10, premières centaines de visites par mois. Les ordres de grandeur du tableau de la section 1 sont repoussés d'environ 3 mois.
+
+**Ce qu'on ne fait pas** : sujets sur ordonnance (isotrétinoïne, spironolactone) et grossesse sans relecteur santé, faux avis pour valider les données structurées, photos avant/après de personnes sans leur accord.
+
 ## 11. Ce qu'il me faut de ta part
 
 1. **Ahrefs ou Semrush** : un seul suffit. Ahrefs est déjà installé dans cette app, il reste à l'autoriser avec `/mcp` (abonnement payant requis, prix à vérifier).

@@ -1,6 +1,6 @@
 ---
-title: "Fungal Acne Safe Ingredient Checker (Free)"
-h1: "Fungal acne safe ingredient checker"
+title: "Fungal Acne Checker: Is Your Product Fungal Acne Safe?"
+h1: "Fungal acne checker for ingredient lists"
 description: "Paste an ingredient list and see which ingredients can feed Malassezia, the yeast behind fungal acne, and how strong the evidence is. Free."
 lead: "Paste an ingredient list. See which ingredients can feed Malassezia, the yeast behind fungal acne, and what the research really shows for each."
 card: "Paste an ingredient list and see which ingredients can feed the yeast behind fungal acne."

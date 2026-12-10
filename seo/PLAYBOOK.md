@@ -54,6 +54,16 @@ Un lien se justifie seulement si le lecteur, à cet endroit précis, a une raiso
 - `updated` change uniquement quand le contenu change vraiment.
 - Le fichier `/llms.txt` et le sitemap se régénèrent seuls à chaque construction.
 
+## Semrush (connecteur, depuis le 10 déc 2026)
+
+Projet `32299752`. Outils : `keyword_research`, `organic_research`, `competitors_research`, `site_audit`, `position_tracking`, puis `get_report_schema` et `execute_report`.
+- **Avant d'écrire un guide** : `phrase_these` sur les requêtes du sujet, bases `us`, `fr`, `de`, colonnes `volume` et `keyword_difficulty` (10 unités par ligne). Une langue sous 100 recherches par mois sur toutes ses requêtes n'a pas de version, sauf si les suggestions Google montrent une demande.
+- **Choix des sujets** : volume d'au moins 300 et difficulté sous 30 d'abord. Au-dessus de 45, on attend.
+- **Revue hebdomadaire** : `resource_organic` sur `acne-track.com` (us, fr, de). Une page entre les positions 8 et 20 est enrichie avant tout nouveau sujet.
+- **Budget** : 50 000 unités par mois. Pas plus de 2 000 unités par exécution. Les rapports à 40 ou 80 unités par ligne (`phrase_related`, `domain_domains`) seulement en revue hebdomadaire, 30 lignes au plus.
+- Lecture seule côté projet : ne crée pas de projet, ne relance pas d'audit, ne modifie pas la campagne de suivi sans demande de Jérémy.
+- Données de référence : `seo/research/semrush-2026-12-10.md`. Les sujets de `seo/backlog.json` portent un champ `semrush`.
+
 ## Écrire un guide
 
 1. Prends le premier sujet `todo` de `seo/backlog.json`. Passe-le à `doing`.

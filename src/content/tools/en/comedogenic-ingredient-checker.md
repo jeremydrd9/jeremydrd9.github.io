@@ -1,6 +1,6 @@
 ---
-title: "Pore-Clogging Ingredient Checker (Free, Instant)"
-h1: "Pore-clogging ingredient checker"
+title: "Pore Clogger Checker: Pore-Clogging Ingredients (Free)"
+h1: "Pore clogger checker: find pore-clogging ingredients"
 description: "Paste any skincare or makeup ingredient list and see which ingredients are rated comedogenic, on the 0 to 5 scale from published lab tests. Free."
 lead: "Paste an ingredient list. See in one second which ingredients are known to clog pores, and how seriously to take it."
 card: "Paste an ingredient list and see which ingredients are rated pore-clogging, from 0 to 5."

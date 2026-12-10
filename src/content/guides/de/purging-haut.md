@@ -1,5 +1,5 @@
 ---
-title: "Purging oder Unreinheiten? So erkennst du den Unterschied"
+title: "Erstverschlimmerung (Purging) oder Unreinheiten? Der Unterschied"
 h1: "Purging oder Unreinheiten: So erkennst du den Unterschied"
 description: "Purging oder Erstverschlimmerung? Was Fachinformationen und Studien wirklich sagen, welche Produkte es auslösen können und wie lange es dauert."
 lead: "„Purging“ ist kein medizinischer Begriff, und für die meisten Produkte ist nicht belegt, dass es das gibt. Hier steht, was Fachinformationen und Studien wirklich sagen und wie du herausfindest, was deine Haut gerade tut."

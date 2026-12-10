@@ -1,6 +1,6 @@
 ---
-title: "Skincare Routine Order (Morning and Night): Free Tool"
-h1: "Skincare routine order, morning and night"
+title: "Skincare Routine Builder: Right Order, Morning and Night"
+h1: "Skincare routine builder: your order, morning and night"
 description: "Add your products and get your skincare routine order for morning and night: cleanser, treatment, moisturizer, sunscreen, with the source behind each step."
 lead: "Pick your products and get your skincare routine order for morning and night. Cleanser first, treatment next, then moisturizer, and sunscreen last in the morning, with the source behind each step and a clear note when no official rule exists."
 card: "Add your products and see them in the right order, morning and night, with the source behind each step."

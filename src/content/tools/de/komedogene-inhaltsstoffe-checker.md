@@ -1,5 +1,5 @@
 ---
-title: "Komedogene Inhaltsstoffe: kostenloser Checker"
+title: "Komedogen? Inhaltsstoffe kostenlos prüfen (Checker)"
 h1: "Checker für komedogene Inhaltsstoffe"
 description: "Füge die INCI-Liste einer Creme oder eines Make-ups ein und sieh, welche Inhaltsstoffe als komedogen gelten, auf der Skala von 0 bis 5. Kostenlos."
 lead: "Füge eine Inhaltsstoffliste ein. Sieh in einer Sekunde, welche Inhaltsstoffe dafür bekannt sind, Poren zu verstopfen, und wie ernst du das nehmen solltest."
