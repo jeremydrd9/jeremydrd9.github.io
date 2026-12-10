@@ -217,3 +217,12 @@
 .rt-step img { margin-top: 3px; }
 .rt-step-main strong { font-size: 14.5px; line-height: 1.3; }
 .rt-alt { font-size: 12.5px; font-weight: 700; color: var(--peach-deep); }
+.rt-thumb { display: grid; place-items: center; width: 56px; height: 56px; background: #fff; border: 1px solid var(--fg-6); border-radius: 12px; overflow: hidden; }
+.rt-thumb img { width: 100%; height: 100%; object-fit: contain; }
+.rt-p:has(.rt-thumb) { grid-template-columns: 56px 1fr auto; }
+.rt-step:has(.rt-thumb) { grid-template-columns: 28px 56px 1fr; }
+.rt-chip .rt-thumb { width: 28px; height: 28px; border-radius: 8px; }
+.rt-by { font-size: 12px; font-weight: 700; color: var(--fg-55); }
+.rt-by img { width: auto; max-width: 72px; height: 14px; object-fit: contain; display: block; }
+.rt-credit { margin-top: 14px; font-size: 12px; color: var(--fg-55); text-align: center; }
+.rt-credit a { color: inherit; }

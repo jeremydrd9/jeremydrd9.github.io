@@ -7,10 +7,12 @@ import { STRINGS as MIX } from '../mix/strings';
 interface Props { lang: Lang }
 const { lang } = Astro.props;
 const s = { ...MIX[lang], ...STRINGS[lang] } as Record<string, string>;
+/* Photos produits (Open Beauty Facts, CC BY-SA) : facultatives, le logo sert quand il n'y en a pas. */
+const PH = (Object.values(import.meta.glob('../products/photos.json', { eager: true }))[0] as any)?.default?.photos ?? {};
 const host = (u: string) => new URL(u).hostname.replace(/^www\./, '');
 /* Données envoyées au navigateur : seulement ce dont l'outil a besoin. */
 /* Un hydratant avec SPF se range comme une crème solaire : matin seulement, en dernier. */
-const data = PRODUCTS.map((p) => ({ k: p.id, b: p.brand, bk: p.brandKey, n: p.name, c: p.spf && p.category === 'moisturizer' ? 'sunscreen' as const : p.category, a: p.actives, t: p.texture, st: p.strength, src: host(p.source), d: p.checked }));
+const data = PRODUCTS.map((p) => ({ k: p.id, b: p.brand, bk: p.brandKey, n: p.name, c: p.spf && p.category === 'moisturizer' ? 'sunscreen' as const : p.category, a: p.actives, t: p.texture, st: p.strength, src: host(p.source), d: p.checked, ph: PH[p.id]?.src as string | undefined }));
 /* Exemple : une routine courante, prise dans la base si les produits y sont. */
 const pick = (brandKey: string, word: string) => PRODUCTS.find((p) => p.brandKey === brandKey && p.name.toLowerCase().includes(word))?.id;
 const example = [pick('cerave', 'foaming facial'), pick('the-ordinary', 'niacinamide'), pick('differin', 'gel'), pick('panoxyl', 'creamy'), pick('cerave', 'pm'), pick('elta-md', 'clear')].filter(Boolean);
@@ -46,6 +48,7 @@ const example = [pick('cerave', 'foaming facial'), pick('the-ordinary', 'niacina
     <div class="flags rt-tips" hidden><h3>{s.tips}</h3><ul></ul></div>
     <AppCard lang={lang} title={s.ctaH} text={s.ctaP} />
   </div>
+  {Object.keys(PH).length > 0 && <p class="rt-credit">{s.credit} <a href="https://world.openbeautyfacts.org" rel="noopener">Open Beauty Facts</a> (<a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="noopener">CC BY-SA 3.0</a>)</p>}
 </section>
 
 <script>
@@ -53,13 +56,20 @@ const example = [pick('cerave', 'foaming facial'), pick('the-ordinary', 'niacina
   import { GENERIC } from './products';
   import type { Id } from '../mix/rules';
 
-  type P = { k: string; b: string; bk: string; n: string; c: Item['category']; a: Id[]; t?: string; st?: Record<string, string>; src: string; d: string };
+  type P = { k: string; b: string; bk: string; n: string; c: Item['category']; a: Id[]; t?: string; st?: Record<string, string>; src: string; d: string; ph?: string };
   const root = document.getElementById('routine')!;
   const S: Record<string, string> = JSON.parse(root.dataset.strings!);
   const DATA: P[] = JSON.parse(root.dataset.products!);
   const $ = <T extends HTMLElement>(q: string) => root.querySelector<T>(q)!;
   const el = (tag: string, cls = '', text?: string) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
   const img = (bk: string, name: string) => { const i = document.createElement('img'); i.src = `/assets/brands/${bk}.png`; i.alt = name; i.loading = 'lazy'; i.height = 22; return i; };
+  /* Vignette : photo du produit si on l'a, sinon logo de la marque. */
+  const thumb = (p: P) => {
+    if (!p.ph) return img(p.bk, p.b);
+    const w = el('span', 'rt-thumb'); const i = document.createElement('img');
+    i.src = p.ph; i.alt = `${p.b} ${p.n}`; i.loading = 'lazy'; i.width = 56; i.height = 56; w.append(i); return w;
+  };
+  const brandLine = (p: P) => { const b = el('span', 'rt-by'); if (p.ph) b.append(img(p.bk, p.b)); else b.textContent = p.b; return b; };
   const fill = (t: string, v: Record<string, string>) => t.replace(/\{(\w)\}/g, (_, x) => v[x] ?? '');
   const chosen: string[] = [];
   let brand = '', sent = '';
@@ -78,11 +88,11 @@ const example = [pick('cerave', 'foaming facial'), pick('the-ordinary', 'niacina
     const shown = brand || q ? rows : rows.slice(0, 8);
     $('.rt-list').replaceChildren(...shown.map((p) => {
       const li = el('li', 'rt-p'), main = el('div', 'rt-p-main');
-      main.append(el('strong', '', p.n), el('span', 'rt-p-cat', S['cat_' + p.c] + (p.a.length ? ' · ' + p.a.filter((a) => a !== 'moisturizer').map((a) => S['a_' + a] + (p.st?.[a] ? ' ' + p.st[a] : '')).join(', ') : '')));
+      main.append(brandLine(p), el('strong', '', p.n), el('span', 'rt-p-cat', S['cat_' + p.c] + (p.a.length ? ' · ' + p.a.filter((a) => a !== 'moisturizer').map((a) => S['a_' + a] + (p.st?.[a] ? ' ' + p.st[a] : '')).join(', ') : '')));
       const btn = el('button', 'rt-add', chosen.includes(p.k) ? S.added : S.add) as HTMLButtonElement;
       btn.type = 'button'; btn.disabled = chosen.includes(p.k);
       btn.addEventListener('click', () => add(p.k));
-      li.append(img(p.bk, p.b), main, btn);
+      li.append(thumb(p), main, btn);
       return li;
     }));
     $('.rt-none').hidden = shown.length > 0;
@@ -97,7 +107,7 @@ const example = [pick('cerave', 'foaming facial'), pick('the-ordinary', 'niacina
     body.append(el('strong', '', p ? p.n : S['g_' + k]));
     if (alt) body.append(el('span', 'rt-alt', fill(S.alt, { x: label(alt) })));
     if (note) body.append(el('span', 'ing-note', S[note]));
-    if (p) li.append(img(p.bk, p.b));
+    if (p) { li.append(thumb(p)); body.prepend(brandLine(p)); }
     li.append(body);
     return li;
   }
@@ -108,7 +118,7 @@ const example = [pick('cerave', 'foaming facial'), pick('the-ordinary', 'niacina
     mine.hidden = !chosen.length;
     mine.querySelector('ul')!.replaceChildren(...chosen.map((k) => {
       const p = product(k), li = el('li', 'rt-chip');
-      if (p) li.append(img(p.bk, p.b));
+      if (p) li.append(p.ph ? thumb(p) : img(p.bk, p.b));
       li.append(el('span', '', p ? p.n : S['g_' + k]));
       const x = el('button', 'rt-x', '×'); x.setAttribute('aria-label', S.remove + ' ' + label(k));
       x.addEventListener('click', () => remove(k)); li.append(x);

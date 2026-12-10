@@ -40,6 +40,16 @@ Demande de Jérémy du 9 déc 2026 : chaque article suit les meilleures pratique
 - 8 à 20 sources, titres exacts, organismes officiels et revues uniquement.
 - Au moins 4 liens internes dans le texte, avec une ancre qui décrit la page visée.
 
+**Liens : règles (décidées le 10 déc 2026)**
+Un lien se justifie seulement si le lecteur, à cet endroit précis, a une raison de cliquer. Sinon, pas de lien.
+- *Vers nos outils.* Seulement quand le texte vient de poser la question que l'outil résout (« tu ne sais pas dans quel ordre mettre tes produits » → outil d'ordre de la routine). Un outil cité une fois par guide, pas en boucle. Ancre = ce que fait l'outil, jamais « clique ici ».
+- *Entre guides.* Uniquement vers une page qui répond à la question suivante du lecteur. Pas de liste « à lire aussi » en fin de texte en plus des liens du texte.
+- *Vers l'app.* Les trois encadrés du point 5 ci-dessous, pas davantage. Jamais au milieu d'une explication médicale, jamais en promesse de résultat.
+- *Vers les sources externes.* Chaque chiffre ou règle renvoie à sa source (organisme officiel, revue, notice). C'est ce qui nous distingue d'un article IA.
+- *Vers des produits.* Lien vers la page officielle de la marque seulement, jamais vers un revendeur ni un lien d'affiliation, et seulement quand le produit illustre un point du texte (un exemple de nettoyant au peroxyde de benzoyle). Au plus 3 produits nommés par guide, de marques différentes. Aucun classement « meilleur produit ».
+- Liens externes vers les sources et les marques : `rel="noopener"`, sans `nofollow` pour les organismes officiels.
+- Avant de publier, relis chaque lien : s'il pourrait être retiré sans que le lecteur y perde, retire-le.
+
 **Fraîcheur**
 - `updated` change uniquement quand le contenu change vraiment.
 - Le fichier `/llms.txt` et le sitemap se régénèrent seuls à chaque construction.
