@@ -81,6 +81,7 @@ Les 17 langues du site sont ouvertes au contenu. Les 4 outils existent dans les 
 2. **Demande par langue.** Interroge les suggestions Google pour l'anglais (gl=us), le français (gl=fr) et l'allemand (gl=de) :
    `curl -s -A 'Mozilla/5.0' 'https://suggestqueries.google.com/complete/search?client=firefox&hl=fr&gl=fr&q=REQUETE'`
    Note les formulations exactes que les gens tapent : elles donnent le titre, les intertitres et la FAQ. Une langue sans aucune suggestion pertinente n'a pas de version.
+   Pour les 14 autres langues, la demande se lit dans `seo/research/markets/all.csv` (≥ 300 recherches par mois sur le sujet) ; écris d'abord l'anglais, puis traduis-le dans ces langues en suivant `seo/i18n-source/BRIEF-guide-chin.md` comme modèle (un sous-agent Sonnet par groupe de 3 à 4 langues).
 3. **Sources.** Cherche et lis 8 à 20 sources. Pour PubMed, l'API E-utilities donne résumés et titres exacts (`esummary`, `efetch`). Relève les chiffres, la taille des études, et ce qui n'a aucune source.
 4. **Structure qui marche** (modèle : `src/content/guides/en/purging-vs-breakout.md`) :
    - la réponse dans le premier paragraphe, puis un tableau ;
@@ -118,6 +119,6 @@ Code dans `src/programmatic/`. Une page n'existe dans une langue que si la reche
 
 ## Ce qui est en ligne (au 9 déc 2026)
 
-Langues (10 déc 2026) : le site suit les 17 langues de l'app (`LANGS` dans `src/consts.ts`). Accueil, À propos et Technologie existent dans les 17 (textes dans `src/i18n/site/<langue>.json` pour les 14 nouvelles). Outils, guides et pages générées restent en anglais, français et allemand (`CONTENT_LANGS`) : **n'en crée pas dans une autre langue** sans feu vert de Jérémy, même si la recherche existe.
+Langues : le site suit les 17 langues de l'app (`LANGS` dans `src/consts.ts`). Accueil, À propos, Technologie et les 4 outils existent dans les 17. **Les guides sortent dans chaque langue où la demande existe**, selon la section « Langues : toutes ouvertes » plus haut (décision de Jérémy, confirmée le 11 déc 2026). `CONTENT_LANGS` ne concerne que les pages générées (ingrédients, paires) et la page Carrières : il ne limite pas les guides. Pour les liens d'un guide traduit vers une page qui n'existe qu'en anglais (autre guide, page ingrédient), garde l'URL anglaise.
 
 3 outils (`/tools/`), 53 pages générées (10 ingrédients, 10 paires), 1 guide (purge). Sitemap : 85 adresses. Autorité du domaine : 15. Concurrent direct qui applique la même méthode : skinli.me (446 guides, anglais seulement).

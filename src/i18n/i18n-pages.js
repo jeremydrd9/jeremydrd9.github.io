@@ -2,7 +2,7 @@
 (function () {
   var I = window.ACNETRACK_I18N = window.ACNETRACK_I18N || {};
   Object.assign(I.fr = I.fr || {}, {
-  "tech.meta.title": "Notre technologie | AcneTrack",
+  "tech.meta.title": "Analyse de peau par IA : comment marche le scan AcneTrack",
   "tech.meta.description": "Comment AcneTrack analyse ta peau : un scan du visage, un profil détaillé et plus de 20 facteurs, avec un logiciel médical certifié et l'IA d'AcneTrack.",
   "tech.eyebrow": "Technologie",
   "tech.h1": "Comment AcneTrack lit ta peau.",
@@ -69,7 +69,7 @@
   "car.where.h": "Postes ouverts"
 });
   Object.assign(I.de = I.de || {}, {
-  "tech.meta.title": "Unsere Technologie | AcneTrack",
+  "tech.meta.title": "Hautanalyse mit KI: So funktioniert der AcneTrack-Scan",
   "tech.meta.description": "Wie AcneTrack deine Haut analysiert: ein Gesichtsscan, ein detailliertes Profil und über 20 Faktoren, mit zertifizierter Medizinsoftware und der eigenen KI von AcneTrack.",
   "tech.eyebrow": "Technologie",
   "tech.h1": "Wie AcneTrack deine Haut liest.",

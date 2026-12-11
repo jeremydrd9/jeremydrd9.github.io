@@ -1,6 +1,7 @@
 export const SITE = 'https://acne-track.com';
-/* Langues du site = langues de l'app (17 depuis le 10 déc 2026). Les pages principales (accueil, à propos,
-   technologie) existent dans toutes ; outils, guides et pages générées seulement en anglais, français et allemand. */
+/* Langues du site = langues de l'app (17 depuis le 10 déc 2026). Accueil, à propos, technologie et outils existent
+   dans toutes ; un guide existe dans une langue dès que son fichier existe. CONTENT_LANGS : pages générées
+   (ingrédients, paires) et page Carrières seulement. */
 export const LANGS = ['en', 'fr', 'de', 'es', 'it', 'pt', 'nl', 'pl', 'sv', 'da', 'nb', 'fi', 'cs', 'ro', 'el', 'he', 'ko'] as const;
 export type Lang = (typeof LANGS)[number];
 export const CONTENT_LANGS = ['en', 'fr', 'de'] as const;
