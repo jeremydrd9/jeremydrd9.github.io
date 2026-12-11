@@ -19,7 +19,7 @@
       "topic": "Pimples on chin, forehead, cheeks: what the zone really tells you",
       "queries": "what causes acne on chin; what causes acne on forehead; acne types and face zones; bouton menton signification; pickel am kinn bedeutung",
       "cluster": "condition",
-      "status": "todo",
+      "status": "done",
       "source": "pushrank",
       "semrush": {
         "fr": [
@@ -33,7 +33,14 @@
           "pickel am kinn bedeutung"
         ]
       },
-      "langs_with_demand": "de 4400, br 3600, mx 2400, pl 1600, fr 1000, es 1000, nl 880, se 880"
+      "langs_with_demand": "de 4400, br 3600, mx 2400, pl 1600, fr 1000, es 1000, nl 880, se 880",
+      "date": "2026-12-11",
+      "urls": [
+        "/guides/acne-on-chin-forehead-cheeks/",
+        "/fr/guides/bouton-menton-front-joues-signification/",
+        "/de/guides/pickel-kinn-stirn-wangen-bedeutung/"
+      ],
+      "note": "EN/FR/DE seulement. Demande aussi en pt-BR, es-MX, pl, nl, sv (langs_with_demand) : versions à faire, mais les guides n'existent pas encore dans ces langues (CONTENT_LANGS = en, fr, de, hub et libellés à vérifier)."
     },
     {
       "key": "creatine-acne",
