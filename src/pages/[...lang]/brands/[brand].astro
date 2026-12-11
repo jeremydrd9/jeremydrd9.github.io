@@ -1,0 +1,40 @@
+---
+import Article from '../../../layouts/Article.astro';
+import ProductList from '../../../components/ProductList.astro';
+import { BRANDS, PUBLISHED, SOURCES_COMEDO, brandUrl } from '../../../programmatic/products';
+
+/* Une page par marque présente dans la base (anglais, lot test). */
+export async function getStaticPaths() {
+  return BRANDS.map((b) => ({ params: { lang: undefined, brand: b.key }, props: { b } }));
+}
+const { b } = Astro.props as { b: (typeof BRANDS)[number] };
+const n = b.products.length;
+const clean = b.products.filter((p) => p.pore === 'ok' || p.pore === 'low').length;
+const treat = b.products.filter((p) => p.acneActives.length).length;
+const fungalSafe = b.products.filter((p) => p.fungal === 'safe').length;
+const date = new Date(PUBLISHED);
+const lead = `We checked the ingredient lists of ${n} ${b.name} product${n > 1 ? 's' : ''} for acne-prone skin: ${clean} of ${n} have no or low pore-clogging risk, ${treat} contain an ingredient that treats acne, and ${fungalSafe} have no known fungal acne trigger.`;
+const others = BRANDS.filter((x) => x.key !== b.key).slice(0, 10);
+---
+<Article lang="en" path={brandUrl(b.key)} alternates={{ en: brandUrl(b.key) }} kind="guide"
+  title={`Is ${b.name} Good for Acne? ${n} Products Checked`} description={`${b.name} for acne-prone skin: pore-clogging ingredients, fungal acne safety and acne actives in ${n} popular products, checked against published studies.`}
+  h1={`Is ${b.name} good for acne-prone skin?`} lead={lead} published={date} updated={date}
+  crumbs={[{ name: 'Products', url: '/products/' }]} sources={SOURCES_COMEDO}
+  related={others.map((x) => ({ title: x.name, url: brandUrl(x.key) }))}>
+  <div class="pd-card pd-card-brand">
+    <div class="pd-img"><img class="pd-logo" src={b.products[0].logo} alt={b.name} width="96" height="96"></div>
+    <div class="pd-main">
+      <p class="pd-name">{b.name}</p>
+      <div class="pd-scores">
+        <div class="pd-score"><span class="pd-l">Products checked</span><b>{n}</b></div>
+        <div class="pd-score"><span class="pd-l">No or low pore risk</span><b>{clean} of {n}</b></div>
+        <div class="pd-score"><span class="pd-l">Treat acne</span><b>{treat} of {n}</b></div>
+        <div class="pd-score"><span class="pd-l">No fungal acne trigger</span><b>{fungalSafe} of {n}</b></div>
+      </div>
+    </div>
+  </div>
+  <h2>{b.name} products for acne-prone skin</h2>
+  <ProductList items={[...b.products].sort((x, y) => y.score - x.score)} />
+  <h2>How we check</h2>
+  <p>Each product is checked from its official ingredient list with the same rules as our free tools: pore-clogging ratings from published lab tests, ingredients that fed the fungal acne yeast in lab cultures, and ingredients with clinical evidence against acne. We do not use reviews or ratings, and no brand pays to appear.</p>
+</Article>

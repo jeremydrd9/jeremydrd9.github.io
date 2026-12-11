@@ -1,0 +1,32 @@
+---
+import Article from '../../../layouts/Article.astro';
+import ProductList from '../../../components/ProductList.astro';
+import { LIVE_CATS, PUBLISHED, SOURCES_COMEDO, catProducts, catUrl } from '../../../programmatic/products';
+
+/* « Meilleurs X pour une peau acnéique » : classement transparent, calculé sur les ingrédients. */
+export async function getStaticPaths() {
+  return LIVE_CATS.map((c) => ({ params: { lang: undefined, cat: c.slug }, props: { c } }));
+}
+const { c } = Astro.props as { c: (typeof LIVE_CATS)[number] };
+const items = catProducts(c);
+const top = items.slice(0, 3).map((p) => `${p.brand} ${p.name}`);
+const date = new Date(PUBLISHED);
+const others = LIVE_CATS.filter((x) => x.slug !== c.slug);
+---
+<Article lang="en" path={catUrl(c)} alternates={{ en: catUrl(c) }} kind="guide"
+  title={c.title} description={`${items.length} popular ${c.noun} ranked for acne-prone skin by their ingredients: pore cloggers, fungal acne triggers and acne actives. No reviews, no paid placement.`}
+  h1={c.h1} lead={`We ranked ${items.length} popular ${c.noun} by what is in them, not by marketing. At the top: ${top.join(', ')}.`}
+  published={date} updated={date} crumbs={[{ name: 'Products', url: '/products/' }]} sources={SOURCES_COMEDO}
+  related={others.map((x) => ({ title: x.h1, url: catUrl(x) }))}>
+  <ProductList items={items} rank />
+  <h2>How this ranking works</h2>
+  <p>Each product gets points from its official ingredient list. An ingredient with clinical evidence against acne (benzoyl peroxide, salicylic acid, adapalene, retinol, azelaic acid, AHA, niacinamide) adds the most. No pore-clogging ingredient rated 3 or more adds points, and an ingredient rated 4 or 5 high in the list of a leave-on product takes points away. No known fungal acne trigger adds a point.</p>
+  <p>The ranking says nothing about texture, price or how your own skin reacts. Two products close in the list are equally good choices. Formulas change, so check the list on your package.</p>
+  <h2>What to look for</h2>
+  <ul>
+    <li>A product you leave on the skin matters more than one you rinse off after a minute.</li>
+    <li>An ingredient near the top of the list makes up a bigger share of the formula than one at the end.</li>
+    <li>Pore-clogging ratings come from rabbit ear tests, which overestimate the risk on human skin: use them to choose, not to fear a product that works for you.</li>
+  </ul>
+  <p>Check any other product with the <a href="/tools/comedogenic-ingredient-checker/">pore-clogging ingredient checker</a> and the <a href="/tools/fungal-acne-safe-checker/">fungal acne safe checker</a>.</p>
+</Article>

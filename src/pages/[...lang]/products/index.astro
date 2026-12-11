@@ -1,0 +1,23 @@
+---
+import Article from '../../../layouts/Article.astro';
+import ProductList from '../../../components/ProductList.astro';
+import { BRANDS, LIVE_CATS, PRODUCTS, PUBLISHED, SOURCES_COMEDO, brandUrl, catProducts, catUrl } from '../../../programmatic/products';
+
+export async function getStaticPaths() { return [{ params: { lang: undefined } }]; }
+const date = new Date(PUBLISHED);
+---
+<Article lang="en" path="/products/" alternates={{ en: '/products/' }} kind="guide"
+  title="Acne-Safe Skincare Products: Ingredient Check of Popular Brands"
+  description={`${PRODUCTS.length} popular skincare products checked for acne-prone skin: pore-clogging ingredients, fungal acne safety and acne actives. No reviews, no paid placement.`}
+  h1="Skincare products checked for acne-prone skin" lead={`${PRODUCTS.length} popular products from ${BRANDS.length} brands, checked from their official ingredient lists with the rules of our free tools.`}
+  published={date} updated={date} crumbs={[]} sources={SOURCES_COMEDO}>
+  <h2>By type</h2>
+  <ul class="poplinks">{LIVE_CATS.map((c) => <li><a href={catUrl(c)}>{c.h1} ({catProducts(c).length})</a></li>)}</ul>
+  <h2>By brand</h2>
+  <ul class="poplinks">{BRANDS.map((b) => <li><a href={brandUrl(b.key)}>{b.name} ({b.products.length})</a></li>)}</ul>
+  {LIVE_CATS.map((c) => <>
+    <h2>{c.h1.replace(/^Best /, '').replace(/^./, (x) => x.toUpperCase())}</h2>
+    <ProductList items={catProducts(c).slice(0, 5)} />
+    <p><a href={catUrl(c)}>All {c.noun}</a></p>
+  </>)}
+</Article>

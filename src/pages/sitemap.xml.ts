@@ -4,6 +4,7 @@ import { LEGACY_PAGES, legacyUrl } from '../lib/legacy';
 import { alternatesOf, entryLang, entryUrl, published } from '../lib/content';
 import * as ing from '../programmatic/ingredients';
 import * as mix from '../programmatic/pairs';
+import * as prod from '../programmatic/products';
 
 type Url = { loc: string; lastmod: string; priority: number; alternates: Partial<Record<Lang, string>> };
 
@@ -31,6 +32,12 @@ export const GET: APIRoute = async () => {
   // Pages générées : une par ingrédient et par paire d'actifs, dans les langues où elles existent.
   for (const t of ing.TOPICS) for (const l of LANGS) if (t[l]) urls.push({ loc: ing.topicUrl(t, l), lastmod: ing.PUBLISHED, priority: 0.6, alternates: ing.alternates(t) });
   for (const p of mix.PAIRS) for (const l of p.langs) urls.push({ loc: mix.pairUrl(p, l), lastmod: mix.PUBLISHED, priority: 0.6, alternates: mix.alternates(p) });
+  // Pages produit, marque et classement (anglais, lot test du 11 déc 2026).
+  const one = (loc: string, priority: number) => urls.push({ loc, lastmod: prod.PUBLISHED, priority, alternates: { en: loc } });
+  one('/products/', 0.7);
+  for (const c of prod.LIVE_CATS) one(prod.catUrl(c), 0.7);
+  for (const b of prod.BRANDS) one(prod.brandUrl(b.key), 0.5);
+  for (const p of prod.PRODUCTS) one(prod.productUrl(p), 0.5);
   const body = urls.map((u) => {
     const alts = Object.keys(u.alternates).length > 1
       ? [...Object.entries(u.alternates).map(([l, p]) => `    <xhtml:link rel="alternate" hreflang="${l}" href="${SITE + p}"/>`),

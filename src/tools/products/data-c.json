@@ -1,0 +1,847 @@
+{
+  "products": [
+    {
+      "id": "cerave-moisturizing-cream",
+      "brand": "CeraVe",
+      "brandKey": "cerave",
+      "name": "Moisturizing Cream",
+      "market": "US",
+      "category": "moisturizer",
+      "actives": [
+        "ha",
+        "moisturizer"
+      ],
+      "strength": {},
+      "spf": null,
+      "texture": "cream",
+      "inci": "aqua/water, glycerin, cetearyl alcohol, caprylic/capric triglyceride, cetyl alcohol, ceteareth-20, petrolatum, potassium phosphate, ceramide np, ceramide ap, ceramide eop, carbomer, dimethicone, behentrimonium methosulfate, sodium lauroyl lactylate, sodium hyaluronate, cholesterol, phenoxyethanol, disodium edta, dipotassium phosphate, tocopherol, phytosphingosine, xanthan gum, ethylhexylglycerin",
+      "source": "https://www.target.com/p/cerave-moisturizing-face-38-body-cream-with-pump-for-normal-to-dry-skin-16-fl-oz/-/A-49118387",
+      "sourceType": "retailer",
+      "checked": "2026-12-11",
+      "textureInferred": true
+    },
+    {
+      "id": "cerave-daily-moisturizing-lotion",
+      "brand": "CeraVe",
+      "brandKey": "cerave",
+      "name": "Daily Moisturizing Lotion",
+      "market": "US",
+      "category": "moisturizer",
+      "actives": [
+        "ha",
+        "moisturizer"
+      ],
+      "strength": {},
+      "spf": null,
+      "texture": "lotion",
+      "inci": "aqua/water/eau, glycerin, caprylic/capric triglyceride, cetearyl alcohol, cetyl alcohol, potassium phosphate, ceramide np, ceramide ap, ceramide eop, carbomer, dimethicone, ceteareth-20, behentrimonium methosulfate, methylparaben, sodium lauroyl lactylate, cholesterol, disodium edta, dipotassium phosphate, propylparaben, hydrolyzed hyaluronic acid, phytosphingosine, xanthan gum, polysorbate 20, polyglyceryl-3 diisostearate",
+      "source": "https://www.target.com/p/cerave-daily-moisturizing-face-and-body-lotion-for-normal-to-dry-skin/-/A-81616340",
+      "sourceType": "retailer",
+      "checked": "2026-12-11",
+      "textureInferred": true
+    },
+    {
+      "id": "cerave-oil-control-gel-cream",
+      "brand": "CeraVe",
+      "brandKey": "cerave",
+      "name": "Oil Control Face Gel Cream",
+      "market": "US",
+      "category": "moisturizer",
+      "actives": [
+        "niacinamide",
+        "ha",
+        "moisturizer"
+      ],
+      "strength": {},
+      "spf": null,
+      "texture": "gel",
+      "inci": "aqua/water, niacinamide, glycerin, cetearyl isononanoate, c14-22 alcohols, isopropyl myristate, zea mays starch/corn starch, ceramide np, ceramide ap, ceramide eop, carbomer, cetearyl alcohol, behentrimonium methosulfate, triethyl citrate, silica, sodium hydroxide, sodium hyaluronate, sodium lauroyl lactylate, cholesterol, phenoxyethanol, citric acid, caprylyl glycol, trisodium ethylenediamine disuccinate, xanthan gum, phytosphingosine, polyacrylate crosspolymer-6, benzoic acid, c12-20 alkyl glucoside",
+      "source": "https://www.target.com/p/cerave-oil-control-face-gel-cream-3oz/-/A-91386849",
+      "sourceType": "retailer",
+      "checked": "2026-12-11",
+      "textureInferred": true
+    },
+    {
+      "id": "cerave-skin-renewing-night-cream",
+      "brand": "CeraVe",
+      "brandKey": "cerave",
+      "name": "Skin Renewing Night Cream",
+      "market": "US",
+      "category": "moisturizer",
+      "actives": [
+        "niacinamide",
+        "ha",
+        "moisturizer"
+      ],
+      "strength": {},
+      "spf": null,
+      "texture": "cream",
+      "inci": "aqua/water, glycerin, caprylic/capric triglyceride, butyrospermum parkii butter/shea butter, dimethicone/vinyl dimethicone crosspolymer, cyclopentasiloxane, glyceryl stearate se, cetyl alcohol, dimethicone, saccharide isomerate, stearic acid, palmitic acid, glycine soja sterols/soybean sterols, allantoin, ceramide np, ceramide ap, ceramide eop, carbomer, niacinamide, cetearyl alcohol, behentrimonium methosulfate, sodium hydroxide, myristic acid, sodium lauroyl lactylate, sodium benzoate, sodium citrate, sodium hyaluronate, cholesterol, phenoxyethanol, tocopherol, tripeptide-1, laureth-9, citric acid, caprooyl tetrapeptide-3, biosaccharide gum-1, phytosphingosine, xanthan gum, dextran, ethylhexylglycerin, butylene glycol",
+      "source": "https://www.target.com/p/cerave-skin-renewing-night-cream-face-moisturizer-1-7-fl-oz/-/A-16600973",
+      "sourceType": "retailer",
+      "checked": "2026-12-11",
+      "textureInferred": true
+    },
+    {
+      "id": "cetaphil-daily-oil-free-hydrating-lotion",
+      "brand": "Cetaphil",
+      "brandKey": "cetaphil",
+      "name": "Daily Oil-Free Hydrating Lotion with Hyaluronic Acid",
+      "market": "US",
+      "category": "moisturizer",
+      "actives": [
+        "ha",
+        "moisturizer"
+      ],
+      "strength": {},
+      "spf": null,
+      "texture": "lotion",
+      "inci": "Water, Dicaprylyl Carbonate, Hydroxyethyl Urea, Cyclopentasiloxane, Glycerin, Glyceryl Stearate, PEG-100 Stearate, Hydrolyzed Hyaluronic Acid, Sodium Hydroxide, Homarine HCl, Sodium PCA, Cetyl Alcohol, Caprylyl Glycol, Phenoxyethanol, Acrylates/C10-30 Alkyl Acrylate Crosspolymer, Erythritol",
+      "source": "https://www.cetaphil.com/moisturizers/daily-oil-free-hydrating-lotion/302993889038.html",
+      "sourceType": "brand",
+      "checked": "2026-12-11",
+      "textureInferred": true
+    },
+    {
+      "id": "cetaphil-daily-facial-moisturizer-spf-35",
+      "brand": "Cetaphil",
+      "brandKey": "cetaphil",
+      "name": "Daily Facial Moisturizer with Sunscreen SPF 35",
+      "market": "US",
+      "category": "sunscreen",
+      "actives": [
+        "niacinamide",
+        "moisturizer"
+      ],
+      "strength": {},
+      "spf": 35,
+      "texture": "lotion",
+      "inci": "Active ingredients: Avobenzone 2.8%, Homosalate 9.5%, Octisalate 4.8%, Octocrylene 7%. Inactive ingredients: Water, Glycerin, Dipropylene Glycol, Panthenol (Vitamin B5), Ethylhexyl Methoxycrylene, Isopropyl Palmitate, Silica, Niacinamide, Cetearyl Olivate, Cetearyl Alcohol, Glyceryl Stearate, Potassium Cetyl Phosphate, Sorbitan Olivate, Tocopheryl Acetate (Vitamin E Acetate), Caprylyl Glycol, Acrylates/C10-30 Alkyl Acrylate Crosspolymer, Palmitic Acid, Ethylhexylglycerin, Leontopodium (Edelweiss) Extract, Stearic Acid, 1,2-Hexanediol, Oryza Sativa (Rice) Lees Extract, Propanediol, Sodium Hydroxide, Adenosine, Potassium Sorbate, Sodium Benzoate, Citric Acid, Myristic Acid, Buddleja Davidii (Summer Lilac) Leaf Extract, Thymus Vulgaris (Thyme) Leaf Extract, Tocopherol (Vitamin E)",
+      "source": "https://www.cetaphil.com/us/products/product-categories/all-moisturizers/daily-facial-moisturizer-spf-35/302994113002.html",
+      "sourceType": "brand",
+      "checked": "2026-12-11",
+      "textureInferred": true
+    },
+    {
+      "id": "cetaphil-daily-facial-cleanser",
+      "brand": "Cetaphil",
+      "brandKey": "cetaphil",
+      "name": "Daily Facial Cleanser",
+      "market": "US",
+      "category": "cleanser",
+      "actives": [
+        "niacinamide"
+      ],
+      "strength": {},
+      "spf": null,
+      "texture": "gel",
+      "inci": "Water, Glycerin, Cocamidopropyl Betaine, Disodium Laureth Sulfosuccinate, Sodium Cocoamphoacetate, Panthenol, Niacinamide, Pantolactone, Acrylates/C10-30 Alkyl Acrylate Crosspolymer, Sodium Benzoate, Masking Fragrance, Sodium Chloride, Citric Acid",
+      "source": "https://prod.cetaphil.com/products/product-categories/all-cleansers/daily-facial-cleanser/302993927341.html",
+      "sourceType": "brand",
+      "checked": "2026-12-11",
+      "textureInferred": true
+    },
+    {
+      "id": "vanicream-gentle-facial-cleanser",
+      "brand": "Vanicream",
+      "brandKey": "vanicream",
+      "name": "Gentle Facial Cleanser for Sensitive Skin",
+      "market": "US",
+      "category": "cleanser",
+      "actives": [],
+      "strength": {},
+      "spf": null,
+      "texture": "gel",
+      "inci": "water, glycerin, coco-glucoside, sodium cocoyl glycinate, acrylates copolymer, caprylyl glycol, mica, sodium chloride, 1,2-hexanediol, titanium dioxide, sodium hydroxide, disodium edta",
+      "source": "https://www.target.com/p/vanicream-gentle-facial-cleanser-for-sensitive-skin-unscented/-/A-95032460",
+      "sourceType": "retailer",
+      "checked": "2026-12-11",
+      "textureInferred": true
+    },
+    {
+      "id": "vanicream-daily-facial-moisturizer",
+      "brand": "Vanicream",
+      "brandKey": "vanicream",
+      "name": "Daily Facial Moisturizer with Hyaluronic Acid & Ceramides",
+      "market": "US",
+      "category": "moisturizer",
+      "actives": [
+        "ha",
+        "moisturizer"
+      ],
+      "strength": {},
+      "spf": null,
+      "texture": "lotion",
+      "inci": "purified water, squalane, glycerin, pentylene glycol, polyglyceryl-2 stearate, glyceryl stearate, stearyl alcohol, hyaluronic acid, ceramide eop, ceramide ng, ceramide np, ceramide as, ceramide ap, carnosine, hydrogenated lecithin, phytosterols, caprylyl glycol, polyacrylate crosspolymer-11, 1,2-hexanediol",
+      "source": "https://www.target.com/p/vanicream-daily-facial-moisturizer-for-sensitive-skin-3-fl-oz/-/A-80038093",
+      "sourceType": "retailer",
+      "checked": "2026-12-11",
+      "textureInferred": true
+    },
+    {
+      "id": "vanicream-vitamin-c-face-serum",
+      "brand": "Vanicream",
+      "brandKey": "vanicream",
+      "name": "Vitamin C Face Serum with Ceramides",
+      "market": "US",
+      "category": "serum",
+      "actives": [
+        "vitc"
+      ],
+      "strength": {},
+      "spf": null,
+      "texture": "serum",
+      "inci": "water, glycerin, diisooctyl succinate, tetrahexyldecyl ascorbate, pentylene glycol, polyglyceryl-2 stearate, carnosine, ceramide np, ceramide eop, ceramide ap, ceramide ng, ceramide as, phytosterols, glyceryl stearate, stearyl alcohol, hydrogenated lecithin, 1,2-hexanediol, polyacrylate crosspolymer-6, citric acid, caprylyl glycol",
+      "source": "https://www.target.com/p/vanicream-vitamin-c-face-serum-1-2-fl-oz/-/A-86668315",
+      "sourceType": "retailer",
+      "checked": "2026-12-11",
+      "textureInferred": true
+    },
+    {
+      "id": "neutrogena-hydro-boost-hydrating-facial-cleanser",
+      "brand": "Neutrogena",
+      "brandKey": "neutrogena",
+      "name": "Hydro Boost Hydrating Facial Cleanser, Fragrance Free",
+      "market": "US",
+      "category": "cleanser",
+      "actives": [
+        "ha"
+      ],
+      "strength": {},
+      "spf": null,
+      "texture": "gel",
+      "inci": "water, glycerin, cocamidopropyl hydroxysultaine, sodium cocoyl isethionate, sodium methyl cocoyl taurate, sodium chloride, sodium hydrolyzed potato starch dodecenylsuccinate, potassium acrylates copolymer, hydroxyacetophenone, phenoxyethanol, linoleamidopropyl pg-dimonium chloride phosphate, polyquaternium-10, sodium hydroxide, disodium edta, citric acid, ethylhexylglycerin, hydrolyzed hyaluronic acid",
+      "source": "https://www.target.com/p/neutrogena-hydro-boost-hydrating-gel-cleanser-fragrance-free/-/A-94991139",
+      "sourceType": "retailer",
+      "checked": "2026-12-11",
+      "textureInferred": true
+    },
+    {
+      "id": "neutrogena-hydro-boost-gentle-exfoliating-cleanser",
+      "brand": "Neutrogena",
+      "brandKey": "neutrogena",
+      "name": "Hydro Boost Gentle Exfoliating Daily Facial Cleanser",
+      "market": "US",
+      "category": "cleanser",
+      "actives": [
+        "aha",
+        "ha"
+      ],
+      "strength": {},
+      "spf": null,
+      "texture": "gel",
+      "inci": "water, sodium c14-16 olefin sulfonate, cocamidopropyl hydroxysultaine, glycerin, sodium hydrolyzed potato starch dodecenylsuccinate, acrylates crosspolymer-4, cellulose, polysorbate 20, citric acid, sodium benzoate, glycolic acid, fragrance, lactic acid, sodium hydroxide, disodium edta, carica papaya (papaya) fruit extract, hydrolyzed hyaluronic acid",
+      "source": "https://www.target.com/p/neutrogena-hydro-boost-gentle-exfoliating-daily-facial-cleanser-with-hyaluronic-acid-5oz/-/A-52297347",
+      "sourceType": "retailer",
+      "checked": "2026-12-11",
+      "textureInferred": true
+    },
+    {
+      "id": "neutrogena-rapid-clear-stubborn-acne-spot-gel",
+      "brand": "Neutrogena",
+      "brandKey": "neutrogena",
+      "name": "Rapid Clear Stubborn Acne Spot Gel",
+      "market": "US",
+      "category": "spot",
+      "actives": [
+        "bpo"
+      ],
+      "strength": {
+        "bpo": "10%"
+      },
+      "spf": null,
+      "texture": "gel",
+      "inci": "Active ingredient: Benzoyl Peroxide 10.0%. Inactive ingredients: water, carbomer homopolymer type b, hydroxypropyl methylcellulose, benzyl alcohol, disodium edta, laureth-4, citric acid, sodium hydroxide",
+      "source": "https://www.target.com/p/neutrogena-rapid-clear-stubborn-acne-spot-treatment-gel-with-maximum-strength-for-acne-prone-skin-1-oz/-/A-16600132",
+      "sourceType": "retailer",
+      "checked": "2026-12-11",
+      "textureInferred": true
+    },
+    {
+      "id": "neutrogena-oil-free-acne-stress-control-toner",
+      "brand": "Neutrogena",
+      "brandKey": "neutrogena",
+      "name": "Oil-Free Acne Stress Control Triple-Action Toner",
+      "market": "US",
+      "category": "toner",
+      "actives": [
+        "salicylic"
+      ],
+      "strength": {
+        "salicylic": "2%"
+      },
+      "spf": null,
+      "texture": "water",
+      "inci": "Active ingredient: Salicylic Acid 2.0%. Inactive ingredients: water, alcohol denat., butylene glycol, ppg-5-ceteth-20, c12-15 alkyl lactate, fragrance, sodium citrate, cocamidopropyl pg-dimonium chloride phosphate, peg/ppg-20/6 dimethicone, sodium hydroxide, benzalkonium chloride, cetyl lactate, sodium benzotriazolyl butylphenol sulfonate, disodium edta, camellia sinensis leaf extract, glycerin, cucumis sativus (cucumber) fruit extract, yellow 5, blue 1, green 5",
+      "source": "https://www.target.com/p/neutrogena-oil-free-acne-stress-control-triple-action-toner-with-green-tea-38-cucumber-extract-8-fl-oz/-/A-11537216",
+      "sourceType": "retailer",
+      "checked": "2026-12-11",
+      "textureInferred": true
+    },
+    {
+      "id": "neutrogena-rapid-clear-maximum-strength-acne-pads",
+      "brand": "Neutrogena",
+      "brandKey": "neutrogena",
+      "name": "Rapid Clear Maximum Strength Acne Face Pads",
+      "market": "US",
+      "category": "exfoliant",
+      "actives": [
+        "salicylic"
+      ],
+      "strength": {
+        "salicylic": "2%"
+      },
+      "spf": null,
+      "texture": "liquid",
+      "inci": "Active ingredient: Salicylic Acid 2.0%. Inactive ingredients: water, alcohol denat., butylene glycol, ppg-5-ceteth-20, c12-15 alkyl lactate, sodium citrate, cocamidopropyl pg-dimonium chloride phosphate, fragrance, peg/ppg-20/6 dimethicone, sodium hydroxide, benzalkonium chloride, cetyl lactate, disodium edta",
+      "source": "https://www.target.com/p/neutrogena-rapid-clear-maximum-strength-acne-face-pads-for-acne-prone-skin-60-ct/-/A-11536488",
+      "sourceType": "retailer",
+      "checked": "2026-12-11",
+      "textureInferred": true
+    },
+    {
+      "id": "neutrogena-ultra-sheer-moisturizing-face-sunscreen-serum-spf-60",
+      "brand": "Neutrogena",
+      "brandKey": "neutrogena",
+      "name": "Ultra Sheer Moisturizing Face Sunscreen Serum SPF 60+",
+      "market": "US",
+      "category": "sunscreen",
+      "actives": [],
+      "strength": {},
+      "spf": 60,
+      "texture": "serum",
+      "inci": "Active ingredients: avobenzone 3.0%, homosalate 13.5%, octisalate 5.0%, octocrylene 10.0%. Inactive ingredients: water, butyloctyl salicylate, glycerin, alcohol denat, silica, dimethicone, aluminum starch octenylsuccinate, polyurethane-62, phenoxyethanol, pentylene glycol, sodium acryloyldimethyltaurate/vp crosspolymer, acrylates/dimethicone copolymer, glyceryl stearate, chlorphenesin, styrene/acrylates copolymer, tocopheryl acetate, disodium edta, trideceth-6, sodium hydroxide",
+      "source": "https://www.target.com/p/neutrogena-ultra-sheer-moisturizing-face-sunscreen-serum-spf-60-1-7-fl-oz/-/A-83752845",
+      "sourceType": "retailer",
+      "checked": "2026-12-11",
+      "textureInferred": true
+    },
+    {
+      "id": "la-roche-posay-effaclar-dual-action-acne-face-wash",
+      "brand": "La Roche-Posay",
+      "brandKey": "la-roche-posay",
+      "name": "Effaclar Dual Action Acne Face Wash with 4% Benzoyl Peroxide",
+      "market": "US",
+      "category": "cleanser",
+      "actives": [
+        "bpo",
+        "niacinamide",
+        "ha"
+      ],
+      "strength": {
+        "bpo": "4%"
+      },
+      "spf": null,
+      "texture": "gel",
+      "inci": "Active ingredient: benzoyl peroxide (4%). Inactive ingredients: water, glycerin, propylene glycol, cocamidopropyl hydroxysultaine, sodium c14-16 olefin sulfonate, xanthan gum, potassium hydroxide, sodium chloride, sodium citrate, niacinamide, sodium hyaluronate, capryloyl salicylic acid, propanediol, diethylhexyl sodium sulfosuccinate, carbomer, benzoic acid, pentylene glycol, sodium hydroxide, glycolic acid, tetrasodium edta, trisodium ethylenediamine disuccinate, citric acid",
+      "source": "https://www.target.com/p/la-roche-posay-effaclar-duo-dual-action-acne-cleanser-6-7-fl-oz/-/A-91940715",
+      "sourceType": "retailer",
+      "checked": "2026-12-11",
+      "textureInferred": true
+    },
+    {
+      "id": "la-roche-posay-effaclar-bpo-multi-acne-treatment",
+      "brand": "La Roche-Posay",
+      "brandKey": "la-roche-posay",
+      "name": "Effaclar BPO Multi Acne Treatment (5.5% Benzoyl Peroxide)",
+      "market": "US",
+      "category": "treatment",
+      "actives": [
+        "bpo"
+      ],
+      "strength": {
+        "bpo": "5.5%"
+      },
+      "spf": null,
+      "texture": "cream",
+      "inci": "Active ingredient: benzoyl peroxide (5.5%). Inactive ingredients: water, glycerin, pentylene glycol, carbomer, silica, tocopheryl acetate, sodium citrate, sodium hydroxide, sodium metabisulfite, diethylhexyl sodium sulfosuccinate, phenoxyethanol, epilobium angustifolium flower/leaf/stem extract, propanediol, acrylates/c10-30 alkyl acrylate crosspolymer, disodium edta, potassium hydroxide",
+      "source": "https://www.target.com/p/la-roche-posay-effaclar-bpo-multi-acne-treatment-0-7-fl-oz/-/A-94872991",
+      "sourceType": "retailer",
+      "checked": "2026-12-11",
+      "textureInferred": true
+    },
+    {
+      "id": "la-roche-posay-effaclar-clarifying-solution-toner",
+      "brand": "La Roche-Posay",
+      "brandKey": "la-roche-posay",
+      "name": "Effaclar Clarifying Solution Salicylic Acid Toner",
+      "market": "US",
+      "category": "toner",
+      "actives": [
+        "salicylic",
+        "aha"
+      ],
+      "strength": {
+        "salicylic": "0.5%"
+      },
+      "spf": null,
+      "texture": "water",
+      "inci": "Active ingredient: salicylic acid (0.5%). Inactive ingredients: water, alcohol denat., propanediol, glycolic acid, sodium hydroxide, capryloyl glycine, phenoxyethanol, benzyl alcohol, ppg-26-buteth-26, peg-40 hydrogenated castor oil, menthol, tremella fuciformis polysaccharide, butylene glycol, ophiopogon japonicus root extract, scutellaria baicalensis root extract",
+      "source": "https://www.target.com/p/la-roche-posay-effaclar-face-salicylic-acid-toner-clarifying-solution-with-medicated-formula-6-76oz/-/A-16601218",
+      "sourceType": "retailer",
+      "checked": "2026-12-11",
+      "textureInferred": true
+    },
+    {
+      "id": "la-roche-posay-toleriane-purifying-foaming-cleanser",
+      "brand": "La Roche-Posay",
+      "brandKey": "la-roche-posay",
+      "name": "Toleriane Purifying Facial Cleanser with Niacinamide",
+      "market": "US",
+      "category": "cleanser",
+      "actives": [
+        "niacinamide"
+      ],
+      "strength": {},
+      "spf": null,
+      "texture": "gel",
+      "inci": "aqua/water/eau, glycerin, coco-betaine, propanediol, sodium cocoyl glycinate, peg-120 methyl glucose dioleate, sodium hydroxide, sodium chloride, citric acid, ceramide np, niacinamide, disodium edta, hydroxyacetophenone, capryloyl glycine, caprylyl glycol, trisodium ethylenediamine disuccinate, pentylene glycol, acrylates copolymer, tocopherol",
+      "source": "https://www.target.com/p/la-roche-posay-toleriane-purifying-facial-cleanser-with-niacinamide-for-oily-skin/-/A-91969178",
+      "sourceType": "retailer",
+      "checked": "2026-12-11",
+      "textureInferred": true
+    },
+    {
+      "id": "la-roche-posay-cicaplast-baume-b5",
+      "brand": "La Roche-Posay",
+      "brandKey": "la-roche-posay",
+      "name": "Cicaplast Balm B5 Soothing Therapeutic Cream",
+      "market": "US",
+      "category": "moisturizer",
+      "actives": [
+        "moisturizer"
+      ],
+      "strength": {},
+      "spf": null,
+      "texture": "cream",
+      "inci": "Active ingredient: dimethicone (1%). Inactive ingredients: water, hydrogenated polyisobutene, dimethicone, glycerin, butyrospermum parkii (shea) butter, panthenol, zea mays (corn) starch, propanediol, butylene glycol, cetyl peg/ppg-10/1 dimethicone, trihydroxystearin, centella asiatica leaf extract, polymnia sonchifolia root juice, zinc gluconate, madecassoside, manganese gluconate, alpha-glucan oligosaccharide, silica, aluminum hydroxide, magnesium sulfate, mannose, capryloyl glycine, vitreoscilla ferment, citric acid, trisodium ethylenediamine disuccinate, lactobacillus, acetylated glycol stearate, maltodextrin, pentylene glycol, polyglyceryl-4 isostearate, tocopherol, pentaerythrityl tetra-di-butyl hydroxyhydrocinnamate, phenoxyethanol, titanium dioxide",
+      "source": "https://www.target.com/p/la-roche-posay-cicaplast-balm-vitamin-b5-soothing-therapeutic-cream-for-dry-skin-and-irritated-skin-unscented-1-35oz/-/A-50009971",
+      "sourceType": "retailer",
+      "checked": "2026-12-11",
+      "textureInferred": true
+    },
+    {
+      "id": "la-roche-posay-anthelios-ultra-light-fluid-spf-60",
+      "brand": "La Roche-Posay",
+      "brandKey": "la-roche-posay",
+      "name": "Anthelios Ultra-Light Fluid Face Sunscreen SPF 60",
+      "market": "US",
+      "category": "sunscreen",
+      "actives": [],
+      "strength": {},
+      "spf": 60,
+      "texture": "lotion",
+      "inci": "Active ingredients: avobenzone (3%), homosalate (10%), octisalate (5%), octocrylene (7%). Inactive ingredients: water, cyclopentasiloxane, alcohol denat., silica, dicaprylyl ether, styrene/acrylates copolymer, peg-30 dipolyhydroxystearate, dimethicone, cyclohexasiloxane, polymethylsilsesquioxane, nylon-12, dicaprylyl carbonate, diethylhexyl syringylidenemalonate, phenoxyethanol, lauryl peg/ppg-18/18 methicone, sodium chloride, caprylyl glycol, isostearyl alcohol, poly c10-30 alkyl acrylate, disteardimonium hectorite, p-anisic acid, caprylic/capric triglyceride, disodium edta, cassia alata leaf extract, maltodextrin, propylene carbonate, sodium dodecylbenzenesulfonate, tocopherol",
+      "source": "https://www.target.com/p/la-roche-posay-anthelios-sunscreen-ultra-light-fluid-face-sunscreen-oxybenzone-free-sunscreen-lotion-spf-60-1-7-fl-oz/-/A-14225600",
+      "sourceType": "retailer",
+      "checked": "2026-12-11",
+      "textureInferred": true
+    },
+    {
+      "id": "aveeno-calm-restore-oat-gel-moisturizer",
+      "brand": "Aveeno",
+      "brandKey": "aveeno",
+      "name": "Calm + Restore Facial Moisturizer for Sensitive Skin",
+      "market": "US",
+      "category": "moisturizer",
+      "actives": [
+        "moisturizer"
+      ],
+      "strength": {},
+      "spf": null,
+      "texture": "gel",
+      "inci": "water, glycerin, dimethicone, cetearyl olivate, avena sativa (oat) kernel flour, sorbitan olivate, polyacrylamide, synthetic beeswax, phenoxyethanol, c13-14 isoparaffin, butylene glycol, dimethicone crosspolymer, panthenol, chlorphenesin, dimethiconol, carbomer, laureth-7, chrysanthemum parthenium (feverfew) flower/leaf/stem juice, ethylhexylglycerin, sodium hydroxide, avena sativa (oat) kernel extract, centella asiatica extract",
+      "source": "https://www.target.com/p/aveeno-calm-restore-facial-moisturizer-for-sensitive-skin-fragrance-free-1-7-oz/-/A-80039286",
+      "sourceType": "retailer",
+      "checked": "2026-12-11",
+      "textureInferred": true
+    },
+    {
+      "id": "aveeno-calm-restore-face-cleanser",
+      "brand": "Aveeno",
+      "brandKey": "aveeno",
+      "name": "Calm + Restore Face Cleanser for Sensitive Skin",
+      "market": "US",
+      "category": "cleanser",
+      "actives": [
+        "ha"
+      ],
+      "strength": {},
+      "spf": null,
+      "texture": "gel",
+      "inci": "water, glycerin, butylene glycol, avena sativa (oat) kernel flour, polysorbate 20, poloxamer 188, zea mays (corn) starch, acrylates/c10-30 alkyl acrylate crosspolymer, caprylyl glycol, phenoxyethanol, disodium edta, ethylhexylglycerin, sodium polyacrylate, sodium hydroxide, chrysanthemum parthenium (feverfew) flower/leaf/stem juice, sodium hyaluronate",
+      "source": "https://www.target.com/p/aveeno-calm-restore-face-cleanser-for-sensitive-skin-with-nourishing-oat-38-feverfew-fragrance-free-7-8-fl-oz/-/A-80039294",
+      "sourceType": "retailer",
+      "checked": "2026-12-11",
+      "textureInferred": true
+    },
+    {
+      "id": "bubble-slam-dunk-hydrating-moisturizer",
+      "brand": "Bubble",
+      "brandKey": "bubble",
+      "name": "Slam Dunk Hydrating Moisturizer",
+      "market": "US",
+      "category": "moisturizer",
+      "actives": [
+        "moisturizer"
+      ],
+      "strength": {},
+      "spf": null,
+      "texture": "cream",
+      "inci": "aqua/water/eau, isononyl isononanoate, glycerin, heptyl undecylenate, glyceryl stearate citrate, caprylic/capric triglyceride, polyglyceryl-3 stearate, acrylates/c10-30 alkyl acrylate crosspolymer, aloe barbadensis leaf juice powder, anthemis nobilis flower extract, arginine, butyrospermum parkii (shea) butter, cetyl alcohol, glucose, hoya lacunosa flower extract, hydrogenated lecithin, hydrolyzed pea protein, oenothera biennis (evening primrose) oil, persea gratissima (avocado) oil, sodium chloride, sodium phytate, sodium succinate, tocopherol, tocopheryl acetate, phenoxyethanol",
+      "source": "https://www.target.com/p/bubble-skincare-slam-dunk-hydrating-moisturizer-1-7-fl-oz/-/A-92982135",
+      "sourceType": "retailer",
+      "checked": "2026-12-11",
+      "textureInferred": true
+    },
+    {
+      "id": "bubble-cloud-surf-water-cream-moisturizer",
+      "brand": "Bubble",
+      "brandKey": "bubble",
+      "name": "Cloud Surf Water Cream Moisturizer",
+      "market": "US",
+      "category": "moisturizer",
+      "actives": [
+        "moisturizer"
+      ],
+      "strength": {},
+      "spf": null,
+      "texture": "gel",
+      "inci": "water/aqua, caprylic/capric triglyceride, glycerin, cetyl ethylhexanoate, cetearyl alcohol, dicaprylyl carbonate, butylene glycol, glyceryl stearate, isododecane, maltodextrin, syringa vulgaris (lilac) extract, trifolium pratense (clover) flower extract, hibiscus sabdariffa flower extract, withania somnifera root extract, apium graveolens (celery) extract, hydroxyethyl acrylate/sodium acryloyldimethyl taurate copolymer, polyacrylate crosspolymer-6, ethylhexylglycerin, fructose, sorbitan isostearate, 1,2-hexanediol, biosaccharide gum-4, tocopherol, polylysine, potassium sorbate, citric acid, sodium benzoate, phenoxyethanol",
+      "source": "https://www.target.com/p/bubble-skincare-cloud-surf-water-cream-moisturizer-1-7-fl-oz/-/A-92982142",
+      "sourceType": "retailer",
+      "checked": "2026-12-11",
+      "textureInferred": true
+    },
+    {
+      "id": "skin1004-madagascar-centella-ampoule-foam-cleanser",
+      "brand": "SKIN1004",
+      "brandKey": "skin1004",
+      "name": "Madagascar Centella Ampoule Foam Cleanser",
+      "market": "US",
+      "category": "cleanser",
+      "actives": [
+        "ha"
+      ],
+      "strength": {},
+      "spf": null,
+      "texture": "foam",
+      "inci": "water, sodium cocoyl isethionate, glycerin, sodium methyl cocoyl taurate, coco-betaine, centella asiatica extract, potassium cocoyl glycinate, 1,2-hexanediol, potassium cocoate, potassium benzoate, polyquaternium-67, citric acid, sodium chloride, butylene glycol, dextrin, theobroma cacao (cocoa) extract, disodium edta, sodium acetate, sodium bicarbonate, coptis chinensis root extract, sodium hyaluronate, coccinia indica fruit extract, eclipta prostrata extract",
+      "source": "https://www.target.com/p/skin1004-madagascar-centella-ampoule-foam-face-cleanser-125ml/-/A-94590606",
+      "sourceType": "retailer",
+      "checked": "2026-12-11",
+      "textureInferred": true
+    },
+    {
+      "id": "biore-pore-refining-2-bha-exfoliating-serum-toner",
+      "brand": "Bioré",
+      "brandKey": "biore",
+      "name": "Pore Refining 2% BHA Exfoliating Face Serum and Toner",
+      "market": "US",
+      "category": "exfoliant",
+      "actives": [
+        "salicylic"
+      ],
+      "strength": {
+        "salicylic": "2%"
+      },
+      "spf": null,
+      "texture": "liquid",
+      "inci": "water, alcohol denat., butylene glycol, salicylic acid, glycerin, polysorbate 20, sodium hydroxide, sorbitol, carbomer, xanthan gum, hydroxyacetophenone, tetrasodium glutamate diacetate",
+      "source": "https://www.target.com/p/biore-pore-refining-2-bha-exfoliating-hydra-serum-4-fl-oz/-/A-95178491",
+      "sourceType": "retailer",
+      "checked": "2026-12-11",
+      "textureInferred": true
+    },
+    {
+      "id": "biore-uv-aqua-rich-lightweight-facial-moisturizer-spf-50",
+      "brand": "Bioré",
+      "brandKey": "biore",
+      "name": "UV Aqua Rich Lightweight Facial Moisturizer Sunscreen SPF 50",
+      "market": "US",
+      "category": "sunscreen",
+      "actives": [
+        "ha"
+      ],
+      "strength": {},
+      "spf": 50,
+      "texture": "lotion",
+      "inci": "Active ingredients: avobenzone 3.0%, homosalate 10.0%, octisalate 5.0%, octocrylene 5.0%. Inactive ingredients: water, alcohol denat., lauryl methacrylate/sodium methacrylate crosspolymer, diethylhexyl 2,6-naphthalate, glycerin, dextrin palmitate, dicaprylyl ether, acrylates/c10-30 alkyl acrylate crosspolymer, fragrance, glyceryl behenate, phenyl trimethicone, cetyl alcohol, sorbitan distearate, sodium hydroxide, stearoyl glutamic acid, arginine, disodium edta, sodium hyaluronate, phenoxyethanol, citral, geraniol, limonene, linalool",
+      "source": "https://www.target.com/p/biore-uv-aqua-rich-dermatologist-tested-oxybenzone-38-octinoxate-free-moisturizing-face-sunscreen-for-sensitive-skin-spf-50-1-7-fl-oz/-/A-89151953",
+      "sourceType": "retailer",
+      "checked": "2026-12-11",
+      "textureInferred": true
+    },
+    {
+      "id": "mario-badescu-drying-lotion",
+      "brand": "Mario Badescu",
+      "brandKey": "mario-badescu",
+      "name": "Drying Lotion",
+      "market": "US",
+      "category": "spot",
+      "actives": [
+        "salicylic"
+      ],
+      "strength": {},
+      "spf": null,
+      "texture": "lotion",
+      "inci": "isopropyl alcohol, aqua (water, eau), calamine, zinc oxide, titanium dioxide, sulfur, camphor, talc, glycerin, salicylic acid",
+      "source": "https://www.target.com/p/mario-badescu-skincare-drying-lotion-1-fl-oz-beauty-studio/-/A-82518999",
+      "sourceType": "retailer",
+      "checked": "2026-12-11",
+      "textureInferred": true
+    },
+    {
+      "id": "proactiv-solution-renewing-acne-cleanser",
+      "brand": "Proactiv",
+      "brandKey": "proactiv",
+      "name": "Solution Renewing Acne Cleanser",
+      "market": "US",
+      "category": "cleanser",
+      "actives": [
+        "bpo"
+      ],
+      "strength": {
+        "bpo": "2.5%"
+      },
+      "spf": null,
+      "texture": "cream",
+      "inci": "Active ingredient: benzoyl peroxide 2.5%. Inactive ingredients: water, magnesium aluminum silicate, glyceryl stearate, peg-100 stearate, sorbitol, dimethyl isosorbide, disodium peg-12 dimethicone sulfosuccinate, tridecyl stearate, neopentyl glycol dicaprylate/dicaprate, paraffin, cetyl esters, tridecyl trimellitate, trisodium sulfosuccinate, peg-12 dimethicone, xanthan gum, imidazolidinyl urea, fragrance, methylparaben, sodium sulfate, propylparaben, sodium pca, propylene glycol, anthemis nobilis flower extract, phenoxyethanol, sodium hyaluronate",
+      "source": "https://www.target.com/p/proactiv-solution-renewing-acne-cleanser-unscented-4-fl-oz/-/A-82215663",
+      "sourceType": "retailer",
+      "checked": "2026-12-11",
+      "textureInferred": true
+    },
+    {
+      "id": "proactiv-solution-repairing-treatment",
+      "brand": "Proactiv",
+      "brandKey": "proactiv",
+      "name": "Solution Repairing Treatment",
+      "market": "US",
+      "category": "treatment",
+      "actives": [
+        "bpo"
+      ],
+      "strength": {
+        "bpo": "2.5%"
+      },
+      "spf": null,
+      "texture": "lotion",
+      "inci": "Active ingredient: benzoyl peroxide 2.5%. Inactive ingredients: allantoin, carbomer, ceteareth-20, cetearyl alcohol, cyclopentasiloxane, cyclotetrasiloxane, diazolidinyl urea, dimethicone, ethoxydiglycol, fragrance, glyceryl stearate, methylparaben, panthenol, peg-100 stearate, propylene glycol, propylparaben, sodium hydroxide, water, xanthan gum",
+      "source": "https://www.target.com/p/proactiv-solution-repairing-treatment-2-fl-oz/-/A-82215670",
+      "sourceType": "retailer",
+      "checked": "2026-12-11",
+      "textureInferred": true
+    },
+    {
+      "id": "simple-kind-to-skin-moisturizing-facial-wash",
+      "brand": "Simple",
+      "brandKey": "simple",
+      "name": "Kind to Skin Moisturizing Facial Wash",
+      "market": "US",
+      "category": "cleanser",
+      "actives": [],
+      "strength": {},
+      "spf": null,
+      "texture": "gel",
+      "inci": "water (eau), sodium laureth sulfate, decyl glucoside, cocamidopropyl betaine, glycerin, peg-55 propylene glycol oleate, propylene glycol, sodium chloride, panthenol, peg-7 glyceryl cocoate, phenoxyethanol, glycol distearate, tocopheryl acetate, polyquaternium-39, cocamide mea, laureth-10, disodium edta, sodium benzoate, hydroxypropyl cyclodextrin, pantolactone, benzoic acid, bisabolol, iodopropynyl butylcarbamate, citric acid",
+      "source": "https://www.target.com/p/simple-kind-to-skin-moisturizing-facial-wash-unscented-5-fl-oz/-/A-13903834",
+      "sourceType": "retailer",
+      "checked": "2026-12-11",
+      "textureInferred": true
+    },
+    {
+      "id": "supergoop-unseen-sunscreen-spf-50",
+      "brand": "Supergoop!",
+      "brandKey": "supergoop",
+      "name": "Unseen Sunscreen SPF 50",
+      "market": "US",
+      "category": "sunscreen",
+      "actives": [],
+      "strength": {},
+      "spf": 50,
+      "texture": "gel",
+      "inci": "Active ingredients: avobenzone 3.0%, homosalate 7.0%, octisalate 5.0%, octocrylene 9.0%. Inactive ingredients: isododecane, dimethicone/bis-isobutyl ppg-20 crosspolymer, dimethicone/vinyl dimethicone crosspolymer, dimethicone, dimethicone crosspolymer, caprylic/capric triglyceride, butyrospermum parkii (shea) butter, physalis angulata extract, himanthalia elongata extract, meadowfoam estolide, tocopherol, jojoba esters, polymethylsilsesquioxane, caprylyl glycol, diethylhexyl syringylidenemalonate, silica, bisabolol, dipotassium glycyrrhizate",
+      "source": "https://www.target.com/p/supergoop-unseen-clear-38-invisible-face-sunscreen-spf-50-1-7-fl-oz/-/A-94819020",
+      "sourceType": "retailer",
+      "checked": "2026-12-11",
+      "textureInferred": true
+    },
+    {
+      "id": "clean-and-clear-advantage-acne-spot-treatment",
+      "brand": "Clean & Clear",
+      "brandKey": "clean-and-clear",
+      "name": "Advantage Acne Spot Treatment Gel Cream",
+      "market": "US",
+      "category": "spot",
+      "actives": [
+        "salicylic"
+      ],
+      "strength": {
+        "salicylic": "2%"
+      },
+      "spf": null,
+      "texture": "gel",
+      "inci": "Active ingredient: salicylic acid 2.0%. Inactive ingredients: water, alcohol denat., hamamelis virginiana (witch hazel) water, polyacrylamide, glycerin, c13-14 isoparaffin, c12-15 alkyl lactate, alcohol, phenoxyethanol, cetyl lactate, cocamidopropyl pg-dimonium chloride phosphate, laureth-7, polysorbate 20, sodium hydroxide, phenethyl dimethicone, xanthan gum, propylene glycol, benzalkonium chloride, tetrasodium edta",
+      "source": "https://www.target.com/p/clean-38-clear-advantage-acne-spot-treatment-gel-cream-with-salicylic-acid-and-witch-hazel-75-fl-oz/-/A-14791677",
+      "sourceType": "retailer",
+      "checked": "2026-12-11",
+      "textureInferred": true
+    },
+    {
+      "id": "clean-and-clear-morning-burst-facial-cleanser",
+      "brand": "Clean & Clear",
+      "brandKey": "clean-and-clear",
+      "name": "Morning Burst Oil-Free Facial Cleanser with Vitamin C",
+      "market": "US",
+      "category": "cleanser",
+      "actives": [
+        "salicylic"
+      ],
+      "strength": {},
+      "spf": null,
+      "texture": "gel",
+      "inci": "water, sodium c14-16 olefin sulfonate, cocamidopropyl hydroxysultaine, sorbitol, sodium hydrolyzed potato starch dodecenylsuccinate, acrylates crosspolymer-4, sodium ascorbyl phosphate, tocopheryl acetate, mannitol, cellulose, hydroxypropyl methylcellulose, iron oxides, sodium hydroxide, citric acid, disodium edta, salicylic acid, menthol, fragrance",
+      "source": "https://www.target.com/p/clean-38-clear-morning-burst-oil-free-facial-cleanser-with-brightening-vitamin-c-for-all-skin-types-8-fl-oz/-/A-13586914",
+      "sourceType": "retailer",
+      "checked": "2026-12-11",
+      "textureInferred": true
+    },
+    {
+      "id": "thayers-witch-hazel-rose-petal-toner",
+      "brand": "Thayers",
+      "brandKey": "thayers",
+      "name": "Witch Hazel Alcohol-Free Toner with Rose Petal",
+      "market": "US",
+      "category": "toner",
+      "actives": [],
+      "strength": {},
+      "spf": null,
+      "texture": "water",
+      "inci": "aqua / water, glycerin, hamamelis virginiana bark/leaf/twig extract - witch hazel bark/leaf/twig extract, rosa damascena flower water, aloe barbadensis leaf extract, potassium hydroxide, caprylyl glycol, citric acid, ethylhexylglycerin, polysorbate 20, potassium sorbate, sodium benzoate, phenoxyethanol, fragrance, geraniol, citronellol",
+      "source": "https://www.target.com/p/thayers-natural-remedies-witch-hazel-alcohol-free-toner-with-rose-petal/-/A-89250103",
+      "sourceType": "retailer",
+      "checked": "2026-12-11",
+      "textureInferred": true
+    },
+    {
+      "id": "medicube-zero-pore-pad",
+      "brand": "medicube",
+      "brandKey": "medicube",
+      "name": "Zero Pore Pad",
+      "market": "US",
+      "category": "exfoliant",
+      "actives": [
+        "aha",
+        "salicylic",
+        "ha"
+      ],
+      "strength": {},
+      "spf": null,
+      "texture": "liquid",
+      "inci": "water, methylpropanediol, tromethamine, lactic acid, alcohol denat., 1,2-hexanediol, panthenol, glycereth-26, salicylic acid, ammonium acryloyldimethyltaurate/vp copolymer, betaine, trehalose, polyglyceryl-10 laurate, ethylhexylglycerin, glycerin, allantoin, polyglyceryl-10 myristate, disodium edta, butylene glycol, sodium hyaluronate, betaine salicylate, citrus aurantium dulcis (orange) peel oil, citrus limon (lemon) peel oil, citrus grandis (grapefruit) peel oil, citrus aurantium bergamia (bergamot) fruit oil, rosmarinus officinalis (rosemary) leaf oil, eucalyptus globulus leaf oil, lavandula angustifolia (lavender) oil, vitis vinifera (grape) fruit extract, citrus aurantifolia (lime) fruit extract, citrus limon (lemon) fruit extract, pyrus malus (apple) fruit extract, citrus aurantium dulcis (orange) fruit extract, ethylhexanediol, centella asiatica extract, salix alba (willow) bark extract, origanum vulgare leaf extract, chamaecyparis obtusa leaf extract, lactobacillus/soybean ferment extract, cinnamomum cassia bark extract, scutellaria baicalensis root extract, portulaca oleracea extract, oenothera biennis (evening primrose) flower extract, pinus palustris leaf extract, ulmus davidiana root extract, pueraria lobata root extract, limonene",
+      "source": "https://www.target.com/p/medicube-zero-pore-pad-korean-skincare-5-46oz-70ct-exfoliating-soothing-contains-lactic-acid-facial-toner/-/A-95087437",
+      "sourceType": "retailer",
+      "checked": "2026-12-11",
+      "textureInferred": true
+    },
+    {
+      "id": "naturium-quadruple-hyaluronic-acid-serum-5",
+      "brand": "Naturium",
+      "brandKey": "naturium",
+      "name": "Quadruple Hyaluronic Acid Serum 5%",
+      "market": "US",
+      "category": "serum",
+      "actives": [
+        "ha",
+        "vitc"
+      ],
+      "strength": {},
+      "spf": null,
+      "texture": "serum",
+      "inci": "water/aqua/eau, glycerin, propanediol, phenoxyethanol, apricot kernel oil, polyglyceryl-6 esters, polyglyceryl-6 oleate, caprylyl glycol, polyglyceryl-10 oleate, hydrolyzed hyaluronic acid, acrylates/c10-30 alkyl acrylate crosspolymer, xanthan gum, sorbitan palmitate, potassium sorbate, magnolol, hexylene glycol, sodium hydroxide, glyceryl polyacrylate, kaempferol, sodium hyaluronate, tetrahexyldecyl ascorbate, tocopheryl acetate, glycolipids, glycine soja (soybean) sterols, citric acid",
+      "source": "https://www.target.com/p/naturium-quadruple-hyaluronic-acid-serum-5-1-fl-oz/-/A-80184066",
+      "sourceType": "retailer",
+      "checked": "2026-12-11",
+      "textureInferred": true
+    },
+    {
+      "id": "naturium-azelaic-topical-acid-10",
+      "brand": "Naturium",
+      "brandKey": "naturium",
+      "name": "Azelaic Topical Acid 10%",
+      "market": "US",
+      "category": "treatment",
+      "actives": [
+        "azelaic",
+        "niacinamide",
+        "vitc"
+      ],
+      "strength": {
+        "azelaic": "10%"
+      },
+      "spf": null,
+      "texture": "serum",
+      "inci": "aqua/water/eau, propanediol, potassium azeloyl diglycinate, polyacrylate crosspolymer-6, niacinamide, ethyl ascorbic acid, caprylyl glycol, coffea arabica (coffee) seed extract, sodium hyaluronate, phenylpropanol, phenoxyethanol, citric acid, pentylene glycol, glycerin, ethylhexylglycerin, tocopherol, potassium sorbate, sodium benzoate",
+      "source": "https://www.target.com/p/naturium-azelaic-topical-acid-10-1-fl-oz/-/A-81819881",
+      "sourceType": "retailer",
+      "checked": "2026-12-11",
+      "textureInferred": true
+    },
+    {
+      "id": "haruharu-wonder-black-rice-hyaluronic-toner",
+      "brand": "haruharu wonder",
+      "brandKey": "haruharu-wonder",
+      "name": "Black Rice Hyaluronic Toner",
+      "market": "US",
+      "category": "toner",
+      "actives": [
+        "ha"
+      ],
+      "strength": {},
+      "spf": null,
+      "texture": "water",
+      "inci": "water, betaine, glycerin, propanediol, scutellaria baicalensis root extract, oryza sativa (rice) extract (2,000ppm), phyllostachys pubescens shoot bark extract (2,000ppm), xanthan gum, cellulose gum, 1,2-hexanediol, butylene glycol, pulsatilla koreana extract, zanthoxylum piperitum fruit extract, usnea barbata (lichen) extract, aspergillus ferment, sodium gluconate, hyaluronic acid (600ppm), beta-glucan, tamarindus indica seed gum, panax ginseng root extract, glucose, cyclodextrin",
+      "source": "https://www.target.com/p/haruharu-wonder-black-rice-hyaluronic-toner/-/A-95085760",
+      "sourceType": "retailer",
+      "checked": "2026-12-11",
+      "textureInferred": true
+    },
+    {
+      "id": "good-molecules-hyaluronic-acid-serum",
+      "brand": "Good Molecules",
+      "brandKey": "good-molecules",
+      "name": "Hyaluronic Acid Serum",
+      "market": "US",
+      "category": "serum",
+      "actives": [
+        "ha"
+      ],
+      "strength": {},
+      "spf": null,
+      "texture": "serum",
+      "inci": "water, propanediol, glycerin, sodium hyaluronate, hydroxyacetophenone, sodium citrate, citric acid, ethylhexylglycerin",
+      "source": "https://www.target.com/p/good-molecules-hyaluronic-acid-face-serum-1-fl-oz/-/A-89292998",
+      "sourceType": "retailer",
+      "checked": "2026-12-11",
+      "textureInferred": true
+    },
+    {
+      "id": "first-aid-beauty-pure-skin-face-cleanser",
+      "brand": "First Aid Beauty",
+      "brandKey": "first-aid-beauty",
+      "name": "Ultra Gentle Pure Skin Face Cleanser",
+      "market": "US",
+      "category": "cleanser",
+      "actives": [],
+      "strength": {},
+      "spf": null,
+      "texture": "gel",
+      "inci": "aqua/water/eau, sodium cocoyl isethionate, glycerin, stearic acid, hydrogenated coconut acid, sodium isethionate, stearyl alcohol, allantoin, chrysanthemum parthenium (feverfew) extract, camellia sinensis leaf extract, glycyrrhiza glabra (licorice) root extract, aloe barbadensis leaf juice, tocopherol, hydrogenated palm glycerides citrate, phenoxyethanol, disodium cocoamphodiacetate, sodium pca, hydroxypropyl methylcellulose, coco-glucoside, glyceryl oleate, sodium chloride, disodium edta, citric acid, potassium sorbate, sodium benzoate, maltodextrin, tetrasodium edta",
+      "source": "https://www.target.com/p/first-aid-beauty-ultra-gentle-pure-skin-face-cleanser-beauty-studio/-/A-1012337874",
+      "sourceType": "retailer",
+      "checked": "2026-12-11",
+      "textureInferred": true
+    }
+  ]
+}

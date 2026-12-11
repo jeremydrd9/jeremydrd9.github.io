@@ -45,5 +45,9 @@ const jsonLd = [
       <span class="tcard-go">{t(lang, 'c.tools.open')}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
     </a>)}
   </div>
+  {lang === 'en' && <div class="wrap" style="max-width:760px;margin:8px auto 40px">
+    <h2>Popular products, already checked</h2>
+    <p>We ran popular face washes, moisturizers, sunscreens and acne treatments through these tools. <a href="/products/">See all checked products</a> or jump to the <a href="/best/best-face-wash-for-acne/">best face wash for acne</a> and the <a href="/best/best-moisturizer-for-acne-prone-skin/">best moisturizer for acne-prone skin</a>.</p>
+  </div>}
   <AppCta lang={lang} />
 </Base>

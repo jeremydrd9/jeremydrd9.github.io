@@ -75,6 +75,10 @@ Les 17 langues du site sont ouvertes au contenu. Les 4 outils existent dans les 
 - Contrôle d'un outil traduit : `python3 -I seo/i18n-source/check.py <langue>`.
 - Pages générées (ingrédients, paires) : toujours anglais, français, allemand seulement.
 
+## Annuaire produits (lot test du 11 déc 2026)
+
+86 pages produit, 35 marques, 6 classements, en anglais, générés par `src/programmatic/products.ts` à partir de `src/tools/products/data-{a,b,c}.json`. Modèle : Lovi (voir `seo/research/lovi-trafic-2026-12-11.md`). **N'ajoute ni produit ni langue à l'annuaire** sans feu vert de Jérémy : on mesure d'abord ce lot dans la Search Console (impressions des URL /products/, /brands/, /best/). Jamais d'avis, de note étoilée ou de citation inventés.
+
 ## Écrire un guide
 
 1. Prends le premier sujet `todo` de `seo/backlog.json`. Passe-le à `doing`.

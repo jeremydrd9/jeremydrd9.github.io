@@ -1,0 +1,14 @@
+---
+import { productUrl, type Product } from '../programmatic/products';
+interface Props { items: Product[]; rank?: boolean }
+const { items, rank = false } = Astro.props;
+const PORE = { ok: ['No known pore cloggers', 'rate-ok'], low: ['Low pore risk', 'rate-low'], mid: ['Moderate pore risk', 'rate-mid'], high: ['Higher pore risk', 'rate-high'] } as const;
+const FUN = { safe: ['Fungal acne: no known triggers', 'rate-ok'], mixed: ['Fungal acne: uncertain', 'rate-mid'], feed: ['Not fungal acne safe', 'rate-high'] } as const;
+---
+<ol class={'pd-list' + (rank ? ' is-ranked' : '')}>
+  {items.map((x) => <li><a class="pd-row" href={productUrl(x)}>
+    <span class="pd-mini-img">{x.photo ? <img src={x.photo} alt="" width="72" height="72" loading="lazy"> : <img src={x.logo} alt="" width="48" height="48" loading="lazy">}</span>
+    <span class="pd-row-main"><b>{x.brand}</b> {x.name}
+      <span class="pd-pills"><span class={'rate ' + PORE[x.pore][1]}>{PORE[x.pore][0]}</span><span class={'rate ' + FUN[x.fungal][1]}>{FUN[x.fungal][0]}</span>{x.acneActives.length > 0 && <span class="rate rate-ok">Treats acne</span>}</span>
+    </span></a></li>)}
+</ol>
