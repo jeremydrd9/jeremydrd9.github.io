@@ -7,8 +7,10 @@ interface Props {
   /** URL de cette page dans chaque langue où elle existe (dont la langue courante). */
   alternates: Partial<Record<Lang, string>>;
   ogType?: string; noindex?: boolean; jsonLd?: object[];
+  /** Balise robots complète (prioritaire sur noindex) et image Open Graph absolue (blog). */
+  robots?: string; ogImage?: string;
 }
-const { lang, title, description, path, alternates, ogType = 'website', noindex = false, jsonLd = [] } = Astro.props;
+const { lang, title, description, path, alternates, ogType = 'website', noindex = false, jsonLd = [], robots, ogImage = OG_IMAGE } = Astro.props;
 const url = SITE + path;
 const langs = LANGS.filter((l) => alternates[l]);
 ---
@@ -20,7 +22,7 @@ const langs = LANGS.filter((l) => alternates[l]);
   <title>{title}</title>
   <meta name="description" content={description}>
   <link rel="canonical" href={url}>
-  <meta name="robots" content={noindex ? 'noindex, follow' : 'index, follow, max-image-preview:large, max-snippet:-1'}>
+  <meta name="robots" content={robots ?? (noindex ? 'noindex, follow' : 'index, follow, max-image-preview:large, max-snippet:-1')}>
   <meta name="author" content="Bsr Labs">
   <meta name="theme-color" content="#FBF8F4">
   {langs.length > 1 && langs.map((l) => <link rel="alternate" hreflang={l} href={SITE + alternates[l]}>)}
@@ -31,7 +33,7 @@ const langs = LANGS.filter((l) => alternates[l]);
   <meta property="og:description" content={description}>
   <meta property="og:site_name" content="AcneTrack">
   <meta property="og:locale" content={OG_LOCALE[lang]}>
-  <meta property="og:image" content={OG_IMAGE}>
+  <meta property="og:image" content={ogImage}>
   <meta name="twitter:card" content="summary_large_image">
   <meta name="apple-itunes-app" content="app-id=6743371480">
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
@@ -42,7 +44,7 @@ const langs = LANGS.filter((l) => alternates[l]);
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&family=Manrope:wght@400;500;600;700&display=swap">
   <link rel="stylesheet" href="/site.css?v=37">
-  <link rel="stylesheet" href="/content.css?v=11">
+  <link rel="stylesheet" href="/content.css?v=12">
 </head>
 <body data-page="content">
 <Nav lang={lang} alternates={alternates} />

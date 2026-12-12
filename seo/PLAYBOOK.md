@@ -79,6 +79,14 @@ Les 17 langues du site sont ouvertes au contenu. Les 4 outils existent dans les 
 
 86 pages produit, 35 marques, 6 classements, en anglais, générés par `src/programmatic/products.ts` à partir de `src/tools/products/data-{a,b,c}.json`. Modèle : Lovi (voir `seo/research/lovi-trafic-2026-12-11.md`). **N'ajoute ni produit ni langue à l'annuaire** sans feu vert de Jérémy : on mesure d'abord ce lot dans la Search Console (impressions des URL /products/, /brands/, /best/). Jamais d'avis, de note étoilée ou de citation inventés.
 
+## Blog Pushrank (branché le 12 déc 2026)
+
+Pushrank publie ses articles par webhook : la fonction Supabase `pushrank-webhook` (code dans `pushrank/`, tests `npm run test:pushrank`) écrit `src/content/blog/<id>.json` et `public/blog/<id>.<ext>` par un commit direct sur main, et le site se reconstruit. Conséquences pour toi :
+- **Avant chaque `git push`, fais `git pull --rebase origin main`** : Pushrank a pu pousser entre-temps.
+- **Ne modifie jamais `src/content/blog/` à la main** : la prochaine mise à jour depuis Pushrank écraserait ta modification. Un problème dans un article se signale à Jérémy dans `seo/LOG.md`.
+- Avant d'écrire un guide, regarde si un article du blog traite déjà la même requête : si oui, choisis un autre sujet ou signale le doublon à Jérémy, ne publie pas deux pages sur la même requête.
+- La fonction refuse les promesses interdites (même liste que `scripts/check-content.mjs`) et remplace les tirets longs ; elle ne contrôle ni les sources ni le mot « scan ».
+
 ## Écrire un guide
 
 1. Prends le premier sujet `todo` de `seo/backlog.json`. Passe-le à `doing`.
@@ -96,7 +104,7 @@ Les 17 langues du site sont ouvertes au contenu. Les 4 outils existent dans les 
    - le reste suit la section « Normes de rédaction » ci-dessus (bloc `summary`, longueur, sections qui commencent par leur réponse, liens internes).
 5. **L'app, à trois endroits**, en encadré (`> **Phrase d'accroche.** Texte.`), chaque fois rattachée au problème que le lecteur vient de lire. Fonctions réelles à citer, et seulement celles-là : scan du visage et questionnaire qui donnent les causes probables et un plan ; routine du matin et du soir ; scanner de produits ; scanner d'aliments ; scans à comparer avant et après ; journal de peau quotidien ; coach IA. Le premier encadré contient un lien vers `/#download` (`/fr/#download`, `/de/#download`).
 6. **Fichiers.** Un fichier par langue dans `src/content/guides/<langue>/<slug>.md`, même `key` dans les trois. Slug dans la langue, calqué sur la recherche. Titre de 65 caractères au plus, description de 70 à 165. Les titres des sources sont les titres exacts.
-7. **Publier.** `npm run build`, puis `git add -A ':!.DS_Store'`, commit en anglais (`feat: guide, <sujet> (EN/FR/DE)`, terminé par la ligne `Co-Authored-By: Claude <noreply@anthropic.com>`), `git push origin main`. Attends la fin du déploiement (`gh run watch`) et vérifie que les adresses répondent 200.
+7. **Publier.** `npm run build`, puis `git add -A ':!.DS_Store'`, commit en anglais (`feat: guide, <sujet> (EN/FR/DE)`, terminé par la ligne `Co-Authored-By: Claude <noreply@anthropic.com>`), `git pull --rebase origin main`, `git push origin main`. Attends la fin du déploiement (`gh run watch`) et vérifie que les adresses répondent 200.
 8. **Tracer.** Dans `seo/backlog.json`, passe le sujet à `done` avec la date et les adresses. Ajoute trois lignes à `seo/LOG.md` : date, ce qui est publié, ce qui est resté sans source.
 
 Un guide par exécution. Si le temps manque, mieux vaut un guide en `draft: true` qu'un guide bâclé en ligne.

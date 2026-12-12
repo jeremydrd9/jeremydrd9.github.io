@@ -1,7 +1,7 @@
 import type { APIRoute } from 'astro';
 import { LANGS, SITE, localPath, type Lang } from '../consts';
 import { LEGACY_PAGES, legacyUrl } from '../lib/legacy';
-import { alternatesOf, entryLang, entryUrl, published } from '../lib/content';
+import { alternatesOf, blogPosts, blogUrl, entryLang, entryUrl, published } from '../lib/content';
 import * as ing from '../programmatic/ingredients';
 import * as mix from '../programmatic/pairs';
 import * as prod from '../programmatic/products';
@@ -38,6 +38,17 @@ export const GET: APIRoute = async () => {
   for (const c of prod.LIVE_CATS) one(prod.catUrl(c), 0.7);
   for (const b of prod.BRANDS) one(prod.brandUrl(b.key), 0.5);
   for (const p of prod.PRODUCTS) one(prod.productUrl(p), 0.5);
+  // Blog (articles Pushrank publiés ; les dépubliés sortent du sitemap). Pas d'hreflang : un article = une langue.
+  const posts = await blogPosts();
+  for (const l of LANGS) {
+    const mine = posts.filter((p) => p.data.lang === l);
+    if (!mine.length) continue;
+    const last = mine.map((p) => +p.data.updatedAt).sort().pop()!;
+    urls.push({ loc: localPath(l, '/blog/'), lastmod: new Date(last).toISOString().slice(0, 10), priority: 0.6, alternates: {} });
+  }
+  for (const p of posts.filter((x) => x.data.robots.index !== false)) {
+    urls.push({ loc: blogUrl(p), lastmod: p.data.updatedAt.toISOString().slice(0, 10), priority: 0.6, alternates: {} });
+  }
   const body = urls.map((u) => {
     const alts = Object.keys(u.alternates).length > 1
       ? [...Object.entries(u.alternates).map(([l, p]) => `    <xhtml:link rel="alternate" hreflang="${l}" href="${SITE + p}"/>`),

@@ -6,7 +6,8 @@
     "dev": "astro dev",
     "check": "node scripts/check-content.mjs",
     "build": "node scripts/check-content.mjs && astro build",
-    "preview": "astro preview"
+    "preview": "astro preview",
+    "test:pushrank": "node --test pushrank/lib.test.ts"
   },
   "dependencies": {
     "astro": "^7.4.14",

@@ -48,4 +48,19 @@ const pages = defineCollection({
   schema: z.object({ ...base, lead: z.string().optional() }),
 });
 
-export const collections = { guides, tools, pages };
+/* Blog : articles reçus de Pushrank (pushrank/lib.ts), un JSON par article. Ne pas éditer à la main :
+   Pushrank renverrait l'ancienne version au prochain update. */
+const blog = defineCollection({
+  // id = nom du fichier (sinon Astro prendrait `slug`, qui peut se répéter d'une langue à l'autre).
+  loader: glob({ pattern: '*.json', base: './src/content/blog', generateId: ({ entry }) => entry.replace(/\.json$/, '') }),
+  schema: z.object({
+    id: z.string(), slug: z.string(), lang: z.enum(['en', 'fr', 'de', 'es', 'it', 'pt', 'nl', 'pl', 'sv', 'da', 'nb', 'fi', 'cs', 'ro', 'el', 'he', 'ko']),
+    title: z.string(), content: z.string(), excerpt: z.string().default(''),
+    metaTitle: z.string(), metaDescription: z.string().default(''), focusKeyword: z.string().default(''),
+    image: z.string().nullable().default(null), imageAlt: z.string().default(''),
+    robots: z.object({ index: z.boolean().optional(), follow: z.boolean().optional(), noSnippet: z.boolean().optional(), noArchive: z.boolean().optional() }).default({}),
+    published: z.boolean(), publishedAt: z.coerce.date(), updatedAt: z.coerce.date(),
+  }),
+});
+
+export const collections = { guides, tools, pages, blog };

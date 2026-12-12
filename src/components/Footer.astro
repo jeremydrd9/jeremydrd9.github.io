@@ -22,6 +22,7 @@ const extra = await footerLinks(lang);
         <li><a href={legacyUrl('technology', lang)}>{t(lang, 'foot.techpage')}</a></li>
         {extra.tools && <li><a href={extra.tools}>{t(lang, 'c.tools')}</a></li>}
         {extra.guides && <li><a href={extra.guides}>{t(lang, 'c.guides')}</a></li>}
+        {extra.blog && <li><a href={extra.blog}>{t(lang, 'c.blog')}</a></li>}
         <li><a href={home + '#faq'}>{t(lang, 'nav.faq')}</a></li>
       </ul></div>
       <div><h5>{t(lang, 'foot.company')}</h5><ul>

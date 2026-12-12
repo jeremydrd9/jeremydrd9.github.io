@@ -1,0 +1,49 @@
+---
+/* Article du blog reçu de Pushrank. Le HTML de `content` est affiché tel quel (données structurées comprises) :
+   il est signé par Pushrank et passé par les règles maison de pushrank/lib.ts. */
+import Base from '../../../layouts/Base.astro';
+import AppCta from '../../../components/AppCta.astro';
+import { SITE, localPath, type Lang } from '../../../consts';
+import { t } from '../../../lib/i18n';
+import { blogPosts, blogUrl } from '../../../lib/content';
+
+export async function getStaticPaths() {
+  const posts = await blogPosts();
+  return posts.map((post) => ({ params: { lang: post.data.lang === 'en' ? undefined : post.data.lang, slug: post.data.slug }, props: { post } }));
+}
+const { post } = Astro.props;
+const d = post.data;
+const lang = d.lang as Lang;
+const path = blogUrl(post);
+const r = d.robots;
+const robots = [
+  r.index === false ? 'noindex' : 'index',
+  r.follow === false ? 'nofollow' : 'follow',
+  ...(r.noSnippet ? ['nosnippet'] : ['max-snippet:-1']),
+  ...(r.noArchive ? ['noarchive'] : []),
+  'max-image-preview:large',
+].join(', ');
+const date = new Intl.DateTimeFormat(lang, { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' }).format(d.updatedAt);
+const crumbs = [
+  { name: t(lang, 'c.home'), url: localPath(lang, '/') },
+  { name: t(lang, 'c.blog'), url: localPath(lang, '/blog/') },
+];
+const jsonLd = [{ '@context': 'https://schema.org', '@type': 'BreadcrumbList',
+  itemListElement: [...crumbs, { name: d.title, url: path }].map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.name, item: SITE + c.url })) }];
+---
+<Base lang={lang} title={d.metaTitle} description={d.metaDescription} path={path} alternates={{ [lang]: path }}
+  ogType="article" robots={robots} ogImage={d.image ? SITE + d.image : undefined} jsonLd={jsonLd}>
+  <header class="phead">
+    <div class="wrap">
+      <ol class="crumbs">{crumbs.map((c) => <li><a href={c.url}>{c.name}</a></li>)}</ol>
+      <h1>{d.title}</h1>
+      <p class="byline">{t(lang, 'c.by')} {t(lang, 'c.team')} · {t(lang, 'c.updated')} <time datetime={d.updatedAt.toISOString().slice(0, 10)}>{date}</time></p>
+    </div>
+  </header>
+  <article class="article">
+    {d.image && <img class="blog-hero" src={d.image} alt={d.imageAlt} width="1200" height="630" loading="eager" decoding="async">}
+    <Fragment set:html={d.content} />
+    <p class="note">{t(lang, 'c.blog.disclaimer')}</p>
+  </article>
+  <AppCta lang={lang} />
+</Base>

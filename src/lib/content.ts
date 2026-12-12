@@ -26,10 +26,18 @@ export function alternatesOf(name: Name, all: { id: string; data: { key: string 
   return out;
 }
 
-/** Liens ajoutés au pied de page : guides et outils, s'il y en a dans la langue. */
+/** Articles du blog (Pushrank) en ligne : les dépubliés ne sortent nulle part. */
+export async function blogPosts() {
+  return (await getCollection('blog')).filter((p) => p.data.published).sort((a, b) => +b.data.publishedAt - +a.data.publishedAt);
+}
+export const blogUrl = (p: { data: { lang: Lang; slug: string } }) => localPath(p.data.lang, `/blog/${p.data.slug}/`);
+
+/** Liens ajoutés au pied de page : guides, outils et blog, s'il y en a dans la langue. */
 export async function footerLinks(lang: Lang) {
   const [guides, tools] = [await published('guides'), await published('tools')];
+  const blog = await blogPosts();
   return {
+    blog: blog.some((p) => p.data.lang === lang) ? localPath(lang, '/blog/') : null,
     guides: guides.some((g) => entryLang(g) === lang) ? localPath(lang, '/guides/') : null,
     tools: tools.some((x) => entryLang(x) === lang) ? localPath(lang, '/tools/') : null,
   };

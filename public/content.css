@@ -262,3 +262,10 @@
   .pd-img { width: 100%; height: 200px; }
   .pd-grid, .pd-scores { grid-template-columns: 1fr; }
 }
+
+/* Blog (articles Pushrank) */
+.blog-hero { display: block; width: 100%; height: auto; aspect-ratio: 1200 / 630; object-fit: cover; border-radius: 22px; margin: 0 0 28px; }
+.article img { max-width: 100%; height: auto; border-radius: 16px; }
+.blog-cards a img { display: block; width: 100%; height: auto; aspect-ratio: 1200 / 630; object-fit: cover; border-radius: 14px; margin-bottom: 14px; }
+.blog-cards time { display: block; margin-top: 10px; font-size: 13px; color: var(--fg-55); }
+@media (min-width: 720px) { .blog-cards { grid-template-columns: repeat(2, 1fr); } }
