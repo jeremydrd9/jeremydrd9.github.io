@@ -43,6 +43,32 @@
       "note": "EN/FR/DE seulement. Demande aussi en pt-BR, es-MX, pl, nl, sv (langs_with_demand) : versions à faire, mais les guides n'existent pas encore dans ces langues (CONTENT_LANGS = en, fr, de, hub et libellés à vérifier)."
     },
     {
+      "key": "fungal-acne-vs-acne",
+      "topic": "Fungal acne vs regular acne: how to tell",
+      "queries": "fungal acne vs closed comedones; fungal acne vs acne; acné fongique; pilzakne",
+      "cluster": "condition",
+      "status": "todo",
+      "semrush": {
+        "us": [
+          880,
+          15,
+          "fungal acne vs closed comedones"
+        ],
+        "fr": [
+          1000,
+          16,
+          "acné fongique"
+        ],
+        "de": [
+          480,
+          19,
+          "pilzakne"
+        ]
+      },
+      "langs_with_demand": "us 880+, de 5400 (fungal akne, KD 12), pl 4400, fr 1000, it 1000, ro 590",
+      "note": "Monté en tête le 13 déc 2026 (revue hebdo) : l'outil acné fongique reçoit 116 impressions (position 10,7) et la recherche « fungal acne safe » 15 impressions et 1 clic, on renforce ce groupe."
+    },
+    {
       "key": "creatine-acne",
       "topic": "Does creatine cause acne",
       "queries": "does creatine cause acne",
@@ -54,6 +80,15 @@
           16
         ]
       }
+    },
+    {
+      "key": "acne-scan-explained",
+      "topic": "How an AI acne face scan works and its limits (only features listed in the PLAYBOOK, never 'photo')",
+      "queries": "how acne face scanning works; AI acne scanner app",
+      "cluster": "app",
+      "status": "todo",
+      "source": "pushrank",
+      "note": "Monté le 13 déc 2026 (revue hebdo) : « acne app » 172 impressions (position 8,4) et « acne scanner » 26 impressions (position 16) sans page dédiée."
     },
     {
       "key": "closed-comedones",
@@ -78,31 +113,6 @@
         ]
       },
       "langs_with_demand": "kr 9900, uk 6600 (KD 22), pl 5400, us 2900, it 2400, es 1600, de 1300, fr 480"
-    },
-    {
-      "key": "fungal-acne-vs-acne",
-      "topic": "Fungal acne vs regular acne: how to tell",
-      "queries": "fungal acne vs closed comedones; fungal acne vs acne; acné fongique; pilzakne",
-      "cluster": "condition",
-      "status": "todo",
-      "semrush": {
-        "us": [
-          880,
-          15,
-          "fungal acne vs closed comedones"
-        ],
-        "fr": [
-          1000,
-          16,
-          "acné fongique"
-        ],
-        "de": [
-          480,
-          19,
-          "pilzakne"
-        ]
-      },
-      "langs_with_demand": "us 880+, de 5400 (fungal akne, KD 12), pl 4400, fr 1000, it 1000, ro 590"
     },
     {
       "key": "tretinoin-timeline",
@@ -552,14 +562,6 @@
       "topic": "How to find your acne triggers (diary method), hub page after 4+ 'does X cause acne' guides",
       "queries": "acne triggers; acne triggers and skin care",
       "cluster": "lifestyle",
-      "status": "todo",
-      "source": "pushrank"
-    },
-    {
-      "key": "acne-scan-explained",
-      "topic": "How an AI acne face scan works and its limits (only features listed in the PLAYBOOK, never 'photo')",
-      "queries": "how acne face scanning works; AI acne scanner app",
-      "cluster": "app",
       "status": "todo",
       "source": "pushrank"
     }
