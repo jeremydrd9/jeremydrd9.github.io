@@ -41,7 +41,8 @@
   "c.tools.h1": "Gratis tools voor acne en huidverzorging",
   "c.tools.lead": "Snelle checks voor je producten en je routine. Gratis, zonder account, er wordt niets opgeslagen.",
   "c.tools.title": "Gratis tools voor acne en huidverzorging | AcneTrack",
-  "c.tool.disclaimer": "Deze tool is algemene informatie en geen medisch advies. Een score beschrijft een ingrediënt in een labtest, niet hoe een eindproduct op jouw huid werkt."
+  "c.tool.disclaimer": "Deze tool is algemene informatie en geen medisch advies. Een score beschrijft een ingrediënt in een labtest, niet hoe een eindproduct op jouw huid werkt.",
+  "rail.qr": "Scan met de camera van je telefoon om de app te downloaden"
  },
  "comedogenic": {
   "label": "Plak de ingrediëntenlijst van je product",

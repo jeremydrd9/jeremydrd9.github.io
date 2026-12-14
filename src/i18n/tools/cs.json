@@ -41,7 +41,8 @@
   "c.tools.h1": "Nástroje zdarma pro akné a péči o pleť",
   "c.tools.lead": "Rychlé kontroly tvých produktů a rutiny. Zdarma, bez účtu, nic se neukládá.",
   "c.tools.title": "Nástroje zdarma pro akné a péči o pleť | AcneTrack",
-  "c.tool.disclaimer": "Tento nástroj nabízí obecné informace, ne lékařskou radu. Hodnocení popisuje složku v laboratorním testu, ne to, jak se hotový produkt zachová na tvé pleti."
+  "c.tool.disclaimer": "Tento nástroj nabízí obecné informace, ne lékařskou radu. Hodnocení popisuje složku v laboratorním testu, ne to, jak se hotový produkt zachová na tvé pleti.",
+  "rail.qr": "Naskenuj fotoaparátem telefonu a stáhni si aplikaci"
  },
  "comedogenic": {
   "label": "Vlož složení svého produktu",

@@ -1,0 +1,70 @@
+---
+/* Colonne app collante des pages de contenu (guides, outils, pages générées), sur le modèle de Lovi.
+   Sur ordinateur seulement : sur mobile, la barre app (Dock) prend le relais.
+   Le téléphone montre de vraies captures de l'app qui défilent. Une vidéo réelle de l'app la remplace
+   dès que public/assets/video/rail-<langue>.mp4 ou rail-en.mp4 existe (muette, en boucle, avec affiche). */
+import fs from 'node:fs';
+import path from 'node:path';
+import { localPath, type Lang } from '../consts';
+import { t } from '../lib/i18n';
+import { entryLang, entryUrl, published } from '../lib/content';
+
+interface Props { lang: Lang; current: string }
+const { lang, current } = Astro.props;
+const IOS = 'https://apps.apple.com/us/app/acnetrack-your-acne-journey/id6743371480';
+const ANDROID = 'https://play.google.com/store/apps/details?id=com.acnetrack.app';
+
+const video = [`rail-${lang}.mp4`, 'rail-en.mp4'].find((f) => fs.existsSync(path.resolve('public/assets/video', f)));
+const SHOTS = ['dashboard', 'routine', 'product-scan', 'evolution'];
+
+const [tools, guides] = [await published('tools'), await published('guides')];
+const toolLinks = tools.filter((x) => entryLang(x) === lang)
+  .map((x) => ({ title: x.data.h1 ?? x.data.title, url: entryUrl('tools', x) }))
+  .filter((x) => x.url !== current);
+const guideLinks = guides.filter((g) => entryLang(g) === lang)
+  .sort((a, b) => +b.data.published - +a.data.published)
+  .map((g) => ({ title: g.data.h1 ?? g.data.title, url: entryUrl('guides', g) }))
+  .filter((g) => g.url !== current)
+  .slice(0, 5);
+---
+<aside class="rail" aria-label={t(lang, 'c.app.tag')}>
+  <div class="rail-card">
+    <div class="rail-phone" aria-hidden="true">
+      {video
+        ? <video src={`/assets/video/${video}`} poster={`/assets/app/en/${SHOTS[0]}.jpg`} autoplay muted loop playsinline preload="metadata"></video>
+        : SHOTS.map((s, i) => <img data-shot={s} src={`/assets/app/en/${s}.jpg`} width="640" height="1391" alt="" loading={i ? 'lazy' : 'eager'} decoding="async" style={`--i:${i}`}>)}
+    </div>
+    <div class="rail-body">
+      <div class="rail-top">
+        <img class="rail-icon" src="/assets/Logo_Acnetrack.webp" width="40" height="40" alt="" decoding="async">
+        <div><p class="rail-name">AcneTrack</p><p class="rail-proof">{t(lang, 'c.app.proof')}</p></div>
+      </div>
+      <p class="rail-h">{t(lang, 'c.app.h')}</p>
+      <ul class="rail-list">
+        {['c.app.b1', 'c.app.b2', 'c.app.b3'].map((k) => <li>{t(lang, k)}</li>)}
+      </ul>
+      <div class="rail-qr">
+        <img src="/assets/qr-get.svg" width="84" height="84" alt="" decoding="async">
+        <p>{t(lang, 'rail.qr')}</p>
+      </div>
+      <div class="rail-stores">
+        <a class="rail-btn" href={IOS} target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.37 12.6c0-2.3 1.9-3.4 2-3.5-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.1-2.8.8-3.5.8s-1.9-.8-3-.8c-1.6 0-3 .9-3.8 2.3-1.6 2.8-.4 7 1.2 9.3.8 1.1 1.7 2.4 2.9 2.3 1.2 0 1.6-.7 3-.7s1.8.7 3 .7c1.3 0 2.1-1.1 2.8-2.3.9-1.3 1.3-2.6 1.3-2.6s-2.5-1-2.5-3.7zM14.1 5.8c.6-.8 1.1-1.8 1-2.9-.9 0-2.1.6-2.7 1.4-.6.7-1.1 1.8-1 2.8 1 .1 2.1-.5 2.7-1.3z"/></svg>
+          App Store
+        </a>
+        <a class="rail-btn is-alt" href={ANDROID} target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5z"/></svg>
+          Google Play
+        </a>
+      </div>
+    </div>
+  </div>
+  {toolLinks.length > 0 && <nav class="rail-links">
+    <p class="rail-links-h"><a href={localPath(lang, '/tools/')}>{t(lang, 'c.tools')}</a></p>
+    <ul>{toolLinks.map((l) => <li><a href={l.url}>{l.title}</a></li>)}</ul>
+  </nav>}
+  {guideLinks.length > 0 && <nav class="rail-links">
+    <p class="rail-links-h"><a href={localPath(lang, '/guides/')}>{t(lang, 'c.guides')}</a></p>
+    <ul>{guideLinks.map((l) => <li><a href={l.url}>{l.title}</a></li>)}</ul>
+  </nav>}
+</aside>

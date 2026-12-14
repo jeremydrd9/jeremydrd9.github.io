@@ -41,7 +41,8 @@
   "c.tools.h1": "Gratis verktøy for akne og hudpleie",
   "c.tools.lead": "Raske sjekker av produktene og rutinen din. Gratis, uten konto og uten at noe lagres.",
   "c.tools.title": "Gratis verktøy for akne og hudpleie | AcneTrack",
-  "c.tool.disclaimer": "Dette verktøyet er generell informasjon og ikke medisinsk råd. En vurdering beskriver en ingrediens i en laboratorietest, ikke hvordan et ferdig produkt oppfører seg på huden din."
+  "c.tool.disclaimer": "Dette verktøyet er generell informasjon og ikke medisinsk råd. En vurdering beskriver en ingrediens i en laboratorietest, ikke hvordan et ferdig produkt oppfører seg på huden din.",
+  "rail.qr": "Skann med mobilkameraet for å laste ned appen"
  },
  "comedogenic": {
   "label": "Lim inn ingredienslisten til produktet ditt",

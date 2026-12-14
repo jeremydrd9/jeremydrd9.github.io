@@ -1,0 +1,24 @@
+---
+import type { Lang } from '../consts';
+import { t } from '../lib/i18n';
+interface Props {
+  lang: Lang; h1: string; lead?: string; updated: Date; trail: { name: string; url: string }[];
+  kind: 'guide' | 'tool' | 'page'; reviewer?: { name: string; credentials: string; url?: string };
+  /** Aligné à gauche dans la colonne de texte, à côté de la colonne app. */
+  left?: boolean;
+}
+const { lang, h1, lead, updated, trail, kind, reviewer, left = false } = Astro.props;
+const date = new Intl.DateTimeFormat(lang, { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' }).format(updated);
+---
+<header class={left ? 'phead is-left' : 'phead'}>
+  <div class="wrap">
+    <ol class="crumbs">{trail.map((c) => <li><a href={c.url}>{c.name}</a></li>)}</ol>
+    <h1>{h1}</h1>
+    {lead && <p class="lead">{lead}</p>}
+    <p class="byline">
+      {kind === 'guide' && <>{t(lang, 'c.by')} {t(lang, 'c.team')} · </>}
+      {reviewer && <>{t(lang, 'c.reviewed')} {reviewer.url ? <a href={reviewer.url}>{reviewer.name}</a> : reviewer.name}, {reviewer.credentials} · </>}
+      {t(lang, 'c.updated')} <time datetime={updated.toISOString().slice(0, 10)}>{date}</time>
+    </p>
+  </div>
+</header>

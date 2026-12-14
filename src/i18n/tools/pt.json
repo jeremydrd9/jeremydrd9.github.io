@@ -41,7 +41,8 @@
   "c.tools.h1": "Ferramentas grátis para acne e skincare",
   "c.tools.lead": "Verificações rápidas dos seus produtos e da sua rotina. Grátis, sem conta e sem guardar nada.",
   "c.tools.title": "Ferramentas grátis para acne e skincare | AcneTrack",
-  "c.tool.disclaimer": "Esta ferramenta traz informação geral e não substitui orientação médica. Uma nota descreve um ingrediente em teste de laboratório, não como um produto pronto se comporta na sua pele."
+  "c.tool.disclaimer": "Esta ferramenta traz informação geral e não substitui orientação médica. Uma nota descreve um ingrediente em teste de laboratório, não como um produto pronto se comporta na sua pele.",
+  "rail.qr": "Escaneie com a câmera do celular para baixar o app"
  },
  "comedogenic": {
   "label": "Cole a lista de ingredientes do seu produto",

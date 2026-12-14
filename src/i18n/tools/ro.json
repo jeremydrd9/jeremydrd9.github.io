@@ -41,7 +41,8 @@
   "c.tools.h1": "Instrumente gratuite pentru acnee și skincare",
   "c.tools.lead": "Verificări rapide pentru produsele și rutina ta. Gratuit, fără cont, nimic nu se salvează.",
   "c.tools.title": "Instrumente gratuite pentru acnee și skincare | AcneTrack",
-  "c.tool.disclaimer": "Acest instrument oferă informații generale, nu sfaturi medicale. O notă descrie un ingredient într-un test de laborator, nu cum se comportă un produs finit pe pielea ta."
+  "c.tool.disclaimer": "Acest instrument oferă informații generale, nu sfaturi medicale. O notă descrie un ingredient într-un test de laborator, nu cum se comportă un produs finit pe pielea ta.",
+  "rail.qr": "Scanează cu camera telefonului ca să descarci aplicația"
  },
  "comedogenic": {
   "label": "Lipește lista de ingrediente a produsului tău",

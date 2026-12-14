@@ -3,6 +3,7 @@ import { withLocales } from './locales';
    Les textes de la page d'accueil restent dans i18n.js. */
 export const UI: Record<string, Record<string, string>> = {
   en: {
+    'rail.qr': "Scan with your phone camera to get the app",
     'nav.cta': 'Get the app', 'dock.h': 'Free face scan', 'dock.p': 'In the app · 4.7 ★', 'dock.btn': 'Download', 'nav.how': 'How it works', 'nav.tools': 'The app', 'nav.faq': 'FAQ',
     'plan.eyebrow': 'Your plan', 'skin.eyebrow': 'Your skincare',
     'foot.about': 'Your anti-acne plan, built for your skin.', 'foot.product': 'Product', 'foot.company': 'Company',
@@ -35,6 +36,7 @@ export const UI: Record<string, Record<string, string>> = {
     'c.tool.disclaimer': 'This tool is general information, not medical advice. A rating describes an ingredient in a lab test, not how a finished product behaves on your skin.',
   },
   fr: {
+    'rail.qr': "Scanne avec l'appareil photo de ton téléphone pour avoir l'app",
     'c.guides': 'Guides', 'c.resources': 'Ressources', 'c.methodology': 'Méthodologie', 'c.tools': 'Outils gratuits',
     'c.blog': 'Blog', 'c.blog.h1': 'Le blog AcneTrack', 'c.blog.lead': "Des articles sur l'acné, les ingrédients et les routines de soin.",
     'c.blog.title': 'Blog acné et skincare | AcneTrack', 'c.blog.desc': "Des articles sur l'acné, les ingrédients, les produits et les routines de soin, par l'équipe AcneTrack.",
@@ -61,6 +63,7 @@ export const UI: Record<string, Record<string, string>> = {
     'c.tool.disclaimer': "Cet outil donne une information générale, pas un avis médical. Une note décrit un ingrédient dans un test de laboratoire, pas le comportement d'un produit fini sur ta peau.",
   },
   de: {
+    'rail.qr': "Scanne mit der Handykamera, um die App zu laden",
     'c.guides': 'Ratgeber', 'c.resources': 'Ressourcen', 'c.methodology': 'Methodik', 'c.tools': 'Kostenlose Tools',
     'c.blog': 'Blog', 'c.blog.h1': 'Der AcneTrack-Blog', 'c.blog.lead': 'Artikel über Akne, Inhaltsstoffe und Hautpflege-Routinen.',
     'c.blog.title': 'Blog zu Akne und Hautpflege | AcneTrack', 'c.blog.desc': 'Artikel über Akne, Inhaltsstoffe, Produkte und Hautpflege-Routinen, vom AcneTrack-Team.',

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, follow">
+<title>Get AcneTrack</title>
+<link rel="canonical" href="https://acne-track.com/">
+<style>
+  body { margin: 0; min-height: 100vh; display: grid; place-items: center; font-family: system-ui, -apple-system, sans-serif; background: #FBF8F4; color: #1B1714; text-align: center; }
+  img { border-radius: 18px; }
+  a { display: block; margin: 10px auto; padding: 13px 22px; max-width: 240px; border-radius: 999px; background: #1B1714; color: #fff; text-decoration: none; font-weight: 600; }
+</style>
+<script>
+  /* Lien du QR code de la colonne app : envoie vers le bon store selon le téléphone. */
+  (function () {
+    var ua = navigator.userAgent || '';
+    var ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && 'ontouchend' in document);
+    if (ios) location.replace('https://apps.apple.com/us/app/acnetrack-your-acne-journey/id6743371480');
+    else if (/Android/.test(ua)) location.replace('https://play.google.com/store/apps/details?id=com.acnetrack.app');
+  })();
+</script>
+</head>
+<body>
+  <main>
+    <img src="/assets/Logo_Acnetrack.webp" width="72" height="72" alt="AcneTrack">
+    <p>AcneTrack</p>
+    <a href="https://apps.apple.com/us/app/acnetrack-your-acne-journey/id6743371480">App Store</a>
+    <a href="https://play.google.com/store/apps/details?id=com.acnetrack.app">Google Play</a>
+  </main>
+</body>
+</html>

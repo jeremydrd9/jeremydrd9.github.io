@@ -1,6 +1,8 @@
 ---
 import Base from './Base.astro';
 import AppCta from '../components/AppCta.astro';
+import AppRail from '../components/AppRail.astro';
+import PageHead from '../components/PageHead.astro';
 import { SITE, localPath, type Lang } from '../consts';
 import { t } from '../lib/i18n';
 interface Crumb { name: string; url: string }
@@ -20,8 +22,9 @@ interface Props {
 }
 const { lang, path, alternates, title, description, h1, lead, published, updated, crumbs, reviewer, sources = [], faq = [], related = [], kind = 'guide', disclaimer, summary = [], toc = [] } = Astro.props;
 const guide = kind !== 'page';
+// Colonne app collante sur ordinateur (guides, outils, pages générées). Avec un outil, elle commence sous l'outil.
+const toolFirst = Astro.slots.has('tool');
 const url = SITE + path;
-const date = new Intl.DateTimeFormat(lang, { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' }).format(updated);
 const org = { '@type': 'Organization', '@id': SITE + '/#organization', name: 'AcneTrack', url: SITE + '/' };
 const trail = [{ name: t(lang, 'c.home'), url: localPath(lang, '/') }, ...crumbs];
 const jsonLd: object[] = [
@@ -39,20 +42,12 @@ if (faq.length) jsonLd.push({ '@context': 'https://schema.org', '@type': 'FAQPag
   mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) });
 ---
 <Base lang={lang} title={title} description={description} path={path} alternates={alternates} ogType={kind === 'guide' ? 'article' : 'website'} jsonLd={jsonLd}>
-  <header class="phead">
-    <div class="wrap">
-      <ol class="crumbs">{trail.map((c) => <li><a href={c.url}>{c.name}</a></li>)}</ol>
-      <h1>{h1}</h1>
-      {lead && <p class="lead">{lead}</p>}
-      <p class="byline">
-        {kind === 'guide' && <>{t(lang, 'c.by')} {t(lang, 'c.team')} · </>}
-        {reviewer && <>{t(lang, 'c.reviewed')} {reviewer.url ? <a href={reviewer.url}>{reviewer.name}</a> : reviewer.name}, {reviewer.credentials} · </>}
-        {t(lang, 'c.updated')} <time datetime={updated.toISOString().slice(0, 10)}>{date}</time>
-      </p>
-    </div>
-  </header>
+  {(!guide || toolFirst) && <PageHead lang={lang} h1={h1} lead={lead} updated={updated} trail={trail} kind={kind} reviewer={reviewer} />}
   <slot name="tool" />
-  <article class="article">
+  <div class={guide ? 'with-rail' : 'no-rail'}>
+    <div class="rail-main">
+      {guide && !toolFirst && <PageHead lang={lang} h1={h1} lead={lead} updated={updated} trail={trail} kind={kind} reviewer={reviewer} left />}
+      <article class="article">
     {summary.length > 0 && <aside class="tldr">
       <p class="tldr-h">{t(lang, 'c.summary')}</p>
       <ul>{summary.map((x) => <li>{x}</li>)}</ul>
@@ -76,5 +71,8 @@ if (faq.length) jsonLd.push({ '@context': 'https://schema.org', '@type': 'FAQPag
     </>}
     {guide && <p class="note">{disclaimer ?? t(lang, 'c.disclaimer')}</p>}
   </article>
+    </div>
+    {guide && <AppRail lang={lang} current={path} />}
+  </div>
   {guide && <AppCta lang={lang} />}
 </Base>
