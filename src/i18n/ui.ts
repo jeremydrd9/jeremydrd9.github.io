@@ -3,7 +3,7 @@ import { withLocales } from './locales';
    Les textes de la page d'accueil restent dans i18n.js. */
 export const UI: Record<string, Record<string, string>> = {
   en: {
-    'nav.cta': 'Start', 'nav.how': 'How it works', 'nav.tools': 'The app', 'nav.faq': 'FAQ',
+    'nav.cta': 'Get the app', 'dock.h': 'Free face scan', 'dock.p': 'In the app · 4.7 ★', 'dock.btn': 'Download', 'nav.how': 'How it works', 'nav.tools': 'The app', 'nav.faq': 'FAQ',
     'plan.eyebrow': 'Your plan', 'skin.eyebrow': 'Your skincare',
     'foot.about': 'Your anti-acne plan, built for your skin.', 'foot.product': 'Product', 'foot.company': 'Company',
     'foot.legal': 'Legal', 'foot.languages': 'Languages', 'foot.techpage': 'Our technology', 'foot.aboutpage': 'About us',

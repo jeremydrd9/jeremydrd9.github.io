@@ -661,3 +661,17 @@ footer { border-top: 1px solid var(--fg-10); padding: 40px 0 120px; background: 
 .lang-menu button > span { display: inline-flex; align-items: center; gap: 10px; }
 .lang-btn .flag { vertical-align: middle; }
 footer [data-lang] .flag { margin-inline-end: 8px; }
+
+/* Barre app sur les pages de contenu : telephone et petite tablette seulement, logo a la place de l'icone scan. */
+body[data-page="content"] .dock-icon { background: #fff; border: 1px solid var(--fg-10); }
+body[data-page="content"] .dock-icon img { width: 30px; height: 30px; border-radius: 8px; }
+@media (min-width: 821px) { body[data-page="content"] .dock { display: none; } }
+/* Bouton « télécharger l'app » du header sur téléphone : on garde le drapeau sans le code langue pour lui laisser la place. */
+@media (max-width: 480px) {
+  .nav .btn-sm.cta { padding: 0 12px; font-size: 13px; white-space: nowrap; }
+  .nav #langLabel { display: none; }
+  .nav .lang-btn { padding: 0 6px; }
+}
+/* Petits téléphones (360 px, Android) : le logo seul, pour que le bouton app tienne en entier dans toutes les langues. */
+@media (max-width: 380px) { .nav .brand { font-size: 0; gap: 0; } }
+@media (max-width: 380px) { .dock-pill { gap: 9px; } .dock-btn { padding: 0 13px; font-size: 13px; } .dock-text b { font-size: 13px; } }

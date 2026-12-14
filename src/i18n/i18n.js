@@ -50,7 +50,7 @@ window.ACNETRACK_I18N = {
     'faq.q10': "Peut-on aussi scanner ses produits de soin ?",
     'faq.a10': "<p>Oui. L'app scanne tes produits de soin avec ta caméra. Sur ce site, nos <a href=\"/fr/tools/\">outils gratuits</a> vérifient une liste d'ingrédients : ingrédients comédogènes et déclencheurs de l'acné fongique.</p>",
     'meta.description': "AcneTrack est une application acné : scanne ton visage, réponds à quelques questions et reçois la cause probable de ton acné, ta routine et ton suivi. Analyse gratuite.",
-    'nav.how': 'Comment ça marche', 'nav.tools': "L'app", 'nav.reviews': 'Avis', 'nav.faq': 'FAQ', 'nav.cta': 'Commencer',
+    'nav.how': 'Comment ça marche', 'nav.tools': "L'app", 'nav.reviews': 'Avis', 'nav.faq': 'FAQ', 'nav.cta': "Télécharger l'app",
     'hero.pill': '4,7 <span class="stars" aria-hidden="true">★★★★★</span> · 300 000+ analyses',
     'hero.h1': 'Ton plan <span class="nw">anti-acné</span> sur mesure, <em>avec AcneTrack.</em>',
     'hero.lead': 'Scanne ton visage, et obtiens un plan sur mesure pour ton acné.',
@@ -102,7 +102,7 @@ window.ACNETRACK_I18N = {
     'foot.about': 'Ton plan anti-acné, fait pour ta peau.', 'foot.company': 'Entreprise', 'foot.contact': 'Contact', 'foot.privacy': 'Confidentialité', 'foot.terms': 'Conditions', 'foot.languages': 'Langues',
     'foot.product': 'Produit', 'foot.techpage': 'Notre technologie', 'foot.aboutpage': 'À propos', 'foot.careers': 'Carrières', 'foot.legal': 'Légal',
     'foot.disc': "AcneTrack n'est pas un dispositif médical et ne fournit pas d'avis médical.",
-    'dock.h': 'Scan gratuit', 'dock.p': 'Ton visage · 2 minutes', 'dock.btn': 'Commencer'
+    'dock.h': 'Scan gratuit', 'dock.p': "Dans l'app · 4,7 ★", 'dock.btn': 'Télécharger'
   },
   de: {
     'trust.private.p': 'Nie geteilt, auf Wunsch gelöscht',
@@ -153,7 +153,7 @@ window.ACNETRACK_I18N = {
     'faq.q10': 'Kann ich auch meine Pflegeprodukte scannen?',
     'faq.a10': '<p>Ja. Die App scannt Pflegeprodukte mit deiner Kamera. Auf dieser Website prüfen unsere <a href="/de/tools/">kostenlosen Tools</a> eine Inhaltsstoffliste auf komedogene Inhaltsstoffe und auf Auslöser von Pilzakne.</p>',
     'meta.description': 'AcneTrack ist eine Akne-App: Scanne dein Gesicht, beantworte ein paar Fragen und erhalte die wahrscheinliche Ursache deiner Akne, deine Routine und dein Tracking. Analyse kostenlos.',
-    'nav.how': "So funktioniert's", 'nav.tools': 'Die App', 'nav.reviews': 'Bewertungen', 'nav.faq': 'FAQ', 'nav.cta': 'Starten',
+    'nav.how': "So funktioniert's", 'nav.tools': 'Die App', 'nav.reviews': 'Bewertungen', 'nav.faq': 'FAQ', 'nav.cta': 'App laden',
     'hero.pill': '4,7 <span class="stars" aria-hidden="true">★★★★★</span> · 300.000+ Analysen',
     'hero.h1': 'Dein persönlicher <span class="nw">Anti-Akne-Plan</span>, <em>mit AcneTrack.</em>',
     'hero.lead': 'Scanne dein Gesicht und erhalte einen Plan nach Maß für deine Akne.',
@@ -205,6 +205,6 @@ window.ACNETRACK_I18N = {
     'foot.about': 'Dein Anti-Akne-Plan, gemacht für deine Haut.', 'foot.company': 'Unternehmen', 'foot.contact': 'Kontakt', 'foot.privacy': 'Datenschutz', 'foot.terms': 'Nutzungsbedingungen', 'foot.languages': 'Sprachen',
     'foot.product': 'Produkt', 'foot.techpage': 'Unsere Technologie', 'foot.aboutpage': 'Über uns', 'foot.careers': 'Karriere', 'foot.legal': 'Rechtliches',
     'foot.disc': 'AcneTrack ist kein Medizinprodukt und gibt keinen medizinischen Rat.',
-    'dock.h': 'Gratis-Scan', 'dock.p': 'Dein Gesicht · 2 Minuten', 'dock.btn': 'Starten'
+    'dock.h': 'Gratis-Scan', 'dock.p': 'In der App · 4,7 ★', 'dock.btn': 'Laden'
   }
 };

@@ -52,6 +52,27 @@
     };
     new IntersectionObserver(function (es) { heroCtaOut = !es[0].isIntersecting && es[0].boundingClientRect.top < 0; syncDock(); }).observe(document.querySelector('.hero .hero-cta'));
     new IntersectionObserver(function (es) { dlIn = es[0].isIntersecting; syncDock(); }).observe($('download'));
+  } else if ('IntersectionObserver' in window && dock && document.body.dataset.page === 'content') {
+    /* Pages de contenu : la barre app apparait une fois la lecture commencee,
+       et s'efface quand l'encart app ou le pied de page est a l'ecran. */
+    var seen = [], read = false;
+    var syncContentDock = function () {
+      var show = read && seen.length === 0;
+      dock.classList.toggle('show', show);
+      dock.setAttribute('aria-hidden', show ? 'false' : 'true');
+      dock.querySelector('a').tabIndex = show ? 0 : -1;
+    };
+    var onRead = function () { var r = scrollY > 480; if (r !== read) { read = r; syncContentDock(); } };
+    addEventListener('scroll', onRead, { passive: true }); onRead();
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) {
+        var i = seen.indexOf(e.target);
+        if (e.isIntersecting && i < 0) seen.push(e.target);
+        if (!e.isIntersecting && i >= 0) seen.splice(i, 1);
+      });
+      syncContentDock();
+    });
+    $$('.pcta, footer').forEach(function (b) { io.observe(b); });
   }
 
   /* ── Apparitions ── */
