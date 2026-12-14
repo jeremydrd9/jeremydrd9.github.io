@@ -47,7 +47,7 @@
       "topic": "Fungal acne vs regular acne: how to tell",
       "queries": "fungal acne vs closed comedones; fungal acne vs acne; acné fongique; pilzakne",
       "cluster": "condition",
-      "status": "todo",
+      "status": "done",
       "semrush": {
         "us": [
           880,
@@ -66,7 +66,16 @@
         ]
       },
       "langs_with_demand": "us 880+, de 5400 (fungal akne, KD 12), pl 4400, fr 1000, it 1000, ro 590",
-      "note": "Monté en tête le 13 déc 2026 (revue hebdo) : l'outil acné fongique reçoit 116 impressions (position 10,7) et la recherche « fungal acne safe » 15 impressions et 1 clic, on renforce ce groupe."
+      "note": "Monté en tête le 13 déc 2026 (revue hebdo) : l'outil acné fongique reçoit 116 impressions (position 10,7) et la recherche « fungal acne safe » 15 impressions et 1 clic, on renforce ce groupe.",
+      "done": "2026-12-14",
+      "urls": [
+        "/guides/fungal-acne-vs-acne/",
+        "/fr/guides/acne-fongique/",
+        "/de/guides/fungal-akne-pilzakne/",
+        "/pl/guides/tradzik-grzybiczy/",
+        "/it/guides/acne-fungina/",
+        "/ro/guides/acnee-fungica/"
+      ]
     },
     {
       "key": "creatine-acne",
