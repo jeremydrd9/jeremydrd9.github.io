@@ -24,7 +24,7 @@ const jsonLd = [
 const fmt = new Intl.DateTimeFormat(lang, { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
 ---
 <Base lang={lang} title={t(lang, 'c.blog.title')} description={t(lang, 'c.blog.desc')} path={path} alternates={alternates} jsonLd={jsonLd}>
-  <header class="phead"><div class="wrap">
+  <header class="phead is-left is-hub"><div class="wrap">
     <span class="eyebrow">{t(lang, 'c.blog')}</span>
     <h1>{t(lang, 'c.blog.h1')}</h1>
     <p class="lead">{t(lang, 'c.blog.lead')}</p>

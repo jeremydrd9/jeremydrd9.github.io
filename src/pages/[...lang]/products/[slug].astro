@@ -80,7 +80,7 @@ const TAG: Record<string, string> = { high: 'rate-high', mid: 'rate-mid', low: '
   crumbs={[{ name: 'Products', url: '/products/' }, { name: p.brand, url: brandUrl(p.brandKey) }]}
   faq={faq} sources={sources}
   related={alts.map((x) => ({ title: `${x.brand} ${x.name}`, url: productUrl(x) }))}>
-  <div class="pd-card">
+  <div class={p.photo ? 'pd-card' : 'pd-card is-nophoto'}>
     <div class="pd-img">{p.photo ? <img src={p.photo} alt={full} width="240" height="240" loading="eager"> : <img class="pd-logo" src={p.logo} alt={p.brand} width="96" height="96">}</div>
     <div class="pd-main">
       <p class="pd-brand"><a href={brandUrl(p.brandKey)}>{p.brand}</a> · {cat}{p.spf ? ` · SPF ${p.spf}` : ''}</p>

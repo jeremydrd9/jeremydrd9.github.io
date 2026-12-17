@@ -11,6 +11,9 @@ export async function published<N extends Name>(name: N): Promise<CollectionEntr
   return all.filter((e) => import.meta.env.DEV || !e.data.draft);
 }
 
+/** Temps de lecture en minutes (200 mots par minute). */
+export const readMin = (e: { body?: string }) => Math.max(1, Math.round((e.body ?? '').split(/\s+/).filter(Boolean).length / 200));
+
 export function entryUrl(name: Name, e: { id: string }): string {
   const slug = entrySlug(e);
   return localPath(entryLang(e), name === 'pages' ? `/${slug}/` : `/${name}/${slug}/`);

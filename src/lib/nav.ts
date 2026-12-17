@@ -11,6 +11,7 @@ export function navItems(lang: Lang, extras: { guides: string | null; tools: str
   return [
     { href: home + '#how', label: t(lang, 'nav.how') },
     ...(extras.tools ? [{ href: extras.tools, label: t(lang, 'c.tools') }] : []),
+    ...(lang === 'en' ? [{ href: '/products/', label: t(lang, 'c.products') }] : []),
     ...(extras.guides ? [{ href: extras.guides, label: t(lang, 'c.guides') }] : []),
     { href: home + '#faq', label: t(lang, 'nav.faq') },
   ];

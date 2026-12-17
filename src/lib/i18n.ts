@@ -2,6 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import vm from 'node:vm';
 import type { Lang } from '../consts';
+import { EXTRA } from '../i18n/extra';
 import { UI } from '../i18n/ui';
 
 /* Les traductions historiques (src/i18n/i18n.js, i18n-pages.js) sont écrites pour le navigateur
@@ -27,5 +28,5 @@ export function legacyDicts(): Record<string, Dict> {
 
 /** Texte d'interface : d'abord les nouvelles chaînes (ui.ts), puis les traductions historiques, puis l'anglais. */
 export function t(lang: Lang, key: string, fallback = ''): string {
-  return UI[lang]?.[key] ?? legacyDicts()[lang]?.[key] ?? UI.en[key] ?? fallback;
+  return EXTRA[lang]?.[key] ?? UI[lang]?.[key] ?? legacyDicts()[lang]?.[key] ?? UI.en[key] ?? fallback;
 }

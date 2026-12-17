@@ -21,6 +21,7 @@ jobs:
         with: { node-version: 22, cache: npm }
       - run: npm ci
       - run: npm run build
+      - run: npm run check:mobile
       - uses: actions/upload-pages-artifact@v3
         with: { path: dist }
   deploy:

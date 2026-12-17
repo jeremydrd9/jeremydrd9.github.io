@@ -6,17 +6,17 @@
 .phead .byline a { color: var(--fg); font-weight: 600; }
 .article { max-width: 720px; margin: 0 auto; padding: 8px var(--gutter) 56px; }
 .article h2 { margin: 44px 0 14px; font-size: 26px; scroll-margin-top: calc(var(--nav-h) + 16px); }
-.article h3 { margin: 28px 0 8px; font-family: "Manrope", system-ui, sans-serif; font-size: 18px; font-weight: 700; letter-spacing: 0; line-height: 1.35; }
-.article p, .article li { font-size: 16.5px; line-height: 1.7; color: var(--fg-70); }
-.article p { margin: 0 0 16px; }
-.article ul, .article ol { margin: 0 0 16px; padding-left: 22px; }
-.article li { margin-bottom: 8px; }
-.article strong { color: var(--fg); font-weight: 700; }
-.article a { color: var(--fg); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; text-decoration-color: var(--peach-deep); }
-.article a:hover { color: var(--peach-deep); }
-.article table { width: 100%; margin: 0 0 20px; border-collapse: collapse; font-size: 15px; display: block; overflow-x: auto; }
-.article th, .article td { padding: 10px 12px; border-bottom: 1px solid var(--fg-10); text-align: left; }
-.article th { font-weight: 700; color: var(--fg); }
+.article :where(h3) { margin: 28px 0 8px; font-family: "Manrope", system-ui, sans-serif; font-size: 18px; font-weight: 700; letter-spacing: 0; line-height: 1.35; }
+.article :where(p, li) { font-size: 16.5px; line-height: 1.7; color: var(--fg-70); }
+.article :where(p) { margin: 0 0 16px; }
+.article :where(ul, ol) { margin: 0 0 16px; padding-left: 22px; }
+.article :where(li) { margin-bottom: 8px; }
+.article :where(strong) { color: var(--fg); font-weight: 700; }
+.article :where(a) { color: var(--fg); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; text-decoration-color: var(--peach-deep); }
+.article :where(a:hover) { color: var(--peach-deep); }
+.article :where(table) { width: 100%; margin: 0 0 20px; border-collapse: collapse; font-size: 15px; display: block; overflow-x: auto; }
+.article :where(th, td) { padding: 10px 12px; border-bottom: 1px solid var(--fg-10); text-align: left; }
+.article :where(th) { font-weight: 700; color: var(--fg); }
 .article blockquote { margin: 0 0 16px; padding: 14px 18px; background: var(--peach-soft); border-radius: 16px; }
 .article blockquote p { margin: 0; }
 .article .note { margin: 32px 0 0; padding: 16px 20px; background: var(--card); border: 1px solid var(--fg-6); border-radius: 18px; font-size: 14.5px; color: var(--fg-55); }
@@ -140,7 +140,7 @@
 .tcard-go { display: inline-flex; align-items: center; gap: 6px; margin-top: 16px; font-weight: 700; font-size: 14.5px; color: var(--fg); }
 .tcard-go svg { width: 16px; height: 16px; transition: transform .2s var(--ease); }
 .tcard:hover .tcard-go svg { transform: translateX(3px); }
-@media (min-width: 900px) { .cards.cards-3 { grid-template-columns: repeat(3, 1fr); max-width: 1080px; } }
+@media (min-width: 900px) { .cards.cards-3 { grid-template-columns: repeat(3, 1fr); } }
 
 /* Pages par ingrédient et par paire */
 .factcard { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin: 0 0 8px; padding: 20px 22px; background: var(--card); border: 1px solid var(--fg-6); border-radius: 22px; box-shadow: var(--shadow); }
@@ -155,7 +155,7 @@
 .factcard.is-text .factcard-s { margin-top: 8px; font-style: italic; }
 .article tr.is-here td { background: var(--peach-soft); font-weight: 600; }
 .article .cmp-table td:last-child, .article .cmp-table th:last-child { text-align: right; white-space: nowrap; }
-.article h3 { margin: 24px 0 10px; font-size: 18px; }
+.article :where(h3) { margin: 24px 0 10px; font-size: 18px; }
 .poplinks { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 8px; padding: 0 !important; list-style: none; }
 .article .poplinks a { display: inline-block; padding: 8px 14px; border: 1px solid var(--fg-10); border-radius: 999px; background: var(--card); font-size: 14.5px; font-weight: 600; text-decoration: none; }
 .article .poplinks a:hover { border-color: var(--peach-deep); }
@@ -265,7 +265,7 @@
 
 /* Blog (articles Pushrank) */
 .blog-hero { display: block; width: 100%; height: auto; aspect-ratio: 1200 / 630; object-fit: cover; border-radius: 22px; margin: 0 0 28px; }
-.article img { max-width: 100%; height: auto; border-radius: 16px; }
+.article :where(img) { max-width: 100%; height: auto; border-radius: 16px; }
 .blog-cards a img { display: block; width: 100%; height: auto; aspect-ratio: 1200 / 630; object-fit: cover; border-radius: 14px; margin-bottom: 14px; }
 .blog-cards time { display: block; margin-top: 10px; font-size: 13px; color: var(--fg-55); }
 @media (min-width: 720px) { .blog-cards { grid-template-columns: repeat(2, 1fr); } }
@@ -311,6 +311,53 @@ body[data-page="content"] .phead .wrap > * { opacity: 1; transform: none; transi
 /* Halo coupé net sous le menu et au milieu des pages outil. */
 body[data-page="content"] .nav:not(.scrolled) { background: transparent; -webkit-backdrop-filter: none; backdrop-filter: none; }
 .with-rail:not(:has(.phead))::before { display: none; }
+
+/* ── Gabarits harmonisés (17 déc 2026) : tout à gauche, même colonne pour les guides et les outils ── */
+.phead.is-hub { padding-bottom: 28px; }
+.phead.is-left.is-hub::before { display: block; }
+.hub-more { margin-bottom: 40px; }
+.hub-more h2 { margin: 0 0 8px; font-size: 22px; }
+.hub-more p { max-width: 70ch; color: var(--fg-70); }
+.hub-more a { font-weight: 600; color: var(--fg); text-decoration: underline; text-underline-offset: 3px; text-decoration-color: var(--peach-deep); }
+.cards { max-width: var(--max); }
+@media (min-width: 720px) { .cards-tools { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 719px) {
+  .cards .tcard { display: grid; grid-template-columns: 44px 1fr; column-gap: 14px; padding: 18px; }
+  .tcard-ic { grid-row: 1 / span 4; width: 44px; height: 44px; margin: 0; }
+  .tcard-tag { display: none; }
+  .tcard-go { margin-top: 10px; }
+}
+.cards .gcard { display: flex; flex-direction: column; overflow: hidden; padding: 0 0 20px; }
+.gcover { display: block; width: 100%; height: auto; aspect-ratio: 400 / 190; margin-bottom: 16px; }
+.gcard > :not(svg) { margin-left: 20px; margin-right: 20px; }
+.gcard-min { margin-bottom: 6px; font-size: 13px; font-weight: 600; color: var(--fg-55); }
+.article .tldr-more, .article .toc details { margin: 0; padding: 0; border: 0; background: none; }
+.article .tldr-more summary, .article .toc summary { border: 0; }
+.tldr-more summary, .toc summary { cursor: pointer; list-style: none; }
+.tldr-more summary::-webkit-details-marker, .toc summary::-webkit-details-marker { display: none; }
+.tldr-more summary { margin-top: 10px; padding: 6px 0; font-size: 14.5px; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+.tldr-more[open] summary { display: none; }
+.tldr-more ul { margin-top: 6px !important; }
+.article .toc-h { display: flex; align-items: center; justify-content: space-between; margin: 0; padding: 4px 0; }
+.toc-h::after { content: ""; width: 8px; height: 8px; margin: -4px 4px 0 0; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: rotate(45deg); transition: transform .2s; }
+.toc details[open] .toc-h { margin-bottom: 10px; }
+.toc details[open] .toc-h::after { transform: rotate(225deg); margin-top: 4px; }
+@media (max-width: 820px) {
+  body[data-page="content"] .nav .cta { transition: opacity .25s, visibility .25s; }
+  body.dock-on .nav .cta { opacity: 0; visibility: hidden; }
+}
+@media (min-width: 1100px) { .rail-main .tool { margin: 0; padding: 0 0 8px; } }
+/* Outil routine : recherche d'abord, marques sur une ligne à faire glisser */
+.rt .tool-actions { margin: 8px 0 14px; }
+.rt-brands { display: flex; overflow-x: auto; margin: 0 -20px 14px; padding: 2px 20px; scrollbar-width: none; }
+.rt-brands::-webkit-scrollbar { display: none; }
+.rt-brand { flex: 0 0 104px; height: 48px; }
+@media (min-width: 720px) { .rt-brands { margin: 0 -28px 14px; padding: 2px 28px; } }
+/* Fiche sans photo : le logo à côté du nom, pas de grand cadre vide */
+.pd-card.is-nophoto { align-items: flex-start; }
+.pd-card.is-nophoto .pd-img { width: 84px; height: 84px; }
+.pd-card.is-nophoto .pd-img img.pd-logo { width: 62px; height: 62px; }
+@media (max-width: 640px) { .pd-card.is-nophoto .pd-img { width: 72px; height: 56px; } .pd-card { gap: 14px; } }
 
 /* ── Équipe et pages auteurs ── */
 .ppl { padding: 36px 0 40px; border-top: 1px solid var(--fg-6); }
@@ -364,7 +411,7 @@ body[data-page="content"] .nav:not(.scrolled) { background: transparent; -webkit
 
 /* ── Colonne app collante (guides, outils, pages générées), 14 déc 2026, modèle Lovi ──
    Sur ordinateur : texte à gauche, app à droite qui suit la lecture. Sur mobile : la barre app (Dock) prend le relais. */
-.phead.is-left { text-align: left; }
+.phead.is-left { text-align: start; }
 .phead.is-left::before { display: none; }
 /* Le halo pêche passe sur toute la largeur, derrière le titre et la colonne. */
 .with-rail { position: relative; }

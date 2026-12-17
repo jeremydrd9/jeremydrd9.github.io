@@ -4,7 +4,7 @@ import Article from '../../../layouts/Article.astro';
 import { localPath } from '../../../consts';
 import { person } from '../../../data/people';
 import { t } from '../../../lib/i18n';
-import { alternatesOf, entryLang, entrySlug, entryUrl, published } from '../../../lib/content';
+import { alternatesOf, entryLang, entrySlug, entryUrl, published, readMin } from '../../../lib/content';
 
 export async function getStaticPaths() {
   const all = await published('guides');
@@ -26,6 +26,6 @@ const related = d.related
 <Article lang={lang} path={entryUrl('guides', entry)} alternates={alternatesOf('guides', all, d.key)}
   title={d.title} description={d.description} h1={d.h1 ?? d.title} lead={d.lead} published={d.published} updated={d.updated}
   crumbs={[{ name: t(lang, 'c.guides'), url: localPath(lang, '/guides/') }]}
-  author={person(d.author)} sources={d.sources} faq={d.faq} related={related} summary={d.summary} toc={toc}>
+  author={person(d.author)} sources={d.sources} faq={d.faq} related={related} summary={d.summary} toc={toc} minutes={readMin(entry)}>
   <Content />
 </Article>

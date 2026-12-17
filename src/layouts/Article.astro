@@ -12,7 +12,7 @@ interface Props {
   lang: Lang; path: string; alternates: Partial<Record<Lang, string>>;
   title: string; description: string; h1: string; lead?: string;
   published: Date; updated: Date; crumbs: Crumb[];
-  author?: Person;
+  author?: Person; minutes?: number;
   sources?: { title: string; publisher: string; url: string }[];
   faq?: { q: string; a: string }[];
   related?: { title: string; url: string }[];
@@ -22,10 +22,8 @@ interface Props {
   kind?: 'guide' | 'tool' | 'page';
   disclaimer?: string;
 }
-const { lang, path, alternates, title, description, h1, lead, published, updated, crumbs, author, sources = [], faq = [], related = [], kind = 'guide', disclaimer, summary = [], toc = [] } = Astro.props;
+const { lang, path, alternates, title, description, h1, lead, published, updated, crumbs, author, sources = [], faq = [], related = [], kind = 'guide', disclaimer, summary = [], toc = [], minutes } = Astro.props;
 const guide = kind !== 'page';
-// Colonne app collante sur ordinateur (guides, outils, pages générées). Avec un outil, elle commence sous l'outil.
-const toolFirst = Astro.slots.has('tool');
 const url = SITE + path;
 const org = { '@type': 'Organization', '@id': SITE + '/#organization', name: 'AcneTrack', url: SITE + '/' };
 const ld = (p: Person) => ({ '@type': 'Person', '@id': SITE + personUrl(p) + '#person', name: p.name, url: SITE + personUrl(p), ...(p.credentials ? { honorificSuffix: p.credentials.t } : {}) });
@@ -44,20 +42,21 @@ if (faq.length) jsonLd.push({ '@context': 'https://schema.org', '@type': 'FAQPag
   mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) });
 ---
 <Base lang={lang} title={title} description={description} path={path} alternates={alternates} ogType={kind === 'guide' ? 'article' : 'website'} jsonLd={jsonLd}>
-  {(!guide || toolFirst) && <PageHead lang={lang} h1={h1} lead={lead} updated={updated} trail={trail} kind={kind} author={author} />}
-  <slot name="tool" />
+  {!guide && <PageHead lang={lang} h1={h1} lead={lead} updated={updated} trail={trail} kind={kind} author={author} />}
   <div class={guide ? 'with-rail' : 'no-rail'}>
     <div class="rail-main">
-      {guide && !toolFirst && <PageHead lang={lang} h1={h1} lead={lead} updated={updated} trail={trail} kind={kind} author={author} left />}
+      {guide && <PageHead lang={lang} h1={h1} lead={lead} updated={updated} trail={trail} kind={kind} author={author} minutes={minutes} left />}
+      <slot name="tool" />
       <article class="article">
     {summary.length > 0 && <aside class="tldr">
       <p class="tldr-h">{t(lang, 'c.summary')}</p>
-      <ul>{summary.map((x) => <li>{x}</li>)}</ul>
+      <ul>{summary.slice(0, 3).map((x) => <li>{x}</li>)}</ul>
+      {summary.length > 3 && <details class="tldr-more"><summary>{t(lang, 'c.more')}</summary><ul>{summary.slice(3).map((x) => <li>{x}</li>)}</ul></details>}
     </aside>}
-    {toc.length > 2 && <nav class="toc" aria-label={t(lang, 'c.toc')}>
-      <p class="toc-h">{t(lang, 'c.toc')}</p>
+    {toc.length > 2 && <nav class="toc" aria-label={t(lang, 'c.toc')}><details>
+      <summary class="toc-h">{t(lang, 'c.toc')}</summary>
       <ol>{toc.map((h) => <li><a href={'#' + h.slug}>{h.text}</a></li>)}{faq.length > 0 && <li><a href="#faq">{t(lang, 'c.faq')}</a></li>}</ol>
-    </nav>}
+    </details></nav>}
     <slot />
     {faq.length > 0 && <>
       <h2 id="faq">{t(lang, 'c.faq')}</h2>

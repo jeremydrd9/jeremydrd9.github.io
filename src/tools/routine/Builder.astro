@@ -19,13 +19,15 @@ const example = [pick('cerave', 'foaming facial'), pick('the-ordinary', 'niacina
 ---
 <section class="tool rt" id="routine" data-strings={JSON.stringify(s)} data-products={JSON.stringify(data)} data-example={example.join(',')}>
   <div class="tool-box">
-    <p class="rt-h">{s.brands}</p>
+    <input id="rt-q" class="rt-q" type="search" placeholder={s.ph} aria-label={s.search} autocomplete="off">
+    <div class="tool-actions">
+      <button type="button" class="tool-link" data-act="example">{s.example}</button>
+      <button type="button" class="tool-link" data-act="clear" hidden>{s.clear}</button>
+    </div>
     <div class="rt-brands" role="group" aria-label={s.brands}>
       <button type="button" class="rt-brand rt-all" data-brand="" aria-pressed="true">{s.all}</button>
       {BRANDS.map((b) => <button type="button" class="rt-brand" data-brand={b.key} aria-pressed="false" title={b.name}><img src={logo(b.key)} alt={b.name} loading="lazy" height="28"></button>)}
     </div>
-    <label class="rt-h" for="rt-q">{s.search}</label>
-    <input id="rt-q" class="rt-q" type="search" placeholder={s.ph} autocomplete="off">
     <ul class="rt-list" aria-live="polite"></ul>
     <p class="rt-none" hidden>{s.none}</p>
     <details class="rt-generic">
@@ -33,10 +35,6 @@ const example = [pick('cerave', 'foaming facial'), pick('the-ordinary', 'niacina
       <div class="chips">{GENERIC.map((g) => <button type="button" class="chip rt-g" data-g={g.id}><span>{s['g_' + g.id]}</span></button>)}</div>
     </details>
     <div class="rt-mine" hidden><p class="rt-h">{s.mine}</p><ul></ul></div>
-    <div class="tool-actions">
-      <button type="button" class="tool-link" data-act="example">{s.example}</button>
-      <button type="button" class="tool-link" data-act="clear" hidden>{s.clear}</button>
-    </div>
   </div>
   <p class="tool-hint rt-empty">{s.empty}</p>
   <div class="tool-out" aria-live="polite" hidden>

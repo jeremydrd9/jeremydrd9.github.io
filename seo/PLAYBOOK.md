@@ -13,7 +13,7 @@ Jérémy a demandé que tout tourne sans lui (9 déc 2026) : tu publies sans att
 4. **Citations.** Paraphrase les sources. Pas de copie de phrases entières.
 5. **Le contrôle doit passer.** `npm run build` lance `scripts/check-content.mjs` puis la construction. Si ça échoue, corrige. Ne contourne jamais le contrôle et n'ajoute un domaine à la liste des sources autorisées que s'il s'agit d'un organisme officiel ou d'une revue scientifique.
 6. **Rien d'autre que le site.** Ne touche pas à l'app, à Pushrank, à la Search Console, aux réglages GitHub. Ne publie rien ailleurs.
-6 bis. **Signature : « l'équipe AcneTrack »** (décision de Jérémy du 10 déc 2026). Jamais de nom de personne, jamais de faux expert ni de faux relecteur.
+6 bis. **Signature : « l'équipe AcneTrack »** (décision de Jérémy du 10 déc 2026), sauf article écrit par un médecin validé dans `src/data/people.ts` : champ `author: <slug>` (17 déc 2026). Tes propres guides ne portent jamais de nom de personne. Jamais de faux expert, jamais de mention « relu par ».
 6 ter. **Brouillons Pushrank.** `seo/pushrank-drafts/` contient des brouillons IA exportés de Pushrank et leur revue (`REVIEW.md`). Tu peux en reprendre la structure et les angles quand un sujet de la file y correspond, jamais les affirmations sans les sourcer toi-même.
 7. **En cas de doute sérieux** (source contradictoire, sujet sensible comme grossesse, médicament sur ordonnance, mineurs), écris le guide en `draft: true`, note pourquoi dans `seo/LOG.md`, et passe au sujet suivant.
 
@@ -22,7 +22,7 @@ Jérémy a demandé que tout tourne sans lui (9 déc 2026) : tu publies sans att
 Demande de Jérémy du 9 déc 2026 : chaque article suit les meilleures pratiques connues pour Google et pour les assistants IA (ChatGPT, Perplexity, Claude, Gemini, aperçus IA de Google). Ces assistants reprennent les passages courts, autonomes et sourcés. On écrit donc pour qu'un paragraphe isolé ait du sens tout seul.
 
 **En tête de page**
-- `summary` (obligatoire, vérifié par le contrôle) : 3 à 6 phrases, chacune compréhensible seule, avec le sujet nommé en toutes lettres et un fait précis. C'est le bloc « En bref », repris dans les données structurées.
+- `summary` (obligatoire, vérifié par le contrôle) : 3 à 6 phrases, les 3 premières restent visibles et le reste se déplie, donc les plus utiles d'abord, chacune compréhensible seule, avec le sujet nommé en toutes lettres et un fait précis. C'est le bloc « En bref », repris dans les données structurées.
 - `lead` : la réponse en 1 à 2 phrases, 40 à 60 mots au total avec le premier paragraphe, contenant la question telle qu'elle est tapée.
 - Titre de 65 caractères au plus, avec la recherche principale au début. Description de 140 à 160 caractères qui donne déjà un élément de réponse.
 
@@ -104,7 +104,7 @@ Pushrank publie ses articles par webhook : la fonction Supabase `pushrank-webhoo
    - le reste suit la section « Normes de rédaction » ci-dessus (bloc `summary`, longueur, sections qui commencent par leur réponse, liens internes).
 5. **L'app, à trois endroits**, en encadré (`> **Phrase d'accroche.** Texte.`), chaque fois rattachée au problème que le lecteur vient de lire. Fonctions réelles à citer, et seulement celles-là : scan du visage et questionnaire qui donnent les causes probables et un plan ; routine du matin et du soir ; scanner de produits ; scanner d'aliments ; scans à comparer avant et après ; journal de peau quotidien ; coach IA. Le premier encadré contient un lien vers `/#download` (`/fr/#download`, `/de/#download`).
 6. **Fichiers.** Un fichier par langue dans `src/content/guides/<langue>/<slug>.md`, même `key` dans les trois. Slug dans la langue, calqué sur la recherche. Titre de 65 caractères au plus, description de 70 à 165. Les titres des sources sont les titres exacts.
-7. **Publier.** `npm run build`, puis `git add -A ':!.DS_Store'`, commit en anglais (`feat: guide, <sujet> (EN/FR/DE)`, terminé par la ligne `Co-Authored-By: Claude <noreply@anthropic.com>`), `git pull --rebase --autostash origin main`, `git push origin main`. Attends la fin du déploiement (`gh run watch`) et vérifie que les adresses répondent 200.
+7. **Publier.** `npm run build`, puis `npm run check:mobile` (toutes les pages à 375 px ; le déploiement est bloqué s'il échoue, corrige la page au lieu de contourner), puis `git add -A ':!.DS_Store'`, commit en anglais (`feat: guide, <sujet> (EN/FR/DE)`, terminé par la ligne `Co-Authored-By: Claude <noreply@anthropic.com>`), `git pull --rebase --autostash origin main`, `git push origin main`. Attends la fin du déploiement (`gh run watch`) et vérifie que les adresses répondent 200.
 8. **Tracer.** Dans `seo/backlog.json`, passe le sujet à `done` avec la date et les adresses. Ajoute trois lignes à `seo/LOG.md` : date, ce qui est publié, ce qui est resté sans source.
 
 Un guide par exécution. Si le temps manque, mieux vaut un guide en `draft: true` qu'un guide bâclé en ligne.

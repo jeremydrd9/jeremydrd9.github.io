@@ -59,6 +59,7 @@
     var syncContentDock = function () {
       var show = read && seen.length === 0;
       dock.classList.toggle('show', show);
+      document.body.classList.toggle('dock-on', show); // un seul appel vers l'app à la fois
       dock.setAttribute('aria-hidden', show ? 'false' : 'true');
       dock.querySelector('a').tabIndex = show ? 0 : -1;
     };
