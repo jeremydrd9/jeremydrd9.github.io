@@ -9,9 +9,9 @@ export interface Person {
 export const PEOPLE: Person[] = [
   /* Profil et photo fournis par Zain (Google Doc du 17 déc 2026, Fiverr). Numéro d'inscription PMDC encore à recevoir. */
   {
-    slug: 'zain-maqbool', name: 'Zain Maqbool', credentials: { t: 'MD' }, role: 'Medical contributor', initials: 'ZM',
+    slug: 'zain-maqbool', name: 'Zain Maqbool', credentials: { t: 'MD' }, role: 'Medical Board', initials: 'ZM',
     photo: '/assets/people/zain-maqbool.jpg', linkedin: 'https://www.linkedin.com/in/zain-maqbool-259a1a30b/',
-    line: { t: 'Medical doctor with a Diploma in Dermatology, focused on acne' },
+    line: { t: 'Diploma in Dermatology, acne and skin care' },
   },
 ];
 

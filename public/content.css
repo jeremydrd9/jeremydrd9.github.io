@@ -373,7 +373,7 @@ body[data-page="content"] .nav:not(.scrolled) { background: transparent; -webkit
 .ppl-name { font-weight: 700; font-size: 16px; }
 .ppl-card a.ppl-name { color: var(--fg); text-decoration: underline; text-decoration-color: var(--fg-10); text-underline-offset: 3px; }
 .ppl-card a.ppl-name:hover { text-decoration: underline; text-underline-offset: 3px; text-decoration-color: var(--peach-deep); }
-.ppl-role { margin-top: 2px; font-size: 14px; font-weight: 600; color: #B55A14; }
+.ppl-role { margin-top: 2px; font-size: 14px; font-weight: 600; color: #D96A1C; }
 .ppl-line { margin-top: 4px; font-size: 14px; line-height: 1.45; color: var(--fg-70); }
 /* Info manquante, brouillon seulement. */
 .todo { outline: 1.5px dashed #D9482B; outline-offset: 3px; border-radius: 4px; color: #A8321B !important; font-style: normal; }
