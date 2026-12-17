@@ -16,6 +16,27 @@
   var PLAY = 'https://play.google.com/store/apps/details?id=com.acnetrack.app';
   var ua = navigator.userAgent;
   var storeHref = /iPhone|iPad|iPod/.test(ua) ? APP_STORE : /Android/.test(ua) ? PLAY : '';
+
+  /* ── Encarts app dans les guides ──
+     Une citation du guide qui renvoie vers #download devient un encart : icône, texte, bouton et preuve.
+     Le bouton reprend le texte du bouton du menu et la preuve celle de la colonne app : déjà traduits. */
+  var navCta = document.querySelector('.nav .cta'), proof = document.querySelector('.rail-proof');
+  $$('.article blockquote').forEach(function (q) {
+    var link = q.querySelector('a[href$="#download"]');
+    if (!link || !navCta) return;
+    q.classList.add('app-note');
+    var icon = document.createElement('img');
+    icon.className = 'app-note-icon'; icon.src = '/assets/Logo_Acnetrack.webp'; icon.alt = ''; icon.width = 52; icon.height = 52;
+    q.insertBefore(icon, q.firstChild);
+    var go = document.createElement('div'); go.className = 'app-note-go';
+    var btn = document.createElement('a'); btn.className = 'app-note-btn cta'; btn.href = link.getAttribute('href');
+    btn.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12M6 10l6 6 6-6M5 20h14"/></svg>';
+    btn.appendChild(document.createTextNode(navCta.textContent.trim()));
+    go.appendChild(btn);
+    if (proof) { var s = document.createElement('span'); s.className = 'app-note-proof'; s.textContent = proof.textContent.trim(); go.appendChild(s); }
+    q.appendChild(go);
+  });
+
   $$('.cta').forEach(function (a) {
     if (FUNNEL_URL) a.href = FUNNEL_URL;
     else if (storeHref) { a.href = storeHref; a.target = '_blank'; a.rel = 'noopener'; }
@@ -268,6 +289,27 @@
     b.addEventListener('click', function () { store(b.dataset.lang); if (b.dataset.lang !== lang) location.href = b.dataset.href + location.hash; else setMenu(false); });
   });
   applyShots(lang);
+
+  /* ── Blocs dépliables (FAQ, sommaire) : ouverture et fermeture en douceur ──
+     On anime la hauteur du <details> entre sa taille fermée et ouverte. */
+  if (!still && 'animate' in Element.prototype) {
+    $$('details').forEach(function (d) {
+      var sum = d.querySelector('summary'), anim = null;
+      if (!sum) return;
+      sum.addEventListener('click', function (e) {
+        e.preventDefault();
+        if (anim) anim.cancel();
+        var from = d.offsetHeight, opening = !d.open;
+        d.classList.add('is-anim');
+        if (opening) d.open = true;
+        var to = opening ? d.scrollHeight : sum.offsetHeight + parseFloat(getComputedStyle(d).borderBottomWidth || 0);
+        d.style.overflow = 'hidden';
+        anim = d.animate({ height: [from + 'px', to + 'px'] }, { duration: opening ? 320 : 240, easing: 'cubic-bezier(.22, 1, .36, 1)' });
+        anim.onfinish = function () { if (!opening) d.open = false; d.style.overflow = ''; d.classList.remove('is-anim'); anim = null; };
+        anim.oncancel = function () { d.style.overflow = ''; d.classList.remove('is-anim'); };
+      });
+    });
+  }
 
   /* Anciens liens ?lang=fr, puis langue choisie ou langue du navigateur : seulement depuis la page anglaise,
      pour qu'un lien direct vers /fr/ ou /de/ reste dans sa langue. */

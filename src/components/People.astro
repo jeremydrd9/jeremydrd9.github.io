@@ -7,10 +7,12 @@ import { fullName, personUrl, visiblePeople } from '../data/people';
 interface Props { lang: Lang }
 const { lang } = Astro.props;
 const people = visiblePeople();
+/* Phrase Skinive : à garder seulement tant que le scan de boutons de l'app appelle vraiment Skinive (abonnement actif). */
+const SHOW_SKINIVE = true;
 ---
 {people.length > 0 && <section class="ppl" aria-labelledby="ppl-h"><div class="wrap">
   <h2 id="ppl-h">{t(lang, 'ppl.h')}</h2>
-  <p class="ppl-lead">{t(lang, 'ppl.lead')}</p>
+  <p class="ppl-lead">{t(lang, 'ppl.lead')}{SHOW_SKINIVE && <> {t(lang, 'ppl.skinive')}</>}</p>
   <ul class="ppl-row">{people.map((p) => <li><div class="ppl-card">
     <Avatar p={p} />
     {personUrl(p) ? <a class="ppl-name" href={personUrl(p)} rel="noopener" target="_blank">{fullName(p)}</a> : <span class="ppl-name">{fullName(p)}</span>}

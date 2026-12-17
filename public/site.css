@@ -675,3 +675,46 @@ body[data-page="content"] .dock-icon img { width: 30px; height: 30px; border-rad
 /* Petits téléphones (360 px, Android) : le logo seul, pour que le bouton app tienne en entier dans toutes les langues. */
 @media (max-width: 380px) { .nav .brand { font-size: 0; gap: 0; } }
 @media (max-width: 380px) { .dock-pill { gap: 9px; } .dock-btn { padding: 0 13px; font-size: 13px; } .dock-text b { font-size: 13px; } }
+
+/* ── Site blanc et fluide (17 déc 2026), comme l'app et Lovi ──
+   Fond blanc partout ; la couleur pêche est gardée pour ce qu'on veut mettre en avant
+   (encarts app, En bref, verdicts, appel final). Transitions douces au survol et à l'ouverture. */
+:root {
+  --bg: #FFFFFF;
+  --bg-2: #F6F4F1;
+  --soft: #FAF8F6;
+  --ease-out: cubic-bezier(.22, 1, .36, 1);
+}
+.nav { background: rgba(255, 255, 255, .82); }
+/* Plus de halo pêche derrière chaque titre : le fond reste blanc. */
+.hero::before, .phead::before, .with-rail::before { display: none !important; }
+.again, .pcta { background: var(--bg); }
+
+/* Transitions par défaut, sans peser sur la spécificité des règles existantes. */
+:where(a, button, summary, .btn, .chip span, .rt-brand, .rail-btn, .appcard-btn) {
+  transition: color .22s var(--ease-out), background-color .22s var(--ease-out), border-color .22s var(--ease-out),
+    text-decoration-color .22s var(--ease-out), box-shadow .25s var(--ease-out), opacity .22s var(--ease-out), transform .25s var(--ease-out);
+}
+.btn { transition: transform .25s var(--ease-out), background-color .22s var(--ease-out), box-shadow .25s var(--ease-out); }
+.btn:hover { transform: translateY(-1px); }
+.btn:active { transform: scale(.97); }
+.nav-links a { position: relative; }
+.nav-links a::after { content: ""; position: absolute; left: 0; right: 0; bottom: -6px; height: 2px; border-radius: 2px; background: var(--peach-deep); transform: scaleX(0); transform-origin: left; transition: transform .28s var(--ease-out); }
+.nav-links a:hover::after { transform: scaleX(1); }
+.lang-menu button, .nav-menu a { transition: background-color .18s var(--ease-out); }
+
+/* FAQ et blocs dépliables : la flèche tourne en douceur, la réponse glisse (hauteur animée par site.js). */
+details > :not(summary) { transform-origin: top; }
+details.is-anim > :not(summary) { overflow: hidden; }
+details[open] > :not(summary) { animation: unfold .32s var(--ease-out); }
+@keyframes unfold { from { opacity: 0; transform: translateY(-4px); } to { opacity: 1; transform: none; } }
+summary:hover { color: var(--fg); }
+summary:hover svg { color: var(--peach-deep); }
+@media (prefers-reduced-motion: reduce) {
+  :where(a, button, summary, .btn) { transition: none; }
+  details[open] > :not(summary) { animation: none; }
+}
+/* Sections mises en avant : un panneau pêche arrondi sur fond blanc, comme les blocs colorés de l'app. */
+.sec.plan:not(.skin), .sec.again { width: calc(100% - 20px); max-width: 1240px; margin: 12px auto; border: 0; border-radius: 32px; overflow: hidden;
+  background: linear-gradient(180deg, #FFF4EC 0%, #FFE7D6 100%); }
+@media (min-width: 900px) { .sec.plan:not(.skin), .sec.again { width: calc(100% - 48px); border-radius: 40px; } }
