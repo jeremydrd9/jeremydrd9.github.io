@@ -4,13 +4,15 @@ import AppCta from '../components/AppCta.astro';
 import AppRail from '../components/AppRail.astro';
 import PageHead from '../components/PageHead.astro';
 import { SITE, localPath, type Lang } from '../consts';
+import People from '../components/People.astro';
+import { personUrl, type Person } from '../data/people';
 import { t } from '../lib/i18n';
 interface Crumb { name: string; url: string }
 interface Props {
   lang: Lang; path: string; alternates: Partial<Record<Lang, string>>;
   title: string; description: string; h1: string; lead?: string;
   published: Date; updated: Date; crumbs: Crumb[];
-  reviewer?: { name: string; credentials: string; url?: string };
+  author?: Person;
   sources?: { title: string; publisher: string; url: string }[];
   faq?: { q: string; a: string }[];
   related?: { title: string; url: string }[];
@@ -20,12 +22,13 @@ interface Props {
   kind?: 'guide' | 'tool' | 'page';
   disclaimer?: string;
 }
-const { lang, path, alternates, title, description, h1, lead, published, updated, crumbs, reviewer, sources = [], faq = [], related = [], kind = 'guide', disclaimer, summary = [], toc = [] } = Astro.props;
+const { lang, path, alternates, title, description, h1, lead, published, updated, crumbs, author, sources = [], faq = [], related = [], kind = 'guide', disclaimer, summary = [], toc = [] } = Astro.props;
 const guide = kind !== 'page';
 // Colonne app collante sur ordinateur (guides, outils, pages générées). Avec un outil, elle commence sous l'outil.
 const toolFirst = Astro.slots.has('tool');
 const url = SITE + path;
 const org = { '@type': 'Organization', '@id': SITE + '/#organization', name: 'AcneTrack', url: SITE + '/' };
+const ld = (p: Person) => ({ '@type': 'Person', '@id': SITE + personUrl(p) + '#person', name: p.name, url: SITE + personUrl(p), ...(p.credentials ? { honorificSuffix: p.credentials.t } : {}) });
 const trail = [{ name: t(lang, 'c.home'), url: localPath(lang, '/') }, ...crumbs];
 const jsonLd: object[] = [
   { '@context': 'https://schema.org', '@type': 'BreadcrumbList',
@@ -33,8 +36,7 @@ const jsonLd: object[] = [
   { '@context': 'https://schema.org', '@type': kind === 'guide' ? 'Article' : kind === 'tool' ? 'WebApplication' : 'WebPage',
     ...(kind === 'tool' ? { applicationCategory: 'HealthApplication', operatingSystem: 'Any', isAccessibleForFree: true, offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' } } : { headline: h1 }), name: kind === 'tool' ? h1 : title, description, url, inLanguage: lang,
     mainEntityOfPage: url, datePublished: published.toISOString().slice(0, 10), dateModified: updated.toISOString().slice(0, 10),
-    author: org, publisher: org,
-    ...(reviewer ? { reviewedBy: { '@type': 'Person', name: reviewer.name, description: reviewer.credentials, ...(reviewer.url ? { url: reviewer.url } : {}) } } : {}),
+    author: author ? ld(author) : org, publisher: org,
     ...(summary.length ? { abstract: summary.join(' ') } : {}),
     ...(sources.length ? { citation: sources.map((s) => s.url) } : {}) },
 ];
@@ -42,11 +44,11 @@ if (faq.length) jsonLd.push({ '@context': 'https://schema.org', '@type': 'FAQPag
   mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) });
 ---
 <Base lang={lang} title={title} description={description} path={path} alternates={alternates} ogType={kind === 'guide' ? 'article' : 'website'} jsonLd={jsonLd}>
-  {(!guide || toolFirst) && <PageHead lang={lang} h1={h1} lead={lead} updated={updated} trail={trail} kind={kind} reviewer={reviewer} />}
+  {(!guide || toolFirst) && <PageHead lang={lang} h1={h1} lead={lead} updated={updated} trail={trail} kind={kind} author={author} />}
   <slot name="tool" />
   <div class={guide ? 'with-rail' : 'no-rail'}>
     <div class="rail-main">
-      {guide && !toolFirst && <PageHead lang={lang} h1={h1} lead={lead} updated={updated} trail={trail} kind={kind} reviewer={reviewer} left />}
+      {guide && !toolFirst && <PageHead lang={lang} h1={h1} lead={lead} updated={updated} trail={trail} kind={kind} author={author} left />}
       <article class="article">
     {summary.length > 0 && <aside class="tldr">
       <p class="tldr-h">{t(lang, 'c.summary')}</p>
@@ -74,5 +76,6 @@ if (faq.length) jsonLd.push({ '@context': 'https://schema.org', '@type': 'FAQPag
     </div>
     {guide && <AppRail lang={lang} current={path} />}
   </div>
+  {guide && lang === 'en' && <People />}
   {guide && <AppCta lang={lang} />}
 </Base>

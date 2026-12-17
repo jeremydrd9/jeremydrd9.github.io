@@ -270,6 +270,98 @@
 .blog-cards time { display: block; margin-top: 10px; font-size: 13px; color: var(--fg-55); }
 @media (min-width: 720px) { .blog-cards { grid-template-columns: repeat(2, 1fr); } }
 
+/* ── Corrections du 16 déc 2026 ── */
+/* Débordement sur mobile : un tableau de texte en « nowrap » élargissait la page (jusqu'à 2 082 px). */
+.article { min-width: 0; }
+.rail-main { min-width: 0; }
+.article .cmp-table.is-prose td:last-child, .article .cmp-table.is-prose th:last-child { text-align: left; white-space: normal; }
+.article .cmp-table td { overflow-wrap: anywhere; }
+.pd-list { grid-template-columns: minmax(0, 1fr); }
+.pd-pills .rate, .pd-mini .rate, .cmp-table.is-prose .rate { white-space: normal; }
+@media (max-width: 640px) {
+  .article .cmp-table.is-prose thead { display: none; }
+  .article .cmp-table.is-prose, .cmp-table.is-prose tbody, .cmp-table.is-prose tr, .article .cmp-table.is-prose td { display: block; }
+  .article .cmp-table.is-prose tr { margin-bottom: 10px; padding: 14px 16px; background: var(--card); border: 1px solid var(--fg-6); border-radius: 16px; }
+  .article .cmp-table.is-prose td { padding: 0 0 8px; border: 0; }
+  .article .cmp-table.is-prose td:first-child { font-weight: 700; color: var(--fg); }
+  .article .cmp-table.is-prose td:last-child { padding: 0; }
+}
+/* Fiches produit : « .article p » écrasait la taille et les marges de la carte. */
+.article .pd-brand { margin: 0; font-size: 13.5px; line-height: 1.4; }
+.article .pd-name { margin: 2px 0 14px; font-size: 22px; font-weight: 700; line-height: 1.2; color: var(--fg); }
+.article .pd-by { margin: 12px 0 0; font-size: 13px; line-height: 1.45; }
+.pd-score { background: var(--bg); border: 1px solid var(--fg-6); }
+@media (max-width: 640px) { .pd-scores { grid-template-columns: 1fr 1fr; } .pd-img:has(.pd-logo) { height: 96px; } .pd-score { padding: 10px; } }
+/* Listes produit : « .article ol » et « .article a » ajoutaient retrait et soulignement partout. */
+.article .pd-list { padding: 0; }
+.article .pd-row, .article .pd-mini { font-weight: 500; line-height: 1.4; text-decoration: none; }
+.article .pd-row:hover, .article .pd-mini:hover { color: inherit; }
+.pd-pills .rate, .pd-mini .rate { flex: 0 1 auto; border-radius: 12px; }
+@media (max-width: 640px) { .pd-list.is-ranked .pd-row::before { width: 20px; } .pd-mini-img { width: 60px; height: 60px; } }
+/* « .article img » remettait la hauteur en auto : photo produit coupée en bas. */
+.article .pd-img, .article .pd-mini-img { position: relative; }
+.article .pd-img img:not(.pd-logo) { position: absolute; inset: 0; width: 100%; height: 100%; padding: 8px; box-sizing: border-box; border-radius: 0; }
+.article .pd-img .pd-logo, .article .pd-mini-img img { border-radius: 0; }
+/* Clignotement : le menu et le titre disparaissaient puis revenaient à chaque page. Ils restent en place, la page suivante arrive en fondu. */
+@view-transition { navigation: auto; }
+::view-transition-old(root), ::view-transition-new(root) { animation-duration: .18s; }
+@media (prefers-reduced-motion: reduce) { @view-transition { navigation: none; } }
+body[data-page="content"] .nav { opacity: 1; transform: none; transition: background .25s, border-color .25s; view-transition-name: nav; }
+body[data-page="content"] .phead .wrap > * { opacity: 1; transform: none; transition: none; }
+/* Halo coupé net sous le menu et au milieu des pages outil. */
+body[data-page="content"] .nav:not(.scrolled) { background: transparent; -webkit-backdrop-filter: none; backdrop-filter: none; }
+.with-rail:not(:has(.phead))::before { display: none; }
+
+/* ── Équipe et pages auteurs ── */
+.ppl { padding: 36px 0 40px; border-top: 1px solid var(--fg-6); }
+.ppl h2 { margin: 0 0 8px; font-size: 22px; }
+.ppl-lead { margin: 0 0 24px; max-width: 64ch; font-size: 14.5px; line-height: 1.55; color: var(--fg-70); }
+.ppl-row { display: flex; gap: 12px; margin: 0 calc(var(--gutter) * -1); padding: 2px var(--gutter) 8px; list-style: none; overflow-x: auto; scroll-snap-type: x proximity; scroll-padding: 0 var(--gutter); scrollbar-width: none; }
+.ppl-row::-webkit-scrollbar { display: none; }
+.ppl-row li { flex: 0 0 44%; max-width: 190px; scroll-snap-align: start; }
+.ppl-card { display: flex; flex-direction: column; align-items: flex-start; color: var(--fg); text-decoration: none; }
+.ppl-ph { display: grid; place-items: center; overflow: hidden; flex: none; background: linear-gradient(180deg, #F3EDE5, #FFEADB); color: #B55A14; font-family: var(--title); font-weight: 500; }
+.ppl-ph img { width: 100%; height: 100%; object-fit: cover; object-position: center top; }
+.ppl-ph.is-card { width: 100%; aspect-ratio: 4 / 4.8; margin-bottom: 12px; border-radius: 22px; font-size: 44px; }
+.ppl-ph.is-page { width: 120px; height: 144px; border-radius: 24px; font-size: 36px; }
+.ppl-name { font-weight: 700; font-size: 16px; }
+.ppl-card:hover .ppl-name { text-decoration: underline; text-underline-offset: 3px; text-decoration-color: var(--peach-deep); }
+.ppl-role { margin-top: 2px; font-size: 14px; font-weight: 600; color: #B55A14; }
+.ppl-line { margin-top: 4px; font-size: 14px; line-height: 1.45; color: var(--fg-70); }
+.au { max-width: 808px; padding-top: calc(var(--nav-h) + 32px); padding-bottom: 56px; }
+.au .crumbs { justify-content: flex-start; margin-bottom: 24px; }
+.au-head { display: flex; gap: 18px; align-items: center; }
+.au-head h1 { margin: 0 0 6px; font-size: 28px; line-height: 1.15; }
+.au-role { margin: 0 0 4px; font-size: 14px; font-weight: 700; color: #B55A14; }
+.au-line { margin: 0; font-size: 15.5px; line-height: 1.45; color: var(--fg-70); }
+.au-link { display: inline-block; margin-top: 8px; padding: 6px 0; font-size: 14.5px; font-weight: 700; text-decoration: underline; text-underline-offset: 4px; text-decoration-color: var(--peach-deep); }
+.au-facts { display: grid; gap: 0; margin: 28px 0 0; padding: 4px 20px; background: var(--card); border: 1px solid var(--fg-6); border-radius: 22px; }
+.au-facts div { padding: 13px 0; border-top: 1px solid var(--fg-6); }
+.au-facts div:first-child { border-top: 0; }
+.au-facts dt { font-size: 13px; font-weight: 600; color: var(--fg-55); }
+.au-facts dd { margin: 2px 0 0; font-size: 15.5px; font-weight: 600; }
+.au section { margin-top: 40px; }
+.au section h2 { margin: 0 0 12px; font-size: 24px; }
+.au section p { margin: 0 0 14px; font-size: 16.5px; line-height: 1.7; color: var(--fg-70); }
+.au-focus { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; list-style: none; }
+.au-focus li { padding: 8px 14px; background: var(--card); border: 1px solid var(--fg-10); border-radius: 999px; font-size: 14.5px; font-weight: 600; }
+.au-list { display: grid; gap: 12px; margin: 0; padding: 0; list-style: none; }
+.au-list a { display: block; padding: 18px 20px; background: var(--card); border: 1px solid var(--fg-6); border-radius: 20px; }
+.au-list b { display: block; font-size: 16.5px; line-height: 1.35; }
+.au-list span { display: block; margin-top: 4px; font-size: 14.5px; line-height: 1.5; color: var(--fg-70); }
+/* Info manquante, brouillon seulement. */
+.todo { outline: 1.5px dashed #D9482B; outline-offset: 3px; border-radius: 4px; color: #A8321B !important; font-style: normal; }
+@media (min-width: 720px) {
+  .ppl h2 { font-size: 24px; }
+  .ppl-row { margin: 0; padding: 2px 0 8px; gap: 18px; }
+  .ppl-row li { flex: 0 0 180px; }
+  .ppl-ph.is-page { width: 190px; height: 228px; font-size: 54px; }
+  .au-head { gap: 32px; }
+  .au-head h1 { font-size: 42px; }
+  .au-facts { grid-template-columns: 1fr 1fr; column-gap: 32px; }
+  .au-facts div:nth-child(2) { border-top: 0; }
+}
+
 /* ── Colonne app collante (guides, outils, pages générées), 14 déc 2026, modèle Lovi ──
    Sur ordinateur : texte à gauche, app à droite qui suit la lecture. Sur mobile : la barre app (Dock) prend le relais. */
 .phead.is-left { text-align: left; }

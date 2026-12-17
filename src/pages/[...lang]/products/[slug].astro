@@ -113,7 +113,7 @@ const TAG: Record<string, string> = { high: 'rate-high', mid: 'rate-mid', low: '
 
   {pairs.length > 0 && <>
     <h2>Using it with other actives</h2>
-    <table class="cmp-table"><thead><tr><th>With</th><th>Verdict</th><th>What we found</th></tr></thead>
+    <table class="cmp-table is-prose"><thead><tr><th>With</th><th>Verdict</th><th>What we found</th></tr></thead>
       <tbody>{pairs.map((x) => <tr><td>{activeName(x.with)}</td><td><span class={'rate rate-' + LEVEL[x.level][1]}>{LEVEL[x.level][0]}</span></td><td>{x.text}</td></tr>)}</tbody></table>
     <p>More pairs in the <a href="/tools/can-i-mix-skincare-actives/">active ingredient mixing checker</a>.</p>
   </>}

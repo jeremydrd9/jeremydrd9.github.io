@@ -1,0 +1,8 @@
+---
+import type { Person } from '../data/people';
+interface Props { p: Person; size?: 'card' | 'page' }
+const { p, size = 'card' } = Astro.props;
+---
+<span class={'ppl-ph is-' + size}>{p.photo
+  ? <img src={p.photo} alt={p.name} width="400" height="480" loading={size === 'page' ? 'eager' : 'lazy'} decoding="async">
+  : <span aria-hidden="true">{p.initials}</span>}</span>

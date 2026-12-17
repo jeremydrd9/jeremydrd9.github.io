@@ -1,0 +1,16 @@
+---
+import Avatar from './Avatar.astro';
+import { fullName, personUrl, visiblePeople } from '../data/people';
+/* Bloc léger en bas des guides et des outils (anglais). Il présente les médecins, il ne dit pas que la page a été relue. */
+const people = visiblePeople();
+---
+{people.length > 0 && <section class="ppl" aria-labelledby="ppl-h"><div class="wrap">
+  <h2 id="ppl-h">Behind our guides</h2>
+  <p class="ppl-lead">AcneTrack builds its guides and tools from published studies and official labels. Doctors contribute to our content.</p>
+  <ul class="ppl-row">{people.map((p) => <li><a class="ppl-card" href={personUrl(p)}>
+    <Avatar p={p} />
+    <span class="ppl-name">{fullName(p)}</span>
+    <span class="ppl-role">{p.role}</span>
+    <span class={'ppl-line' + (p.line.todo ? ' todo' : '')}>{p.line.t}</span>
+  </a></li>)}</ul>
+</div></section>}
