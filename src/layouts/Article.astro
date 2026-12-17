@@ -26,7 +26,7 @@ const { lang, path, alternates, title, description, h1, lead, published, updated
 const guide = kind !== 'page';
 const url = SITE + path;
 const org = { '@type': 'Organization', '@id': SITE + '/#organization', name: 'AcneTrack', url: SITE + '/' };
-const ld = (p: Person) => ({ '@type': 'Person', '@id': SITE + personUrl(p) + '#person', name: p.name, url: SITE + personUrl(p), ...(p.credentials ? { honorificSuffix: p.credentials.t } : {}) });
+const ld = (p: Person) => ({ '@type': 'Person', name: p.name, ...(personUrl(p) ? { sameAs: [personUrl(p)] } : {}), ...(p.line.todo ? {} : { description: p.line.t }), ...(p.credentials ? { honorificSuffix: p.credentials.t } : {}) });
 const trail = [{ name: t(lang, 'c.home'), url: localPath(lang, '/') }, ...crumbs];
 const jsonLd: object[] = [
   { '@context': 'https://schema.org', '@type': 'BreadcrumbList',

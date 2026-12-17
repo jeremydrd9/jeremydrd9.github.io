@@ -17,7 +17,7 @@ const date = new Intl.DateTimeFormat(lang, { year: 'numeric', month: 'long', day
     <h1>{h1}</h1>
     {lead && <p class="lead">{lead}</p>}
     <p class="byline">
-      {kind === 'guide' && <>{t(lang, 'c.by')} {author ? <a href={personUrl(author)}>{fullName(author)}</a> : t(lang, 'c.team')} · </>}
+      {kind === 'guide' && <>{t(lang, 'c.by')} {author ? (personUrl(author) ? <a href={personUrl(author)} rel="noopener" target="_blank">{fullName(author)}</a> : fullName(author)) : t(lang, 'c.team')} · </>}
       {t(lang, 'c.updated')} <time datetime={updated.toISOString().slice(0, 10)}>{date}</time>{minutes && <> · {t(lang, 'c.min').replace('{n}', String(minutes))}</>}
     </p>
   </div>

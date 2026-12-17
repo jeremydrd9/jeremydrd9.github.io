@@ -370,44 +370,18 @@ body[data-page="content"] .nav:not(.scrolled) { background: transparent; -webkit
 .ppl-ph { display: grid; place-items: center; overflow: hidden; flex: none; background: linear-gradient(180deg, #F3EDE5, #FFEADB); color: #B55A14; font-family: var(--title); font-weight: 500; }
 .ppl-ph img { width: 100%; height: 100%; object-fit: cover; object-position: center top; }
 .ppl-ph.is-card { width: 100%; aspect-ratio: 4 / 4.8; margin-bottom: 12px; border-radius: 22px; font-size: 44px; }
-.ppl-ph.is-page { width: 120px; height: 144px; border-radius: 24px; font-size: 36px; }
 .ppl-name { font-weight: 700; font-size: 16px; }
-.ppl-card:hover .ppl-name { text-decoration: underline; text-underline-offset: 3px; text-decoration-color: var(--peach-deep); }
+.ppl-card a.ppl-name { color: var(--fg); text-decoration: underline; text-decoration-color: var(--fg-10); text-underline-offset: 3px; }
+.ppl-card a.ppl-name:hover { text-decoration: underline; text-underline-offset: 3px; text-decoration-color: var(--peach-deep); }
 .ppl-role { margin-top: 2px; font-size: 14px; font-weight: 600; color: #B55A14; }
 .ppl-line { margin-top: 4px; font-size: 14px; line-height: 1.45; color: var(--fg-70); }
-.au { max-width: 808px; padding-top: calc(var(--nav-h) + 32px); padding-bottom: 56px; }
-.au .crumbs { justify-content: flex-start; margin-bottom: 24px; }
-.au-head { display: flex; gap: 18px; align-items: center; }
-.au-head h1 { margin: 0 0 6px; font-size: 28px; line-height: 1.15; }
-.au-role { margin: 0 0 4px; font-size: 14px; font-weight: 700; color: #B55A14; }
-.au-line { margin: 0; font-size: 15.5px; line-height: 1.45; color: var(--fg-70); }
-.au-link { display: inline-block; margin-top: 8px; padding: 6px 0; font-size: 14.5px; font-weight: 700; text-decoration: underline; text-underline-offset: 4px; text-decoration-color: var(--peach-deep); }
-.au-facts { display: grid; gap: 0; margin: 28px 0 0; padding: 4px 20px; background: var(--card); border: 1px solid var(--fg-6); border-radius: 22px; }
-.au-facts div { padding: 13px 0; border-top: 1px solid var(--fg-6); }
-.au-facts div:first-child { border-top: 0; }
-.au-facts dt { font-size: 13px; font-weight: 600; color: var(--fg-55); }
-.au-facts dd { margin: 2px 0 0; font-size: 15.5px; font-weight: 600; }
-.au section { margin-top: 40px; }
-.au section h2 { margin: 0 0 12px; font-size: 24px; }
-.au section p { margin: 0 0 14px; font-size: 16.5px; line-height: 1.7; color: var(--fg-70); }
-.au-focus { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; list-style: none; }
-.au-focus li { padding: 8px 14px; background: var(--card); border: 1px solid var(--fg-10); border-radius: 999px; font-size: 14.5px; font-weight: 600; }
-.au-list { display: grid; gap: 12px; margin: 0; padding: 0; list-style: none; }
-.au-list a { display: block; padding: 18px 20px; background: var(--card); border: 1px solid var(--fg-6); border-radius: 20px; }
-.au-list b { display: block; font-size: 16.5px; line-height: 1.35; }
-.au-list span { display: block; margin-top: 4px; font-size: 14.5px; line-height: 1.5; color: var(--fg-70); }
 /* Info manquante, brouillon seulement. */
 .todo { outline: 1.5px dashed #D9482B; outline-offset: 3px; border-radius: 4px; color: #A8321B !important; font-style: normal; }
 @media (min-width: 720px) {
   .ppl h2 { font-size: 24px; }
   .ppl-row { margin: 0; padding: 2px 0 8px; gap: 18px; }
   .ppl-row li { flex: 0 0 180px; }
-  .ppl-ph.is-page { width: 190px; height: 228px; font-size: 54px; }
-  .au-head { gap: 32px; }
-  .au-head h1 { font-size: 42px; }
-  .au-facts { grid-template-columns: 1fr 1fr; column-gap: 32px; }
-  .au-facts div:nth-child(2) { border-top: 0; }
-}
+          }
 
 /* ── Colonne app collante (guides, outils, pages générées), 14 déc 2026, modèle Lovi ──
    Sur ordinateur : texte à gauche, app à droite qui suit la lecture. Sur mobile : la barre app (Dock) prend le relais. */
