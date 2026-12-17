@@ -1,16 +1,20 @@
 ---
 import Avatar from './Avatar.astro';
+import type { Lang } from '../consts';
+import { t } from '../lib/i18n';
 import { fullName, personUrl, visiblePeople } from '../data/people';
-/* Bloc léger en bas des guides et des outils (anglais). Il présente les médecins, il ne dit pas que la page a été relue. */
+/* Bloc léger en bas des guides et des outils, toutes langues. Il présente les médecins, il ne dit pas que la page a été relue. */
+interface Props { lang: Lang }
+const { lang } = Astro.props;
 const people = visiblePeople();
 ---
 {people.length > 0 && <section class="ppl" aria-labelledby="ppl-h"><div class="wrap">
-  <h2 id="ppl-h">Behind our guides</h2>
-  <p class="ppl-lead">AcneTrack builds its guides and tools from published studies and official labels. Doctors contribute to our content.</p>
+  <h2 id="ppl-h">{t(lang, 'ppl.h')}</h2>
+  <p class="ppl-lead">{t(lang, 'ppl.lead')}</p>
   <ul class="ppl-row">{people.map((p) => <li><div class="ppl-card">
     <Avatar p={p} />
     {personUrl(p) ? <a class="ppl-name" href={personUrl(p)} rel="noopener" target="_blank">{fullName(p)}</a> : <span class="ppl-name">{fullName(p)}</span>}
-    <span class="ppl-role">{p.role}</span>
-    <span class={'ppl-line' + (p.line.todo ? ' todo' : '')}>{p.line.t}</span>
+    <span class="ppl-role">{t(lang, 'ppl.role')}</span>
+    <span class={'ppl-line' + (p.line.todo ? ' todo' : '')}>{t(lang, 'ppl.line.' + p.slug, p.line.t)}</span>
   </div></li>)}</ul>
 </div></section>}

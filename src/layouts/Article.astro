@@ -75,6 +75,6 @@ if (faq.length) jsonLd.push({ '@context': 'https://schema.org', '@type': 'FAQPag
     </div>
     {guide && <AppRail lang={lang} current={path} />}
   </div>
-  {guide && lang === 'en' && <People />}
+  {guide && <People lang={lang} />}
   {guide && <AppCta lang={lang} />}
 </Base>

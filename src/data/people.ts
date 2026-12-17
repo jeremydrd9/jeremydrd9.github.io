@@ -6,7 +6,14 @@ export interface Person {
   slug: string; name: string; credentials?: Text; role: string; line: Text; initials: string; photo?: string; linkedin?: string;
   draft?: boolean;
 }
-export const PEOPLE: Person[] = [];
+export const PEOPLE: Person[] = [
+  /* Profil et photo fournis par Zain (Google Doc du 17 déc 2026, Fiverr). Numéro d'inscription PMDC encore à recevoir. */
+  {
+    slug: 'zain-maqbool', name: 'Zain Maqbool', credentials: { t: 'MD' }, role: 'Medical contributor', initials: 'ZM',
+    photo: '/assets/people/zain-maqbool.jpg', linkedin: 'https://www.linkedin.com/in/zain-maqbool-259a1a30b/',
+    line: { t: 'Medical doctor with a Diploma in Dermatology, focused on acne' },
+  },
+];
 
 const drafts: Person[] = import.meta.env.DEV
   ? Object.values(import.meta.glob('./people.draft.json', { eager: true, import: 'default' })).flatMap((x) => (x as Person[]).map((p) => ({ ...p, draft: true })))
