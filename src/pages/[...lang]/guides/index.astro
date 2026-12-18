@@ -1,6 +1,6 @@
 ---
 import Base from '../../../layouts/Base.astro';
-import GuideCover from '../../../components/GuideCover.astro';
+import { guideImage } from '../../../data/guideImages';
 import AppCta from '../../../components/AppCta.astro';
 import { LANGS, SITE, localPath, type Lang } from '../../../consts';
 import { t } from '../../../lib/i18n';
@@ -33,7 +33,7 @@ const jsonLd = [
     <p class="lead">{t(lang, 'c.guides.lead')}</p>
   </div></header>
   <div class="cards cards-3">
-    {guides.map((g) => <a class="gcard" href={entryUrl('guides', g)}><GuideCover k={g.data.key} /><span class="gcard-min">{t(lang, 'c.min').replace('{n}', String(readMin(g)))}</span><h2>{g.data.h1 ?? g.data.title}</h2><p>{g.data.description}</p></a>)}
+    {guides.map((g) => ({ g, img: guideImage(g.data.key) })).map(({ g, img }) => <a class="gcard" href={entryUrl('guides', g)}>{img && <img class="gcard-img" src={img.small} srcset={`${img.small} 640w, ${img.src} 1200w`} sizes="(max-width: 899px) 92vw, 380px" alt="" width="1200" height="630" decoding="async">}<span class="gcard-min">{t(lang, 'c.min').replace('{n}', String(readMin(g)))}</span><h2>{g.data.h1 ?? g.data.title}</h2><p>{g.data.description}</p></a>)}
   </div>
   <AppCta lang={lang} />
 </Base>

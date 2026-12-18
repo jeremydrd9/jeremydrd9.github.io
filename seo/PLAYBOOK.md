@@ -107,6 +107,17 @@ Pushrank publie ses articles par webhook : la fonction Supabase `pushrank-webhoo
 7. **Publier.** `npm run build`, puis `npm run check:mobile` (toutes les pages à 375 px ; le déploiement est bloqué s'il échoue, corrige la page au lieu de contourner), puis `git add -A ':!.DS_Store'`, commit en anglais (`feat: guide, <sujet> (EN/FR/DE)`, terminé par la ligne `Co-Authored-By: Claude <noreply@anthropic.com>`), `git pull --rebase --autostash origin main`, `git push origin main`. Attends la fin du déploiement (`gh run watch`) et vérifie que les adresses répondent 200.
 8. **Tracer.** Dans `seo/backlog.json`, passe le sujet à `done` avec la date et les adresses. Ajoute trois lignes à `seo/LOG.md` : date, ce qui est publié, ce qui est resté sans source.
 
+### Image du guide
+
+Choix de Jérémy du 18 déc 2026. Une image par guide, la même dans toutes les langues : carte de la liste, haut de l'article et partage.
+
+- **On comprend le sujet sans lire le titre.** L'image montre la question du guide, pas une cause citée au milieu (refusé : un casque de vélo pour les boutons au menton). Test : cache le titre, demande-toi de quoi parle l'image.
+- **Une personne adulte, un geste, un fond uni** de la palette (vert sauge, pêche, crème). Soleil direct venu d'en haut à gauche, peau réelle avec pores et grains de beauté, rien d'autre dans le cadre. Varie les personnes et les fonds d'un guide à l'autre.
+- **Jamais de fausse acné** ni de maladie générée : les boutons se suggèrent par des patchs blancs, la démangeaison par une main qui gratte. Jamais de marque, de texte, de médecin, ni de vraie personne retouchée.
+- **Image générée : `ai: true`.** La mention « Image d'illustration générée par IA » s'affiche alors sous l'image, dans la langue de la page. Ces visages ne vont jamais à côté d'un avis, d'un avant/après ou d'un résultat de l'app.
+- **Fichiers** dans `public/assets/guides/` : `<nom>.webp` (1200 × 630), `<nom>-640.webp` (640 × 336), `<nom>.jpg` (1200 × 630, partage), 150 Ko au plus chacun. Puis une entrée par `key` dans `src/data/guideImages.ts`, avec le texte alternatif dans chaque langue du guide.
+- Sans outil pour créer l'image, publie le guide sans elle (la page s'affiche correctement) et note dans `seo/LOG.md` qu'elle manque.
+
 Un guide par exécution. Si le temps manque, mieux vaut un guide en `draft: true` qu'un guide bâclé en ligne.
 
 ## Pages générées (ingrédients et paires d'actifs)
