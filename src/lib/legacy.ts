@@ -50,7 +50,7 @@ export function renderLegacy(name: string, lang: Lang, extras?: FooterExtras): s
   const root = parse(fs.readFileSync(path.resolve('legacy', `${name}.html`), 'utf8'), { comment: true });
   const dict = lang === 'en' ? {} : legacyDicts()[lang] || {};
   const head = root.querySelector('head')!;
-  head.insertAdjacentHTML('beforeend', '<script src="/analytics.js?v=1" defer></script>\n');
+  head.insertAdjacentHTML('beforeend', '<script src="/analytics.js?v=2" defer></script>\n');
   const body = root.querySelector('body')!;
   const pg = body.getAttribute('data-page') ? body.getAttribute('data-page') + '.' : '';
 

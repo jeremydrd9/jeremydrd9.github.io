@@ -27,6 +27,14 @@
       advanced_disable_feature_flags: true,
       persistence: 'memory',
       person_profiles: 'identified_only',
+      /* Les outils gardent la liste collée après le # de l'adresse (lien partageable) : elle ne doit jamais partir. */
+      before_send: function (ev) {
+        if (!ev) return ev;
+        [ev.properties, ev.$set, ev.$set_once].forEach(function (o) {
+          for (var k in o || {}) if (/(url|referrer)$/.test(k) && typeof o[k] === 'string') o[k] = o[k].split('#')[0];
+        });
+        return ev;
+      },
     });
     ph.register({ source: 'website', site_lang: document.documentElement.lang || 'en', site_test: !live });
     document.addEventListener('click', function (e) {
