@@ -374,13 +374,14 @@ body[data-page="content"] .nav:not(.scrolled) { background: transparent; -webkit
 .ppl-card a.ppl-name { color: var(--fg); text-decoration: underline; text-decoration-color: var(--fg-10); text-underline-offset: 3px; }
 .ppl-card a.ppl-name:hover { text-decoration: underline; text-underline-offset: 3px; text-decoration-color: var(--peach-deep); }
 .ppl-role { margin-top: 2px; font-size: 14px; font-weight: 600; color: #D96A1C; }
+.ppl-job { margin-top: 6px; font-size: 14px; font-weight: 600; line-height: 1.4; }
 .ppl-line { margin-top: 4px; font-size: 14px; line-height: 1.45; color: var(--fg-70); }
 /* Info manquante, brouillon seulement. */
 .todo { outline: 1.5px dashed #D9482B; outline-offset: 3px; border-radius: 4px; color: #A8321B !important; font-style: normal; }
 @media (min-width: 720px) {
   .ppl h2 { font-size: 24px; }
   .ppl-row { margin: 0; padding: 2px 0 8px; gap: 18px; }
-  .ppl-row li { flex: 0 0 180px; }
+  .ppl-row li { flex: 0 0 210px; max-width: 210px; }
           }
 
 /* ── Colonne app collante (guides, outils, pages générées), 14 déc 2026, modèle Lovi ──

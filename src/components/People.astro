@@ -14,7 +14,8 @@ const people = visiblePeople();
   <ul class="ppl-row">{people.map((p) => <li><div class="ppl-card">
     <Avatar p={p} />
     {personUrl(p) ? <a class="ppl-name" href={personUrl(p)} rel="noopener" target="_blank">{fullName(p)}</a> : <span class="ppl-name">{fullName(p)}</span>}
-    <span class="ppl-role">{t(lang, 'ppl.role.' + p.slug) || t(lang, 'ppl.role')}</span>
-    <span class={'ppl-line' + (p.line.todo ? ' todo' : '')}>{t(lang, 'ppl.line.' + p.slug, p.line.t)}</span>
+    <span class="ppl-role">{t(lang, 'ppl.role')}</span>
+    <span class={'ppl-job' + (p.line.todo ? ' todo' : '')}>{t(lang, 'ppl.job.' + p.slug, p.line.t)}</span>
+    <span class="ppl-line">{t(lang, 'ppl.focus.' + p.slug, p.focus)}</span>
   </div></li>)}</ul>
 </div></section>}
