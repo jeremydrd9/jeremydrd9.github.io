@@ -9,7 +9,7 @@ import { SITE, localPath, type Lang } from '../consts';
 import People from '../components/People.astro';
 import { personUrl, type Person } from '../data/people';
 import { t } from '../lib/i18n';
-import { CREDIT, type guideImage } from '../data/guideImages';
+import { CREDIT, SHOW_CREDIT, type guideImage } from '../data/guideImages';
 interface Crumb { name: string; url: string }
 interface Props {
   lang: Lang; path: string; alternates: Partial<Record<Lang, string>>;
@@ -60,7 +60,7 @@ if (faq.length) jsonLd.push({ '@context': 'https://schema.org', '@type': 'FAQPag
       {kind === 'guide' && !Astro.slots.has('hero') && <PageHead lang={lang} h1={h1} lead={lead} updated={updated} trail={trail} kind={kind} author={author} minutes={minutes} left />}
       {image && <figure class="guide-fig">
         <img src={image.src} srcset={`${image.small} 640w, ${image.src} 1200w`} sizes="(max-width: 899px) 92vw, 720px" alt={image.alt[lang] ?? ''} width="1200" height="630" fetchpriority="high" decoding="async">
-        {image.ai && <figcaption>{CREDIT[lang]}</figcaption>}
+        {SHOW_CREDIT && image.ai && <figcaption>{CREDIT[lang]}</figcaption>}
       </figure>}
       <article class="article">
     {kind === 'tool' && sub && lead && <p class="tool-lead">{lead}</p>}

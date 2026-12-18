@@ -1,6 +1,6 @@
 /* Image de chaque guide, par `key` (la même dans toutes les langues). Règle de création : seo/PLAYBOOK.md, « Image du guide ».
    Fichiers dans public/assets/guides/ : <file>.webp (1200 × 630), <file>-640.webp (carte), <file>.jpg (partage).
-   ai : image générée, la mention CREDIT s'affiche sous l'image dans l'article. Un guide absent d'ici s'affiche sans image. */
+   ai : image générée, la mention CREDIT s'affiche sous l'image si SHOW_CREDIT est à true. Un guide absent d'ici s'affiche sans image. */
 import { SITE, type Lang } from '../consts';
 
 interface GuideImage { file: string; ai: boolean; alt: Partial<Record<Lang, string>> }
@@ -41,7 +41,8 @@ export const GUIDE_IMAGES: Record<string, GuideImage> = {
   } },
 };
 
-/* Mention sous une image générée, dans les 17 langues. */
+/* Mention sous une image générée, dans les 17 langues. Masquée à la demande de Jérémy (18 déc 2026) : repasser à true pour la remettre partout. */
+export const SHOW_CREDIT = false;
 export const CREDIT: Record<Lang, string> = {
   en: 'Illustration image generated with AI', fr: "Image d'illustration générée par IA", de: 'Symbolbild, mit KI erstellt',
   es: 'Imagen ilustrativa generada con IA', it: "Immagine illustrativa generata con l'IA", pt: 'Imagem ilustrativa gerada por IA',

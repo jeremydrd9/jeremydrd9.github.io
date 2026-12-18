@@ -114,7 +114,7 @@ Choix de Jérémy du 18 déc 2026. Une image par guide, la même dans toutes les
 - **On comprend le sujet sans lire le titre.** L'image montre la question du guide, pas une cause citée au milieu (refusé : un casque de vélo pour les boutons au menton). Test : cache le titre, demande-toi de quoi parle l'image.
 - **Une personne adulte, un geste, un fond uni** de la palette (vert sauge, pêche, crème). Soleil direct venu d'en haut à gauche, peau réelle avec pores et grains de beauté, rien d'autre dans le cadre. Varie les personnes et les fonds d'un guide à l'autre.
 - **Jamais de fausse acné** ni de maladie générée : les boutons se suggèrent par des patchs blancs, la démangeaison par une main qui gratte. Jamais de marque, de texte, de médecin, ni de vraie personne retouchée.
-- **Image générée : `ai: true`.** La mention « Image d'illustration générée par IA » s'affiche alors sous l'image, dans la langue de la page. Ces visages ne vont jamais à côté d'un avis, d'un avant/après ou d'un résultat de l'app.
+- **Image générée : `ai: true`.** La mention « Image d'illustration générée par IA » est prête dans les 17 langues mais masquée à la demande de Jérémy (`SHOW_CREDIT` dans `src/data/guideImages.ts`). Ces visages ne vont jamais à côté d'un avis, d'un avant/après ou d'un résultat de l'app.
 - **Fichiers** dans `public/assets/guides/` : `<nom>.webp` (1200 × 630), `<nom>-640.webp` (640 × 336), `<nom>.jpg` (1200 × 630, partage), 150 Ko au plus chacun. Puis une entrée par `key` dans `src/data/guideImages.ts`, avec le texte alternatif dans chaque langue du guide.
 - Sans outil pour créer l'image, publie le guide sans elle (la page s'affiche correctement) et note dans `seo/LOG.md` qu'elle manque.
 
