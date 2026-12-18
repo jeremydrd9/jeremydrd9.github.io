@@ -18,7 +18,7 @@ export const PEOPLE: Person[] = [
   {
     slug: 'malaika-afzal', name: 'Malaika Afzal', credentials: { t: 'BSc' }, role: 'Medical Board', initials: 'MA',
     photo: '/assets/people/malaika-afzal.jpg',
-    line: { t: 'Dermatology technologist' }, focus: 'Cosmetic dermatology, daily skin care, cosmetic chemistry',
+    line: { t: 'Skincare specialist' }, focus: 'Cosmetic dermatology, aesthetic treatments, cosmetic chemistry',
   },
 ];
 
