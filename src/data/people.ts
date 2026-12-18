@@ -10,14 +10,14 @@ export const PEOPLE: Person[] = [
   /* Profil et photo fournis par Zain (Google Doc du 17 déc 2026, Fiverr). Numéro d'inscription PMDC encore à recevoir. */
   {
     slug: 'zain-maqbool', name: 'Zain Maqbool', credentials: { t: 'MD' }, role: 'Medical Board', initials: 'ZM',
-    photo: '/assets/people/zain-maqbool.jpg', linkedin: 'https://www.linkedin.com/in/zain-maqbool-259a1a30b/',
+    photo: '/assets/people/zain-maqbool-studio.jpg', linkedin: 'https://www.linkedin.com/in/zain-maqbool-259a1a30b/',
     line: { t: 'Medical doctor, Diploma in Dermatology' }, focus: 'Acne, hormonal acne, acne scars, skin health',
   },
   /* BSc in Dermatology Technology (University of Lahore, 23 sept 2026) et cours Cosmetic Dermatology (CBAM, 20 avril 2025) : copies reçues le 18 déc 2026.
      Pas médecin : ne jamais écrire « dermatologue ». Sans lien LinkedIn (choix de Jérémy). */
   {
     slug: 'malaika-afzal', name: 'Malaika Afzal', credentials: { t: 'BSc' }, role: 'Medical Board', initials: 'MA',
-    photo: '/assets/people/malaika-afzal.jpg',
+    photo: '/assets/people/malaika-afzal-studio.jpg',
     line: { t: 'Skincare specialist' }, focus: 'Cosmetic dermatology, aesthetic treatments, cosmetic chemistry',
   },
 ];
