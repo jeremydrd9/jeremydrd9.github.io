@@ -3,6 +3,8 @@ import Base from './Base.astro';
 import AppCta from '../components/AppCta.astro';
 import AppRail from '../components/AppRail.astro';
 import PageHead from '../components/PageHead.astro';
+import ToolHero from '../components/ToolHero.astro';
+import type { ToolKey } from '../i18n/toolnav';
 import { SITE, localPath, type Lang } from '../consts';
 import People from '../components/People.astro';
 import { personUrl, type Person } from '../data/people';
@@ -21,8 +23,10 @@ interface Props {
   summary?: string[]; toc?: { slug: string; text: string }[];
   kind?: 'guide' | 'tool' | 'page';
   disclaimer?: string;
+  /** Outils : clé de l'outil et phrase courte du haut de page (le chapeau complet ouvre alors le texte). */
+  tool?: ToolKey; sub?: string;
 }
-const { lang, path, alternates, title, description, h1, lead, published, updated, crumbs, author, sources = [], faq = [], related = [], kind = 'guide', disclaimer, summary = [], toc = [], minutes } = Astro.props;
+const { lang, path, alternates, title, description, h1, lead, published, updated, crumbs, author, sources = [], faq = [], related = [], kind = 'guide', disclaimer, summary = [], toc = [], minutes, tool, sub } = Astro.props;
 const guide = kind !== 'page';
 const url = SITE + path;
 const org = { '@type': 'Organization', '@id': SITE + '/#organization', name: 'AcneTrack', url: SITE + '/' };
@@ -43,11 +47,12 @@ if (faq.length) jsonLd.push({ '@context': 'https://schema.org', '@type': 'FAQPag
 ---
 <Base lang={lang} title={title} description={description} path={path} alternates={alternates} ogType={kind === 'guide' ? 'article' : 'website'} jsonLd={jsonLd}>
   {!guide && <PageHead lang={lang} h1={h1} lead={lead} updated={updated} trail={trail} kind={kind} author={author} />}
-  <div class={guide ? 'with-rail' : 'no-rail'}>
+  {kind === 'tool' && <ToolHero lang={lang} h1={h1} sub={sub ?? lead} tool={tool} trail={trail}><slot name="tool" /></ToolHero>}
+  <div class={guide ? `with-rail${kind === 'tool' ? ' is-tool' : ''}` : 'no-rail'}>
     <div class="rail-main">
-      {guide && <PageHead lang={lang} h1={h1} lead={lead} updated={updated} trail={trail} kind={kind} author={author} minutes={minutes} left />}
-      <slot name="tool" />
+      {kind === 'guide' && <PageHead lang={lang} h1={h1} lead={lead} updated={updated} trail={trail} kind={kind} author={author} minutes={minutes} left />}
       <article class="article">
+    {kind === 'tool' && sub && lead && <p class="tool-lead">{lead}</p>}
     {summary.length > 0 && <aside class="tldr">
       <p class="tldr-h">{t(lang, 'c.summary')}</p>
       <ul>{summary.slice(0, 3).map((x) => <li>{x}</li>)}</ul>
@@ -71,6 +76,7 @@ if (faq.length) jsonLd.push({ '@context': 'https://schema.org', '@type': 'FAQPag
       <ul class="related">{related.map((r) => <li><a href={r.url}>{r.title}</a></li>)}</ul>
     </>}
     {guide && <p class="note">{disclaimer ?? t(lang, 'c.disclaimer')}</p>}
+    {kind === 'tool' && <p class="tool-date">{t(lang, 'c.updated')} <time datetime={updated.toISOString().slice(0, 10)}>{new Intl.DateTimeFormat(lang, { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' }).format(updated)}</time></p>}
   </article>
     </div>
     {guide && <AppRail lang={lang} current={path} />}

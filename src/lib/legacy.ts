@@ -3,7 +3,7 @@ import path from 'node:path';
 import { parse, type HTMLElement } from 'node-html-parser';
 import { CONTENT_LANGS, LANGS, LANG_NAMES, OG_LOCALE, RTL, SITE, flagImg, type Lang } from '../consts';
 import { legacyDicts } from './i18n';
-import { navItems, navLinksHtml, navMenuHtml } from './nav';
+import { navItems, navLinksHtml, navMenuHtml, type ToolLink } from './nav';
 
 /* Pages écrites à la main avant Astro (legacy/*.html). On les reprend telles quelles et on fabrique
    au build une vraie page par langue : textes traduits dans le HTML, URL propre, hreflang.
@@ -43,7 +43,7 @@ function setMeta(root: HTMLElement, selector: string, value: string) {
   if (el) el.setAttribute('content', value);
 }
 
-export type FooterExtras = { guides: string | null; tools: string | null; labels: { guides: string; tools: string } };
+export type FooterExtras = { guides: string | null; tools: string | null; toolLinks?: ToolLink[]; labels: { guides: string; tools: string } };
 
 export function renderLegacy(name: string, lang: Lang, extras?: FooterExtras): string {
   const page = LEGACY_PAGES[name];
@@ -95,7 +95,7 @@ export function renderLegacy(name: string, lang: Lang, extras?: FooterExtras): s
   const nav = root.querySelector('#nav');
   if (nav && extras) {
     const items = navItems(lang, extras);
-    nav.querySelector('.brand')?.insertAdjacentHTML('afterend', '\n    ' + navLinksHtml(items));
+    nav.querySelector('.brand')?.insertAdjacentHTML('afterend', '\n    ' + navLinksHtml(items, lang));
     nav.querySelector('.nav-right')?.insertAdjacentHTML('beforeend', navMenuHtml(items, lang) + '\n    ');
   }
 

@@ -42,7 +42,17 @@
   "c.tools.lead": "Revisiones rápidas para tus productos y tu rutina. Gratis, sin cuenta y sin guardar nada.",
   "c.tools.title": "Herramientas gratis para acné y skincare | AcneTrack",
   "c.tool.disclaimer": "Esta herramienta es información general, no un consejo médico. Una calificación describe un ingrediente en una prueba de laboratorio, no cómo se comporta el producto terminado en tu piel.",
-  "rail.qr": "Escanea con la cámara de tu celular para descargar la app"
+  "rail.qr": "Escanea con la cámara de tu celular para descargar la app",
+  "c.tool.paste": "Pegar",
+  "c.tool.or": "o busca un producto",
+  "c.tool.search": "{n} productos conocidos ya revisados",
+  "c.tool.searchPh": "Busca un producto, p. ej. CeraVe",
+  "c.tool.noMatch": "Aún no está en nuestra lista. Pega arriba su lista de ingredientes.",
+  "c.tool.recent": "Tus últimas comprobaciones",
+  "c.tool.share": "Compartir",
+  "c.tool.copied": "Enlace copiado",
+  "c.tool.again": "Revisar otro",
+  "c.tool.page": "Ver la ficha del producto"
  },
  "comedogenic": {
   "label": "Pega la lista de ingredientes de tu producto",

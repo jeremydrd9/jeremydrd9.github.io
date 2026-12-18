@@ -42,7 +42,17 @@
   "c.tools.lead": "Hurtige tjek af dine produkter og din rutine. Gratis, uden konto og uden at gemme noget.",
   "c.tools.title": "Gratis værktøjer til akne og hudpleje | AcneTrack",
   "c.tool.disclaimer": "Dette værktøj er generel information og ikke lægeråd. En vurdering beskriver en ingrediens i en laboratorietest, ikke hvordan et færdigt produkt opfører sig på din hud.",
-  "rail.qr": "Scan med telefonens kamera for at hente appen"
+  "rail.qr": "Scan med telefonens kamera for at hente appen",
+  "c.tool.paste": "Indsæt",
+  "c.tool.or": "eller søg efter et produkt",
+  "c.tool.search": "{n} kendte produkter allerede tjekket",
+  "c.tool.searchPh": "Søg efter et produkt, fx CeraVe",
+  "c.tool.noMatch": "Er ikke på vores liste endnu. Indsæt ingredienslisten ovenfor.",
+  "c.tool.recent": "Dine seneste tjek",
+  "c.tool.share": "Del",
+  "c.tool.copied": "Link kopieret",
+  "c.tool.again": "Tjek et andet",
+  "c.tool.page": "Se produktsiden"
  },
  "comedogenic": {
   "label": "Indsæt ingredienslisten fra dit produkt",

@@ -11,7 +11,7 @@ interface Props {
 const { lang, h1, lead, updated, trail, kind, author, minutes, left = false } = Astro.props;
 const date = new Intl.DateTimeFormat(lang, { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' }).format(updated);
 ---
-<header class={left ? 'phead is-left' : 'phead'}>
+<header class:list={['phead', { 'is-left': left, 'is-tool': kind === 'tool' }]}>
   <div class="wrap">
     <ol class="crumbs">{trail.map((c) => <li><a href={c.url}>{c.name}</a></li>)}</ol>
     <h1>{h1}</h1>

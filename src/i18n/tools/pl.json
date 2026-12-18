@@ -42,7 +42,17 @@
   "c.tools.lead": "Szybkie sprawdzenie twoich kosmetyków i rutyny. Za darmo, bez konta, nic nie jest zapisywane.",
   "c.tools.title": "Darmowe narzędzia do trądziku i pielęgnacji | AcneTrack",
   "c.tool.disclaimer": "To narzędzie podaje ogólne informacje, nie porady lekarskiej. Ocena opisuje składnik w teście laboratoryjnym, a nie to, jak gotowy produkt zadziała na twojej skórze.",
-  "rail.qr": "Zeskanuj aparatem telefonu, aby pobrać aplikację"
+  "rail.qr": "Zeskanuj aparatem telefonu, aby pobrać aplikację",
+  "c.tool.paste": "Wklej",
+  "c.tool.or": "lub wyszukaj produkt",
+  "c.tool.search": "{n} znanych produktów już sprawdzonych",
+  "c.tool.searchPh": "Wyszukaj produkt, np. CeraVe",
+  "c.tool.noMatch": "Nie ma go jeszcze na naszej liście. Wklej powyżej listę składników.",
+  "c.tool.recent": "Twoje ostatnie sprawdzenia",
+  "c.tool.share": "Udostępnij",
+  "c.tool.copied": "Link skopiowany",
+  "c.tool.again": "Sprawdź inny",
+  "c.tool.page": "Zobacz stronę produktu"
  },
  "comedogenic": {
   "label": "Wklej skład swojego kosmetyku",

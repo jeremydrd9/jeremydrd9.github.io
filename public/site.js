@@ -277,9 +277,11 @@
   // Menu des liens sur mobile
   var navBtn = $('navBtn'), navMenu = $('navMenu');
   if (navBtn && navMenu) {
-    var setNav = function (o) { navMenu.classList.toggle('open', o); navBtn.setAttribute('aria-expanded', o); };
+    var setNav = function (o) { navMenu.classList.toggle('open', o); html.classList.toggle('nav-open', o); navBtn.setAttribute('aria-expanded', o); };
     navBtn.addEventListener('click', function (e) { e.stopPropagation(); setMenu(false); setNav(!navMenu.classList.contains('open')); });
     langBtn.addEventListener('click', function () { setNav(false); });
+    // Dans le menu, ouvrir la liste des langues ne doit pas le refermer.
+    navMenu.addEventListener('click', function (e) { if (!e.target.closest('a')) e.stopPropagation(); });
     document.addEventListener('click', function () { setNav(false); });
     addEventListener('keydown', function (e) { if (e.key === 'Escape') setNav(false); });
   }

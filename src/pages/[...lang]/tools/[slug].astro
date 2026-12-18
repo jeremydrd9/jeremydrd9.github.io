@@ -31,7 +31,7 @@ const related = d.related
   .filter((x) => !!x)
   .map((x) => ({ title: x!.data.h1 ?? x!.data.title, url: entryUrl('tools', x!) }));
 ---
-<Article lang={lang} path={entryUrl('tools', entry)} alternates={alternatesOf('tools', all, d.key)} kind="tool"
+<Article lang={lang} path={entryUrl('tools', entry)} alternates={alternatesOf('tools', all, d.key)} kind="tool" tool={d.tool} sub={d.card}
   title={d.title} description={d.description} h1={d.h1 ?? d.title} lead={d.lead} published={d.published} updated={d.updated}
   crumbs={[{ name: t(lang, 'c.tools'), url: localPath(lang, '/tools/') }]}
   sources={d.sources} faq={d.faq} related={related} disclaimer={t(lang, 'c.tool.disclaimer')}>

@@ -1,5 +1,6 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
 import { LANGS, localPath, type Lang } from '../consts';
+import { TOOL_ORDER } from '../i18n/toolnav';
 
 type Name = 'guides' | 'tools' | 'pages';
 export const entryLang = (e: { id: string }) => e.id.split('/')[0] as Lang;
@@ -43,5 +44,7 @@ export async function footerLinks(lang: Lang) {
     blog: blog.some((p) => p.data.lang === lang) ? localPath(lang, '/blog/') : null,
     guides: guides.some((g) => entryLang(g) === lang) ? localPath(lang, '/guides/') : null,
     tools: tools.some((x) => entryLang(x) === lang) ? localPath(lang, '/tools/') : null,
+    /* Menu « Outils » de l'en-tête : un lien par outil publié dans la langue. */
+    toolLinks: TOOL_ORDER.flatMap((key) => { const e = tools.find((x) => x.data.tool === key && entryLang(x) === lang); return e ? [{ key, url: entryUrl('tools', e) }] : []; }),
   };
 }

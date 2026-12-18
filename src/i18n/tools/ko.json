@@ -42,7 +42,17 @@
   "c.tools.lead": "내 제품과 루틴을 빠르게 확인해 보세요. 무료이고 계정이 필요 없고, 아무것도 저장하지 않아요.",
   "c.tools.title": "여드름 스킨케어 무료 도구 | AcneTrack",
   "c.tool.disclaimer": "이 도구는 일반적인 정보이고 의학적 조언이 아니에요. 등급은 실험실 테스트에서의 성분을 설명할 뿐, 완성된 제품이 내 피부에서 어떻게 작용하는지를 말해주지 않아요.",
-  "rail.qr": "휴대폰 카메라로 스캔해 앱을 받으세요"
+  "rail.qr": "휴대폰 카메라로 스캔해 앱을 받으세요",
+  "c.tool.paste": "붙여넣기",
+  "c.tool.or": "또는 제품 검색",
+  "c.tool.search": "이미 확인된 인기 제품 {n}개",
+  "c.tool.searchPh": "제품 검색, 예: CeraVe",
+  "c.tool.noMatch": "아직 목록에 없는 제품이에요. 위에 성분 목록을 붙여넣어 주세요.",
+  "c.tool.recent": "최근 확인한 제품",
+  "c.tool.share": "공유",
+  "c.tool.copied": "링크가 복사되었어요",
+  "c.tool.again": "다른 제품 확인",
+  "c.tool.page": "제품 페이지 보기"
  },
  "comedogenic": {
   "label": "제품의 성분 목록을 붙여넣으세요",

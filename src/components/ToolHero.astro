@@ -1,0 +1,35 @@
+---
+import type { Lang } from '../consts';
+import type { ToolKey } from '../i18n/toolnav';
+import { t } from '../lib/i18n';
+import { toolIcon } from '../lib/toolIcons';
+/* Haut des pages outils : une accroche, un titre, une phrase, l'outil. Des produits détourés de chaque côté
+   (une rangée au-dessus du titre sur téléphone). Photos : scripts/cut-products.mjs. */
+interface Props { lang: Lang; h1: string; sub?: string; tool?: ToolKey; trail: { name: string; url: string }[] }
+const { lang, h1, sub, tool, trail } = Astro.props;
+const P = {
+  cetaphil: ['cetaphil-gentle-skin-cleanser', 153, 320], orange: ['neutrogena-oil-free-acne-wash', 130, 320], jar: ['drunk-elephant-protini-polypeptide-cream', 299, 320],
+  vichy: ['vichy-normaderm-gel-nettoyant-purifiant-intense', 148, 320], bha: ['paulas-choice-skin-perfecting-2-bha-liquid-exfoliant', 90, 320], panoxyl: ['panoxyl-acne-creamy-wash-bpo-4', 156, 320],
+  avene: ['avene-cleanance-gel-nettoyant', 147, 320], bioderma: ['bioderma-sebium-gel-moussant', 94, 320], charcoal: ['garnier-pure-active-gel-nettoyant-charbon', 124, 320],
+  lrp: ['la-roche-posay-effaclar-gel-moussant-purifiant', 99, 320], serum: ['naturium-niacinamide-serum-12-plus-zinc-2', 69, 320],
+} as const;
+/* Ordre : gauche haut, gauche milieu, gauche bas, puis droite. Un pot est toujours au milieu. */
+const SETS: Record<ToolKey | 'hub', (keyof typeof P)[]> = {
+  hub: ['panoxyl', 'orange', 'bioderma', 'vichy', 'jar', 'bha'],
+  comedogenic: ['cetaphil', 'orange', 'bha', 'avene', 'jar', 'panoxyl'],
+  fungal: ['vichy', 'charcoal', 'serum', 'cetaphil', 'jar', 'lrp'],
+  routine: ['orange', 'avene', 'serum', 'panoxyl', 'jar', 'bioderma'],
+  mix: ['bha', 'panoxyl', 'lrp', 'orange', 'jar', 'serum'],
+};
+const shots = SETS[tool ?? 'hub'].map((k) => P[k]);
+---
+<section class:list={["thero", { "is-hub": !tool }]}><div class="wrap">
+  <ol class="crumbs">{trail.map((c) => <li><a href={c.url}>{c.name}</a></li>)}</ol>
+  <div class="thero-shots" aria-hidden="true">{shots.map(([f, w, h]) => <span><img src={`/assets/products/cut/${f}.webp`} alt="" width={w} height={h} decoding="async"></span>)}</div>
+  <div class="thero-head">
+    <p class="thero-tag">{tool && <Fragment set:html={toolIcon(tool)} />}{t(lang, 'c.tools.free')}</p>
+    <h1>{h1}</h1>
+    {sub && <p class="thero-sub">{sub}</p>}
+  </div>
+  <slot />
+</div></section>

@@ -11,7 +11,7 @@ const items = navItems(lang, await footerLinks(lang));
 <nav class="nav" id="nav" aria-label="Main navigation">
   <div class="wrap">
     <a href={home} class="brand"><img src="/assets/Logo_Acnetrack.webp" alt="" width="28" height="28">AcneTrack</a>
-    <Fragment set:html={navLinksHtml(items)} />
+    <Fragment set:html={navLinksHtml(items, lang)} />
     <div class="nav-right">
       <div class="lang">
         <button class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false" aria-label="Language">
@@ -23,7 +23,7 @@ const items = navItems(lang, await footerLinks(lang));
         </div>
       </div>
       <a class="btn btn-sm btn-glow cta" href={home + '#download'}>{t(lang, 'nav.cta')}</a>
-      <Fragment set:html={navMenuHtml(items, lang)} />
+      <Fragment set:html={navMenuHtml(items, lang, alternates)} />
     </div>
   </div>
 </nav>
