@@ -41,7 +41,17 @@
   "c.tools.h1": "Outils gratuits acné et skincare",
   "c.tools.lead": "Des vérifications rapides pour tes produits et ta routine. Gratuit, sans compte, rien n'est enregistré.",
   "c.tools.title": "Outils gratuits acné et skincare | AcneTrack",
-  "c.tool.disclaimer": "Cet outil donne une information générale, pas un avis médical. Une note décrit un ingrédient dans un test de laboratoire, pas le comportement d'un produit fini sur ta peau."
+  "c.tool.disclaimer": "Cet outil donne une information générale, pas un avis médical. Une note décrit un ingrédient dans un test de laboratoire, pas le comportement d'un produit fini sur ta peau.",
+  "c.tool.paste": "Coller",
+  "c.tool.or": "ou cherche un produit",
+  "c.tool.search": "{n} produits connus déjà vérifiés",
+  "c.tool.searchPh": "Cherche un produit, ex. CeraVe",
+  "c.tool.noMatch": "Pas encore dans notre liste. Colle sa liste d'ingrédients au-dessus.",
+  "c.tool.recent": "Tes dernières vérifications",
+  "c.tool.share": "Partager",
+  "c.tool.copied": "Lien copié",
+  "c.tool.again": "Vérifier un autre",
+  "c.tool.page": "Voir la fiche produit"
  },
  "comedogenic": {
   "label": "Colle la liste des ingrédients de ton produit",

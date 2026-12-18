@@ -42,7 +42,17 @@
   "c.tools.lead": "Nopeita tarkistuksia tuotteillesi ja rutiinillesi. Ilmaisia, ei tiliä, mitään ei tallenneta.",
   "c.tools.title": "Ilmaiset akne- ja ihonhoitotyökalut | AcneTrack",
   "c.tool.disclaimer": "Tämä työkalu antaa yleistä tietoa, ei lääketieteellistä neuvontaa. Luokitus kuvaa ainesosaa laboratoriokokeessa, ei sitä, miten valmis tuote toimii sinun ihollasi.",
-  "rail.qr": "Skannaa puhelimen kameralla ja lataa sovellus"
+  "rail.qr": "Skannaa puhelimen kameralla ja lataa sovellus",
+  "c.tool.paste": "Liitä",
+  "c.tool.or": "tai hae tuotetta",
+  "c.tool.search": "{n} tunnettua tuotetta jo tarkistettu",
+  "c.tool.searchPh": "Hae tuotetta, esim. CeraVe",
+  "c.tool.noMatch": "Ei vielä listallamme. Liitä sen ainesosaluettelo yllä olevaan kenttään.",
+  "c.tool.recent": "Viimeisimmät tarkistuksesi",
+  "c.tool.share": "Jaa",
+  "c.tool.copied": "Linkki kopioitu",
+  "c.tool.again": "Tarkista toinen",
+  "c.tool.page": "Katso tuotesivu"
  },
  "comedogenic": {
   "label": "Liitä tuotteesi ainesosaluettelo",

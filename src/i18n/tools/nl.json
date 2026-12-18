@@ -42,7 +42,17 @@
   "c.tools.lead": "Snelle checks voor je producten en je routine. Gratis, zonder account, er wordt niets opgeslagen.",
   "c.tools.title": "Gratis tools voor acne en huidverzorging | AcneTrack",
   "c.tool.disclaimer": "Deze tool is algemene informatie en geen medisch advies. Een score beschrijft een ingrediënt in een labtest, niet hoe een eindproduct op jouw huid werkt.",
-  "rail.qr": "Scan met de camera van je telefoon om de app te downloaden"
+  "rail.qr": "Scan met de camera van je telefoon om de app te downloaden",
+  "c.tool.paste": "Plakken",
+  "c.tool.or": "of zoek een product",
+  "c.tool.search": "{n} bekende producten al gecontroleerd",
+  "c.tool.searchPh": "Zoek een product, bv. CeraVe",
+  "c.tool.noMatch": "Staat nog niet in onze lijst. Plak hierboven de ingrediëntenlijst.",
+  "c.tool.recent": "Je laatste controles",
+  "c.tool.share": "Delen",
+  "c.tool.copied": "Link gekopieerd",
+  "c.tool.again": "Nog een controleren",
+  "c.tool.page": "Bekijk de productpagina"
  },
  "comedogenic": {
   "label": "Plak de ingrediëntenlijst van je product",

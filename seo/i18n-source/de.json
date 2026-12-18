@@ -41,7 +41,17 @@
   "c.tools.h1": "Kostenlose Tools für Akne und Hautpflege",
   "c.tools.lead": "Schnelle Checks für deine Produkte und deine Routine. Kostenlos, ohne Konto, nichts wird gespeichert.",
   "c.tools.title": "Kostenlose Tools für Akne und Hautpflege | AcneTrack",
-  "c.tool.disclaimer": "Dieses Tool ist eine allgemeine Information und keine medizinische Beratung. Eine Bewertung beschreibt einen Inhaltsstoff in einem Labortest, nicht das Verhalten eines fertigen Produkts auf deiner Haut."
+  "c.tool.disclaimer": "Dieses Tool ist eine allgemeine Information und keine medizinische Beratung. Eine Bewertung beschreibt einen Inhaltsstoff in einem Labortest, nicht das Verhalten eines fertigen Produkts auf deiner Haut.",
+  "c.tool.paste": "Einfügen",
+  "c.tool.or": "oder Produkt suchen",
+  "c.tool.search": "{n} bekannte Produkte schon geprüft",
+  "c.tool.searchPh": "Produkt suchen, z. B. CeraVe",
+  "c.tool.noMatch": "Noch nicht in unserer Liste. Füge oben die Inhaltsstoffliste ein.",
+  "c.tool.recent": "Deine letzten Prüfungen",
+  "c.tool.share": "Teilen",
+  "c.tool.copied": "Link kopiert",
+  "c.tool.again": "Anderes prüfen",
+  "c.tool.page": "Zur Produktseite"
  },
  "comedogenic": {
   "label": "Füge die Inhaltsstoffliste deines Produkts ein",

@@ -34,6 +34,7 @@ export const UI: Record<string, Record<string, string>> = {
     'c.tools.h1': 'Free acne and skincare tools', 'c.tools.lead': 'Quick checks for your products and your routine. Free, no account, nothing stored.',
     'c.tools.title': 'Free Acne and Skincare Tools | AcneTrack',
     'c.tool.disclaimer': 'This tool is general information, not medical advice. A rating describes an ingredient in a lab test, not how a finished product behaves on your skin.',
+    'c.tool.paste': "Paste", 'c.tool.or': "or find a product", 'c.tool.search': "{n} popular products already checked", 'c.tool.searchPh': "Search a product, e.g. CeraVe", 'c.tool.noMatch': "Not in our list yet. Paste its ingredient list above.", 'c.tool.recent': "Your recent checks", 'c.tool.share': "Share", 'c.tool.copied': "Link copied", 'c.tool.again': "Check another", 'c.tool.page': "See the product page",
   },
   fr: {
     'rail.qr': "Scanne avec l'appareil photo de ton téléphone pour avoir l'app",
@@ -61,6 +62,7 @@ export const UI: Record<string, Record<string, string>> = {
     'c.tools.h1': 'Outils gratuits acné et skincare', 'c.tools.lead': 'Des vérifications rapides pour tes produits et ta routine. Gratuit, sans compte, rien n\'est enregistré.',
     'c.tools.title': 'Outils gratuits acné et skincare | AcneTrack',
     'c.tool.disclaimer': "Cet outil donne une information générale, pas un avis médical. Une note décrit un ingrédient dans un test de laboratoire, pas le comportement d'un produit fini sur ta peau.",
+    'c.tool.paste': "Coller", 'c.tool.or': "ou cherche un produit", 'c.tool.search': "{n} produits connus déjà vérifiés", 'c.tool.searchPh': "Cherche un produit, ex. CeraVe", 'c.tool.noMatch': "Pas encore dans notre liste. Colle sa liste d'ingrédients au-dessus.", 'c.tool.recent': "Tes dernières vérifications", 'c.tool.share': "Partager", 'c.tool.copied': "Lien copié", 'c.tool.again': "Vérifier un autre", 'c.tool.page': "Voir la fiche produit",
   },
   de: {
     'rail.qr': "Scanne mit der Handykamera, um die App zu laden",
@@ -88,6 +90,7 @@ export const UI: Record<string, Record<string, string>> = {
     'c.tools.h1': 'Kostenlose Tools für Akne und Hautpflege', 'c.tools.lead': 'Schnelle Checks für deine Produkte und deine Routine. Kostenlos, ohne Konto, nichts wird gespeichert.',
     'c.tools.title': 'Kostenlose Tools für Akne und Hautpflege | AcneTrack',
     'c.tool.disclaimer': 'Dieses Tool ist eine allgemeine Information und keine medizinische Beratung. Eine Bewertung beschreibt einen Inhaltsstoff in einem Labortest, nicht das Verhalten eines fertigen Produkts auf deiner Haut.',
+    'c.tool.paste': "Einfügen", 'c.tool.or': "oder Produkt suchen", 'c.tool.search': "{n} bekannte Produkte schon geprüft", 'c.tool.searchPh': "Produkt suchen, z. B. CeraVe", 'c.tool.noMatch': "Noch nicht in unserer Liste. Füge oben die Inhaltsstoffliste ein.", 'c.tool.recent': "Deine letzten Prüfungen", 'c.tool.share': "Teilen", 'c.tool.copied': "Link kopiert", 'c.tool.again': "Anderes prüfen", 'c.tool.page': "Zur Produktseite",
   },
 };
 // Pas de repli anglais ici : t() cherche d'abord dans les traductions historiques du site.

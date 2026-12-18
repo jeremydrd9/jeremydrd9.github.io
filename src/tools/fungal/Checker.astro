@@ -19,7 +19,7 @@ const { lang } = Astro.props;
     const feed = of('feed'), mixed = of('mixed'), untested = of('untested');
     const state = feed.length ? 'high' : mixed.length ? 'mid' : 'ok';
     const item = (r: Hit): Item => r.rule
-      ? { name: r.raw, note: S['n_' + r.rule.id], badge: S[r.rule.level], cls: CLS[r.rule.level] }
+      ? { name: r.raw, note: S['n_' + r.rule.id], badge: S[r.rule.level], cls: CLS[r.rule.level], group: S[r.rule.level] }
       : { name: r.raw, badge: S.none, cls: '' };
     const tested = rows.filter((r) => r.rule && r.rule.level !== 'untested').length;
     return {

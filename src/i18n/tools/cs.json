@@ -42,7 +42,17 @@
   "c.tools.lead": "Rychlé kontroly tvých produktů a rutiny. Zdarma, bez účtu, nic se neukládá.",
   "c.tools.title": "Nástroje zdarma pro akné a péči o pleť | AcneTrack",
   "c.tool.disclaimer": "Tento nástroj nabízí obecné informace, ne lékařskou radu. Hodnocení popisuje složku v laboratorním testu, ne to, jak se hotový produkt zachová na tvé pleti.",
-  "rail.qr": "Naskenuj fotoaparátem telefonu a stáhni si aplikaci"
+  "rail.qr": "Naskenuj fotoaparátem telefonu a stáhni si aplikaci",
+  "c.tool.paste": "Vložit",
+  "c.tool.or": "nebo vyhledej produkt",
+  "c.tool.search": "{n} známých produktů už ověřeno",
+  "c.tool.searchPh": "Vyhledej produkt, např. CeraVe",
+  "c.tool.noMatch": "Zatím není v našem seznamu. Vlož výše jeho seznam složek.",
+  "c.tool.recent": "Tvoje poslední kontroly",
+  "c.tool.share": "Sdílet",
+  "c.tool.copied": "Odkaz zkopírován",
+  "c.tool.again": "Zkontrolovat další",
+  "c.tool.page": "Zobrazit stránku produktu"
  },
  "comedogenic": {
   "label": "Vlož složení svého produktu",

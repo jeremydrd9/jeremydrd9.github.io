@@ -1,23 +1,52 @@
 ---
 import type { Lang } from '../consts';
 import AppCard from '../components/AppCard.astro';
+import { t } from '../lib/i18n';
+import { PRODUCTS } from '../programmatic/products';
 interface Props { id: string; lang: Lang; strings: Record<string, string>; example: string }
 const { id, lang, strings: s, example } = Astro.props;
+/* Textes communs aux outils d'ingrédients (coller, recherche produit, partage, historique) : clés c.tool.* de src/i18n/ui.ts. */
+const KEYS = ['paste', 'or', 'search', 'searchPh', 'noMatch', 'recent', 'share', 'copied', 'again', 'page'];
+const u = Object.fromEntries(KEYS.map((k) => [k, t(lang, 'c.tool.' + k)]));
+const count = String(PRODUCTS.filter((p) => p.inci).length);
 ---
-<section class="tool" id={id} data-strings={JSON.stringify(s)} data-example={example}>
+<section class="tool" id={id} data-strings={JSON.stringify({ ...s, ...u })} data-example={example} data-pages={lang === 'en' ? '1' : ''}>
   <form class="tool-box" novalidate>
-    <label for={id + '-inci'}>{s.label}</label>
-    <textarea id={id + '-inci'} rows="6" placeholder={s.placeholder} spellcheck="false" autocapitalize="off" autocomplete="off"></textarea>
+    <div class="tool-top">
+      <label for={id + '-inci'}>{s.label}</label>
+      <button type="button" class="tool-paste" data-act="paste" hidden>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="3" width="8" height="4" rx="1.5"/><path d="M16 5h1.5A1.5 1.5 0 0 1 19 6.5v13a1.5 1.5 0 0 1-1.5 1.5h-11A1.5 1.5 0 0 1 5 19.5v-13A1.5 1.5 0 0 1 6.5 5H8"/></svg>
+        {u.paste}
+      </button>
+    </div>
+    <textarea id={id + '-inci'} rows="4" placeholder={s.placeholder} spellcheck="false" autocapitalize="off" autocomplete="off"></textarea>
     <p class="tool-hint">{s.hint}</p>
     <div class="tool-actions">
       <button type="submit" class="btn btn-dark">{s.check}</button>
       <button type="button" class="tool-link" data-act="example">{s.example}</button>
       <button type="button" class="tool-link" data-act="clear" hidden>{s.clear}</button>
     </div>
+    <div class="tool-find">
+      <p class="tool-or"><span>{u.or}</span></p>
+      <div class="tool-search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+        <input type="search" placeholder={u.searchPh} aria-label={u.search.replace('{n}', count)} autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" role="combobox" aria-expanded="false" aria-controls={id + '-hits'}>
+      </div>
+      <ul class="tool-hits" id={id + '-hits'} role="listbox" hidden></ul>
+      <p class="tool-count">{u.search.replace('{n}', count)}</p>
+      <div class="tool-recent" hidden><p>{u.recent}</p><div></div></div>
+    </div>
   </form>
   <div class="tool-out" aria-live="polite" hidden>
-    <div class="verdict"><h2 class="verdict-h"></h2><p class="verdict-p"></p><p class="verdict-cov"></p><div class="verdict-pills"></div></div>
-    <div class="flags" hidden><h3>{s.flagged}</h3><ul></ul></div>
+    <div class="verdict">
+      <p class="verdict-for" hidden></p>
+      <h2 class="verdict-h"></h2><p class="verdict-p"></p><p class="verdict-cov"></p><div class="verdict-pills"></div>
+      <div class="verdict-acts">
+        <button type="button" class="verdict-btn" data-act="share"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7.5 7.5L12 3l4.5 4.5M5 13v6.5A1.5 1.5 0 0 0 6.5 21h11a1.5 1.5 0 0 0 1.5-1.5V13"/></svg><span>{u.share}</span></button>
+        <button type="button" class="verdict-btn" data-act="again"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12a8 8 0 0 1 13.7-5.6L20 8.5M20 4v4.5h-4.5M20 12a8 8 0 0 1-13.7 5.6L4 15.5M4 20v-4.5h4.5"/></svg>{u.again}</button>
+      </div>
+    </div>
+    <div class="flags" hidden><h3>{s.flagged}</h3><div class="flag-groups"></div></div>
     <details class="all-rows"><summary><span></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><ul></ul></details>
     <AppCard lang={lang} title={s.ctaH} text={s.ctaP} />
   </div>
