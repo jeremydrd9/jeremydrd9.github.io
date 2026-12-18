@@ -52,7 +52,8 @@ if (faq.length) jsonLd.push({ '@context': 'https://schema.org', '@type': 'FAQPag
   {kind === 'tool' && <ToolHero lang={lang} h1={h1} sub={sub ?? lead} tool={tool} trail={trail}><slot name="tool" /></ToolHero>}
   <div class={guide ? `with-rail${kind === 'tool' ? ' is-tool' : ''}` : 'no-rail'}>
     <div class="rail-main">
-      {kind === 'guide' && <PageHead lang={lang} h1={h1} lead={lead} updated={updated} trail={trail} kind={kind} author={author} minutes={minutes} left />}
+      {kind === 'guide' && Astro.slots.has('hero') && <slot name="hero" />}
+      {kind === 'guide' && !Astro.slots.has('hero') && <PageHead lang={lang} h1={h1} lead={lead} updated={updated} trail={trail} kind={kind} author={author} minutes={minutes} left />}
       <article class="article">
     {kind === 'tool' && sub && lead && <p class="tool-lead">{lead}</p>}
     {summary.length > 0 && <aside class="tldr">

@@ -1,0 +1,19 @@
+---
+/* Grille de produits avec photo, note et points clés. `data-*` sert aux filtres de /products/. */
+import { FIT, fitOf, productUrl, treats, type Product } from '../programmatic/products';
+interface Props { items: Product[]; current?: string; eager?: number }
+const { items, current, eager = 0 } = Astro.props;
+const PORE = { ok: 'No known pore cloggers', low: 'Low pore risk', mid: 'Moderate pore risk', high: 'Higher pore risk' } as const;
+const FUN = { safe: 'No known fungal trigger', mixed: 'Fungal acne: uncertain', feed: 'Not fungal acne safe' } as const;
+---
+<ul class={'pp-cards' + (current ? ' is-compare' : '')}>
+  {items.map((x, i) => { const f = FIT[fitOf(x)]; const me = x.id === current; const Tag = me ? 'div' : 'a';
+    return <li data-cat={x.category} data-q={`${x.brand} ${x.name}`.toLowerCase()} data-pore={x.pore === 'ok' ? 1 : 0} data-fungal={x.fungal === 'safe' ? 1 : 0} data-frag={x.fragrance.length ? 0 : 1} data-treat={treats(x).length ? 1 : 0}>
+    <Tag class={'pp-c' + (me ? ' is-me' : '')} {...(me ? {} : { href: productUrl(x) })}>
+      <span class={'pp-c-img' + (x.photo ? '' : ' is-logo')}>{me && <span class="pp-me">This product</span>}<img src={x.photo ?? x.logo} alt="" width={x.photo ? 240 : 72} height={x.photo ? 240 : 72} loading={i < eager ? 'eager' : 'lazy'}></span>
+      <span class="pp-c-b">{x.brand}</span>
+      <span class="pp-c-n">{x.name}</span>
+      <span class={'pp-pill ' + f.cls}>{f.label}</span>
+      <span class="pp-c-l"><span class={x.pore === 'ok' ? 'y' : x.pore === 'low' ? 'm' : 'n'}>{PORE[x.pore]}</span><span class={x.fungal === 'safe' ? 'y' : x.fungal === 'mixed' ? 'm' : 'n'}>{FUN[x.fungal]}</span>{treats(x).length > 0 && <span class="y">Treats acne</span>}</span>
+    </Tag></li>; })}
+</ul>

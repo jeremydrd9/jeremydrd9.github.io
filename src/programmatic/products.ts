@@ -10,6 +10,7 @@ import { RULES as MIX_RULES, type Id } from '../tools/mix/rules';
 import { STRINGS as MIX } from '../tools/mix/strings';
 import { norm } from '../tools/inci';
 import { TOPICS } from './ingredients';
+import { roleOf } from './inci-roles';
 import fs from 'node:fs';
 
 /** Logo de la marque, ou ses initiales dans un rond quand l'app n'a pas de logo. */
@@ -20,6 +21,8 @@ const C_FILES = import.meta.glob('../tools/products/data-c.json', { eager: true 
 const C_PRODUCTS: any[] = Object.values(C_FILES).flatMap((m) => (m.default ?? m).products ?? []);
 
 export const PUBLISHED = '2026-12-11';
+/** Dernière refonte des fiches (date affichée et lastmod du sitemap). */
+export const UPDATED = '2026-12-18';
 export type Cat = 'cleanser' | 'toner' | 'exfoliant' | 'serum' | 'treatment' | 'spot' | 'moisturizer' | 'sunscreen';
 export type Raw = { id: string; brand: string; brandKey: string; name: string; category: Cat; actives: Id[]; spf?: number | null; inci?: string | null; source: string; sourceType: string; checked: string; texture?: string };
 
@@ -27,7 +30,11 @@ const RINSE: Cat[] = ['cleanser'];
 const ACNE_ACTIVES: Id[] = ['bpo', 'salicylic', 'adapalene', 'tretinoin', 'retinol', 'azelaic', 'aha', 'niacinamide'];
 const FRAGRANCE = /^((masking |natural )?fragrance|parfum|aroma|perfume|linalool|limonene|citral|geraniol|citronellol|eugenol|coumarin|benzyl (alcohol|benzoate|salicylate|cinnamate)|hexyl cinnamal|cinnamal|farnesol|isoeugenol|amyl cinnamal|alpha isomethyl ionone)$/;
 const ESSENTIAL = /\b(flower|leaf|peel|bark|wood|herb|root|bud|needle|twig|rhizome|zest|blossom|stem)\b.*\boil\b/;
-const ALCOHOL = /^(alcohol denat|alcohol|sd alcohol \w+|ethanol|denatured alcohol)$/;
+/* Les marques écrivent tout en majuscules ou tout en minuscules : même casse partout à l'affichage. */
+const ACRONYM = /^(peg|ppg|edta|bht|pca|np|ap|eop|eos|ng|sd|pg|pvp|vp|mea|tea|hcl|ci|se|uv|bha|aha|usp|dna|amp|mipa|hdi)$/i;
+const nice = (raw: string) => raw !== raw.toUpperCase() && raw !== raw.toLowerCase() ? raw
+  : raw.toLowerCase().replace(/[a-z]+/g, (w) => ACRONYM.test(w) ? w.toUpperCase() : w[0].toUpperCase() + w.slice(1)).replace(/(\d)([A-Z])\b/g, '$1$2');
+const ALCOHOL = /^(alcohol denat|alcohol|sd alcohol \w+|ethanol|denatured alcohol|isopropyl alcohol)$/;
 
 /** « PARFUM / FRAGRANCE » ou « FRAGRANCE (PARFUM) » : chaque nom compte. */
 const names = (raw: string) => [raw, ...raw.split(/[/()]+/)].map(norm).filter(Boolean);
@@ -46,7 +53,7 @@ function analyse(p: Raw): Product | null {
   const co = comedoCheck(p.inci), fu = fungalCheck(p.inci);
   const rows = co.map((r, i) => {
     const k = norm(r.raw), all = names(r.raw);
-    return { raw: r.raw, pos: r.pos, comedo: r.ing ? r.ing.r : null, fungal: fu[i]?.rule?.level ?? null,
+    return { raw: nice(r.raw), pos: r.pos, comedo: r.ing ? r.ing.r : null, fungal: fu[i]?.rule?.level ?? null,
       fragrance: all.some((n) => FRAGRANCE.test(n)) || ESSENTIAL.test(k), alcohol: all.some((n) => ALCOHOL.test(n)) };
   });
   // Liste illisible : on arrête le build plutôt que d'écrire « rien à signaler » sans donnée.
@@ -78,6 +85,47 @@ export const BRANDS = [...new Map(PRODUCTS.map((p) => [p.brandKey, p.brand])).en
   .map(([key, name]) => ({ key, name, products: PRODUCTS.filter((p) => p.brandKey === key) }))
   .sort((a, b) => b.products.length - a.products.length || a.name.localeCompare(b.name));
 
+/* Note « convient-il à une peau acnéique ? », de 1 à 5. Règle publiée telle quelle sur chaque fiche (« How we rate »).
+   Départ 3. Pores : aucun ingrédient signalé +1, risque modéré -1, risque élevé -2.
+   Actif qui traite l'acné +1. Parfum ou alcool desséchant dans un produit qui reste sur la peau -1. */
+const TREATS: Id[] = ['bpo', 'salicylic', 'adapalene', 'tretinoin', 'azelaic'];
+export const treats = (p: Product) => p.acneActives.filter((a) => TREATS.includes(a));
+export const FIT = {
+  5: { label: 'Excellent fit', cls: 'f5' }, 4: { label: 'Good fit', cls: 'f4' }, 3: { label: 'Fair fit', cls: 'f3' },
+  2: { label: 'Mixed fit', cls: 'f2' }, 1: { label: 'Watch closely', cls: 'f1' },
+} as const;
+export function fitOf(p: Product): keyof typeof FIT {
+  const irritant = p.leaveOn && (p.fragrance.length || p.alcohol.length);
+  const n = 3 + { ok: 1, low: 0, mid: -1, high: -2 }[p.pore] + (treats(p).length ? 1 : 0) - (irritant ? 1 : 0);
+  return Math.min(5, Math.max(1, n)) as keyof typeof FIT;
+}
+
+/** Étiquettes présent / absent, lues dans la liste. `good` : compte pour l'acné ; sinon simple information. */
+export function labelsFor(p: Product) {
+  const keys = p.rows.map((r) => norm(r.raw));
+  const has = (re: RegExp) => keys.some((k) => re.test(k));
+  const oil = keys.some((k) => /\b(oil|butter)$/.test(k) && !/^peg /.test(k) && !/hydrogenated castor/.test(k) && !ESSENTIAL.test(k) && k !== 'mineral oil');
+  return {
+    acne: [
+      { ok: p.poreHits.length === 0, yes: 'No pore clogger rated 3+', no: `${p.poreHits.length} pore clogger${p.poreHits.length > 1 ? 's' : ''} rated 3+` },
+      { ok: p.fungal === 'safe', yes: 'No known fungal acne trigger', no: p.fungal === 'feed' ? 'Fungal acne trigger' : 'Possible fungal acne trigger' },
+      { ok: !p.fragrance.length, yes: 'Fragrance-free', no: 'Contains fragrance' },
+      { ok: !p.alcohol.length, yes: 'No drying alcohol', no: 'Drying alcohol' },
+    ],
+    info: [
+      [has(/\b(laureth|lauryl|coceth|coco|myreth) sulfate$/), 'sulfates'], [has(/(methicone|siloxane|silicone|dimethiconol|silsesquioxane)/), 'silicones'],
+      [has(/paraben$/), 'parabens'], [oil, 'plant oils'],
+    ].map(([y, n]) => ({ has: y as boolean, name: n as string })),
+  };
+}
+
+/** Ingrédients mis en avant en haut de la fiche, dans l'ordre de la liste, actifs d'abord. */
+export function keyIngredients(p: Product, n = 6): string[] {
+  const rank = (r: { role: string; key?: string }) => /active|retinoid|exfoliant/i.test(r.role) ? 2 : r.key === 'Glycerin' ? 0 : 1;
+  const all = [...new Set(p.rows.map((r) => roleOf(r.raw)).filter((r) => r?.key).sort((a, b) => rank(b!) - rank(a!)).map((r) => r!.key!))];
+  return all.slice(0, n);
+}
+
 /** Une marque avec un seul produit répète la page du produit : hors de Google et du sitemap tant qu'elle n'en a pas deux. */
 export const brandIndexed = (b: (typeof BRANDS)[number]) => b.products.length >= 2;
 
@@ -90,7 +138,7 @@ export const CATS: { cat: Cat[]; slug: string; noun: string; title: string; h1: 
   { cat: ['exfoliant'], slug: 'best-exfoliant-for-acne', noun: 'exfoliants', title: 'Best Exfoliant for Acne: BHA and AHA Products Checked', h1: 'Best exfoliant for acne-prone skin' },
   { cat: ['treatment', 'spot'], slug: 'best-acne-treatment-products', noun: 'acne treatments', title: 'Best Over-the-Counter Acne Treatments: Ingredient Check', h1: 'Best over-the-counter acne treatments' },
 ];
-export const catProducts = (c: (typeof CATS)[number]) => PRODUCTS.filter((p) => c.cat.includes(p.category)).sort((a, b) => b.score - a.score || a.brand.localeCompare(b.brand));
+export const catProducts = (c: (typeof CATS)[number]) => PRODUCTS.filter((p) => c.cat.includes(p.category)).sort((a, b) => fitOf(b) - fitOf(a) || b.score - a.score || a.brand.localeCompare(b.brand));
 export const LIVE_CATS = CATS.filter((c) => catProducts(c).length >= 4);
 export const catUrl = (c: (typeof CATS)[number]) => `/best/${c.slug}/`;
 export const catOf = (p: Product) => LIVE_CATS.find((c) => c.cat.includes(p.category));
@@ -123,7 +171,7 @@ export function ingredientLink(raw: string): string | null {
 
 export function alternativesFor(p: Product, n = 4) {
   return PRODUCTS.filter((x) => x.id !== p.id && x.category === p.category)
-    .sort((a, b) => b.score - a.score).slice(0, n);
+    .sort((a, b) => fitOf(b) - fitOf(a) || b.score - a.score).slice(0, n);
 }
 
 export const SOURCES_COMEDO = [

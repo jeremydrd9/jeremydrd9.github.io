@@ -33,7 +33,7 @@ export const GET: APIRoute = async () => {
   for (const t of ing.TOPICS) for (const l of LANGS) if (t[l]) urls.push({ loc: ing.topicUrl(t, l), lastmod: ing.PUBLISHED, priority: 0.6, alternates: ing.alternates(t) });
   for (const p of mix.PAIRS) for (const l of p.langs) urls.push({ loc: mix.pairUrl(p, l), lastmod: mix.PUBLISHED, priority: 0.6, alternates: mix.alternates(p) });
   // Pages produit, marque et classement (anglais, lot test du 11 déc 2026).
-  const one = (loc: string, priority: number) => urls.push({ loc, lastmod: prod.PUBLISHED, priority, alternates: { en: loc } });
+  const one = (loc: string, priority: number) => urls.push({ loc, lastmod: prod.UPDATED, priority, alternates: { en: loc } });
   one('/products/', 0.7);
   for (const c of prod.LIVE_CATS) one(prod.catUrl(c), 0.7);
   for (const b of prod.BRANDS.filter(prod.brandIndexed)) one(prod.brandUrl(b.key), 0.5);

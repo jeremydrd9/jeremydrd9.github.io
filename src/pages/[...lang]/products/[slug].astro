@@ -1,6 +1,8 @@
 ---
 import Article from '../../../layouts/Article.astro';
-import { PRODUCTS, PUBLISHED, CAT_NAME, SOURCES_COMEDO, SOURCES_FUNGAL, activeName, alternativesFor, brandUrl, catOf, catUrl, ingredientLink, pairsFor, productUrl, type Product } from '../../../programmatic/products';
+import ProductCards from '../../../components/ProductCards.astro';
+import { roleOf } from '../../../programmatic/inci-roles';
+import { FIT, UPDATED, fitOf, keyIngredients, labelsFor, treats, PRODUCTS, PUBLISHED, CAT_NAME, SOURCES_COMEDO, SOURCES_FUNGAL, activeName, alternativesFor, brandUrl, catOf, catUrl, ingredientLink, pairsFor, productUrl, type Product } from '../../../programmatic/products';
 
 /* Une page par produit, anglais seulement pour le lot test. Tout le texte est calculé depuis la liste INCI. */
 export async function getStaticPaths() {
@@ -25,20 +27,25 @@ const FUNGAL = {
   mixed: { tag: 'Uncertain', cls: 'mid', p: `It contains ${list(p.fungalHits.map((h) => h.raw))}, which fed only some species of Malassezia in lab cultures.` },
   feed: { tag: 'Not fungal acne safe', cls: 'high', p: `It contains ${list(p.fungalHits.filter((h) => h.level === 'feed').map((h) => h.raw).slice(0, 4))}, a family of ingredients that fed Malassezia in lab cultures.` },
 }[p.fungal];
-const ACT = actives.length
-  ? { tag: list(actives), cls: 'ok', p: `It contains ${list(actives.map((a) => a.toLowerCase()))}, ${actives.length > 1 ? 'ingredients' : 'an ingredient'} with clinical evidence against acne or blocked pores.` }
-  : { tag: 'None', cls: 'none', p: `It has no ingredient that treats acne. That is normal for a ${cat}: its job is to support the skin while another product does the treating.` };
+const low = (a: Product['actives'][number]) => activeName(a).toLowerCase().replace(/\b[ab]ha\b/g, (x) => x.toUpperCase());
+const cures = treats(p).map((a) => low(a));
+const helpers = p.acneActives.filter((a) => !treats(p).includes(a)).map((a) => low(a));
+const ACT = cures.length
+  ? { tag: 'Yes', cls: 'ok', p: `It contains ${list(cures)}, ${cures.length > 1 ? 'ingredients' : 'an ingredient'} used to treat acne.${helpers.length ? ` It also has ${list(helpers)}.` : ''}` }
+  : helpers.length ? { tag: 'Supportive', cls: 'plus', p: `It contains ${list(helpers)}, which can support acne-prone skin. The label does not always give the dose, so do not count on it alone to treat acne.` }
+  : { tag: 'No', cls: 'none', p: `It has no ingredient that treats acne. That is normal for a ${cat}: its job is to support the skin while another product does the treating.` };
 const IRR = p.fragrance.length || p.alcohol.length
   ? { tag: [p.fragrance.length ? 'Fragrance' : '', p.alcohol.length ? 'Drying alcohol' : ''].filter(Boolean).join(' + '), cls: 'mid', p: `It contains ${list([...p.fragrance, ...p.alcohol].slice(0, 4))}. These can sting skin that is already irritated by acne treatments.` }
   : { tag: 'No fragrance', cls: 'ok', p: 'No added fragrance, essential oil or drying alcohol in the list.' };
 
-const verdict = (() => {
-  const good = p.pore === 'ok' || p.pore === 'low';
-  if (good && actives.length) return `${full} fits acne-prone skin well on paper: it treats acne with ${list(actives.map((a) => a.toLowerCase()))} and has ${p.pore === 'ok' ? 'no known pore cloggers' : 'a low pore-clogging risk'}.`;
-  if (good) return `${full} is a reasonable ${cat} for acne-prone skin: ${p.pore === 'ok' ? 'no known pore cloggers' : 'a low pore-clogging risk'}, but it does not treat acne on its own.`;
-  if (actives.length) return `${full} treats acne with ${list(actives.map((a) => a.toLowerCase()))}, but its formula also carries a ${p.pore === 'high' ? 'higher' : 'moderate'} pore-clogging risk.`;
-  return `${full} is not the first ${cat} we would pick for acne-prone skin: ${p.pore === 'high' ? 'a strongly rated pore clogger sits high in its list' : 'its formula carries a moderate pore-clogging risk'}.`;
-})();
+const fit = fitOf(p);
+const poreText = { ok: 'no known pore cloggers', low: 'a low pore-clogging risk', mid: 'a moderate pore-clogging risk', high: 'a strongly rated pore clogger high in its list' }[p.pore];
+const sting = p.leaveOn && (p.fragrance.length || p.alcohol.length) ? `, but ${p.alcohol.length ? 'drying alcohol' : 'fragrance'} that can sting irritated skin` : '';
+const aims = cures.length ? `uses ${list(cures)} to treat acne` : helpers.length ? `has ${list(helpers)} to support the skin` : 'does not treat acne on its own';
+const verdict = p.pore === 'high' || p.pore === 'mid'
+  ? `${full} ${aims}, and carries ${poreText}. Watch how your skin reacts.`
+  : cures.length || helpers.length ? `${full} ${aims}, with ${poreText}${sting}.`
+  : `${full} has ${poreText}${sting}. It does not treat acne on its own.`;
 
 const USE: Record<string, string[]> = {
   cleanser: ['Wet your face, massage a small amount for 30 to 60 seconds, then rinse with lukewarm water.', 'Twice a day is enough. Washing more often does not clear acne faster and can dry the skin.'],
@@ -53,11 +60,21 @@ const USE: Record<string, string[]> = {
 const extra: string[] = [];
 if (p.actives.includes('bpo')) extra.push('Benzoyl peroxide bleaches fabric: use white towels and pillowcases.');
 if (p.actives.some((a) => ['retinol', 'adapalene', 'tretinoin'].includes(a))) extra.push('Retinoids are applied in the evening, and make the skin more sensitive to the sun: wear sunscreen the next morning.');
+if (p.leaveOn && p.actives.includes('aha')) extra.push('AHAs make the skin more sensitive to the sun: wear sunscreen the next morning.');
 if (p.actives.some((a) => ['salicylic', 'aha', 'bpo', 'adapalene', 'retinol'].includes(a))) extra.push('If your skin gets red, dry or stings, use it less often rather than stopping all at once.');
 const use = [...USE[p.category], ...extra];
 const pairs = pairsFor(p);
 const LEVEL = { split: ['Use at different times', 'high'], care: ['Possible, watch for irritation', 'mid'], ok: ['Works together', 'ok'], nodata: ['Not studied together', 'low'] } as Record<string, [string, string]>;
-const alts = alternativesFor(p);
+const alts = alternativesFor(p, 5);
+const labels = labelsFor(p);
+const keys = keyIngredients(p);
+const when = p.category === 'sunscreen' ? ['Morning'] : p.leaveOn && p.actives.some((a) => ['retinol', 'adapalene', 'tretinoin', 'aha'].includes(a)) ? ['Evening'] : ['Morning', 'Evening'];
+const rowsIn = p.rows.map((r) => ({ ...r, role: roleOf(r.raw), link: ingredientLink(r.raw) }));
+const SHOWN = 8;
+const day = (d: string) => new Date(d).toLocaleDateString('en', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
+const checks = [
+  { l: 'Pore clogging', ...PORE }, { l: 'Fungal acne', ...FUNGAL }, { l: 'Treats acne', ...ACT }, { l: 'Irritation', ...IRR },
+];
 const sameBrand = PRODUCTS.filter((x) => x.brandKey === p.brandKey && x.id !== p.id);
 
 const title = full.length <= 38 ? `Is ${full} Good for Acne? Ingredient Check` : `Is ${full} Good for Acne?`;
@@ -66,76 +83,90 @@ const faq = [
   { q: `Is ${full} comedogenic?`, a: `${PORE.p} The ratings come from rabbit ear tests, which overestimate the risk on human skin.` },
   { q: `Is ${full} fungal acne safe?`, a: `${FUNGAL.p} These results come from lab cultures, not from studies on people with fungal acne.` },
   { q: `Is ${full} good for acne-prone skin?`, a: verdict },
-  ...(pairs.length ? [{ q: `Can I use ${full} with ${activeName(pairs[0].with).toLowerCase()}?`, a: `${LEVEL[pairs[0].level][0]}. ${pairs[0].text}` }] : []),
+  ...(pairs.length ? [{ q: `Can I use ${full} with ${low(pairs[0].with)}?`, a: `${LEVEL[pairs[0].level][0]}. ${pairs[0].text}` }] : []),
 ];
 const sources = [
   { title: `${full}, official ingredient list`, publisher: p.sourceType === 'brand' ? p.brand : 'Retailer page', url: p.source },
   ...SOURCES_COMEDO, ...(p.fungalHits.length ? SOURCES_FUNGAL : []),
 ];
-const TAG: Record<string, string> = { high: 'rate-high', mid: 'rate-mid', low: 'rate-low', ok: 'rate-ok', none: '' };
 ---
 <Article lang="en" path={productUrl(p)} alternates={{ en: productUrl(p) }} kind="guide"
   title={title} description={desc} h1={`${full}: is it good for acne-prone skin?`} lead={verdict}
-  published={date} updated={date}
+  published={date} updated={new Date(UPDATED)}
   crumbs={[{ name: 'Products', url: '/products/' }, { name: p.brand, url: brandUrl(p.brandKey) }]}
-  faq={faq} sources={sources}
-  related={alts.map((x) => ({ title: `${x.brand} ${x.name}`, url: productUrl(x) }))}>
-  <div class={p.photo ? 'pd-card' : 'pd-card is-nophoto'}>
-    <div class="pd-img">{p.photo ? <img src={p.photo} alt={full} width="240" height="240" loading="eager"> : <img class="pd-logo" src={p.logo} alt={p.brand} width="96" height="96">}</div>
-    <div class="pd-main">
-      <p class="pd-brand"><a href={brandUrl(p.brandKey)}>{p.brand}</a> · {cat}{p.spf ? ` · SPF ${p.spf}` : ''}</p>
-      <p class="pd-name">{p.name}</p>
-      <div class="pd-scores">
-        <div class="pd-score"><span class="pd-l">Pore clogging</span><span class={'rate ' + TAG[PORE.cls]}>{PORE.tag}</span></div>
-        <div class="pd-score"><span class="pd-l">Fungal acne</span><span class={'rate ' + TAG[FUNGAL.cls]}>{FUNGAL.tag}</span></div>
-        <div class="pd-score"><span class="pd-l">Acne actives</span><span class={'rate ' + TAG[ACT.cls]}>{ACT.tag}</span></div>
-        <div class="pd-score"><span class="pd-l">Irritation watch</span><span class={'rate ' + TAG[IRR.cls]}>{IRR.tag}</span></div>
+  faq={faq} sources={sources}>
+  <header class="pp-head" slot="hero">
+    <ol class="crumbs"><li><a href="/">Home</a></li><li><a href="/products/">Products</a></li><li><a href={brandUrl(p.brandKey)}>{p.brand}</a></li></ol>
+    <h1><a href={brandUrl(p.brandKey)}>{p.brand}</a> {p.name} <span>for acne-prone skin</span></h1>
+    <div class="pp-card">
+      <div class={'pp-img' + (p.photo ? '' : ' is-logo')}>{p.photo ? <img src={p.photo} alt={full} width="480" height="480" loading="eager"> : <img src={p.logo} alt={p.brand} width="96" height="96">}</div>
+      <div class="pp-main">
+        <div class={'pp-fit ' + FIT[fit].cls}>
+          <p class="pp-word">{FIT[fit].label}</p>
+          <div class="pp-bar" role="img" aria-label={`${fit} out of 5`}>{[1, 2, 3, 4, 5].map((i) => <i class={i === fit ? 'on' : ''}></i>)}</div>
+        </div>
+        <p class="pp-verdict">{verdict}</p>
+        <ul class="pp-checks">{checks.map((c) => <li class={'is-' + c.cls}>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{c.cls === 'ok' ? <path d="M6.5 12.5l3.5 3.5 7.5-8"/> : c.cls === 'plus' ? <path d="M12 7v10M7 12h10"/> : c.cls === 'none' ? <path d="M7.5 12h9"/> : <path d="M12 7v6M12 16.6v.1"/>}</svg>
+          <span><b>{c.l}</b>{c.tag}</span></li>)}</ul>
+        <p class="pp-meta">{cat.replace(/^./, (x) => x.toUpperCase())}{p.spf ? ` · SPF ${p.spf}` : ''} · Checked {day(p.checked)} · <a href="#how-we-rate">How we rate</a></p>
       </div>
-      <p class="pd-by">Checked by AcneTrack's ingredient engine against published studies. No reviews, no paid placement.</p>
+      {keys.length > 0 && <div class="pp-keys"><p>Key ingredients</p><ul>{keys.map((k) => <li>{k}</li>)}</ul></div>}
     </div>
-  </div>
+    <nav class="pp-tabs" aria-label="On this page"><a href="#inside">What's inside</a><a href="#ingredients">Ingredients</a><a href="#routine">How to use it</a>{alts.length > 0 && <a href="#alternatives">Alternatives</a>}<a href="#faq">Questions</a></nav>
+  </header>
 
-  <h2>What the ingredients say</h2>
-  <h3>Pore clogging</h3>
-  <p>{PORE.p}</p>
-  {p.poreHits.length > 0 && <table class="cmp-table"><thead><tr><th>Ingredient</th><th>Position</th><th>Rating</th></tr></thead>
-    <tbody>{p.poreHits.map((h) => { const l = ingredientLink(h.raw); return <tr><td>{l ? <a href={l}>{h.raw}</a> : h.raw}</td><td>{h.pos} of {p.rows.length}</td><td><span class={'rate ' + (h.r >= 4 ? 'rate-high' : 'rate-mid')}>{h.r}/5</span></td></tr>; })}</tbody></table>}
-  <h3>Fungal acne</h3>
-  <p>{FUNGAL.p} <a href="/tools/fungal-acne-safe-checker/">Fungal acne safe checker</a>.</p>
-  <h3>Ingredients that treat acne</h3>
-  <p>{ACT.p}</p>
-  <h3>Fragrance and alcohol</h3>
-  <p>{IRR.p}</p>
+  <blockquote><p><strong>Does it fit your skin?</strong> This page rates the formula, not your face. Scan your face in <a href="/#download">AcneTrack</a> to see what may be causing your acne, then scan your products.</p></blockquote>
 
-  <h2>How to use it in an acne routine</h2>
-  <ul>{use.map((u) => <li>{u}</li>)}</ul>
-  <p>Not sure where it goes in your routine? The <a href="/tools/skincare-routine-order/">skincare routine order tool</a> puts your products in the right order.</p>
+  <h2 id="inside">What's inside</h2>
+  <ul class="pp-labels">{labels.acne.map((x) => <li class={x.ok ? 'is-ok' : 'is-no'}>{x.ok ? x.yes : x.no}</li>)}</ul>
+  <dl class="pp-why">
+    <div><dt>Pore clogging</dt><dd>{PORE.p}{p.poreHits.length > 0 && <> Flagged: {p.poreHits.map((h, i) => { const l = ingredientLink(h.raw); return <>{i > 0 && ', '}{l ? <a href={l}>{h.raw}</a> : h.raw} ({h.r}/5, position {h.pos} of {p.rows.length})</>; })}.</>}</dd></div>
+    <div><dt>Fungal acne</dt><dd>{FUNGAL.p} <a href="/tools/fungal-acne-safe-checker/">Check another product</a></dd></div>
+    <div><dt>Acne actives</dt><dd>{ACT.p}</dd></div>
+    <div><dt>Irritation</dt><dd>{IRR.p}</dd></div>
+  </dl>
+  <p class="pp-info"><b>Good to know</b> {labels.info.map((x) => <span>{x.has ? 'Contains' : 'No'} {x.name}</span>)}</p>
+  <p class="pp-small">These four are personal preferences. They do not change the rating.</p>
+
+  <h2 id="ingredients">Ingredients explained</h2>
+  {[rowsIn.slice(0, SHOWN), rowsIn.slice(SHOWN)].map((part, k) => {
+    const items = <ol class="pp-ing" start={k ? SHOWN + 1 : 1}>{part.map((r) => <li>
+      <span class="pp-n">{r.pos}</span>
+      <span class="pp-i"><b>{r.link ? <a href={r.link}>{r.raw}</a> : r.raw}</b>{r.role && <><em>{r.role.role}</em><span>{r.role.text}</span></>}</span>
+      <span class="pp-f">{(r.comedo ?? 0) >= 3 && <span class="rate rate-high">Pores {r.comedo}/5</span>}{r.fungal === 'feed' && <span class="rate rate-mid">Feeds yeast in lab</span>}{(r.fragrance || r.alcohol) && <span class="rate rate-low">Can irritate</span>}</span></li>)}</ol>;
+    return part.length === 0 ? null : k === 0 ? items : <details class="pp-more"><summary><span class="more">Show all {p.rows.length} ingredients</span><span class="less">Show fewer</span></summary>{items}</details>;
+  })}
+  <p class="pp-small">Listed from the highest to the lowest dose, except below 1%, where brands choose the order. Source: <a href={p.source} rel="noopener" target="_blank">{p.sourceType === 'brand' ? `${p.brand} official page` : 'retailer page'}</a>, checked {day(p.checked)}. Formulas change: check the list on your package, or paste it into the <a href="/tools/comedogenic-ingredient-checker/">pore-clogging ingredient checker</a>.</p>
+
+  <h2 id="routine">How to use it</h2>
+  <p class="pp-when">{when.map((w) => <span class={'is-' + w.toLowerCase()}><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{w === 'Morning' ? <><circle cx="12" cy="12" r="4"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6L7 7M17 17l1.4 1.4M5.6 18.4L7 17M17 7l1.4-1.4"/></> : <path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/>}</svg>{w}</span>)}</p>
+  <ol class="pp-steps">{use.map((u) => <li>{u}</li>)}</ol>
+  <p>Not sure where it goes? The <a href="/tools/skincare-routine-order/">skincare routine order tool</a> puts your products in the right order.</p>
 
   {pairs.length > 0 && <>
-    <h2>Using it with other actives</h2>
-    <table class="cmp-table is-prose"><thead><tr><th>With</th><th>Verdict</th><th>What we found</th></tr></thead>
-      <tbody>{pairs.map((x) => <tr><td>{activeName(x.with)}</td><td><span class={'rate rate-' + LEVEL[x.level][1]}>{LEVEL[x.level][0]}</span></td><td>{x.text}</td></tr>)}</tbody></table>
-    <p>More pairs in the <a href="/tools/can-i-mix-skincare-actives/">active ingredient mixing checker</a>.</p>
+    <h3>Can you mix it with other actives?</h3>
+    <div class="pp-pairs">{pairs.map((x) => <details><summary><span>{activeName(x.with)}</span><span class={'rate rate-' + LEVEL[x.level][1]}>{LEVEL[x.level][0]}</span></summary><p>{x.text}</p></details>)}</div>
+    <p class="pp-small">More pairs in the <a href="/tools/can-i-mix-skincare-actives/">active ingredient mixing checker</a>.</p>
   </>}
 
-  <h2>Full ingredient list</h2>
-  <p class="pd-inci">{p.rows.map((r, i) => <><span class={r.comedo && r.comedo >= 3 ? 'ing-flag' : r.fungal === 'feed' ? 'ing-fungal' : ''}>{r.raw}</span>{i < p.rows.length - 1 ? ', ' : ''}</>)}</p>
-  <p class="pd-legend"><span class="ing-flag">Pore-clogging rating 3 or more</span> <span class="ing-fungal">Fed Malassezia in lab cultures</span></p>
-  <p>Source: <a href={p.source} rel="noopener" target="_blank">{p.sourceType === 'brand' ? `${p.brand} official page` : 'retailer page'}</a>, checked {p.checked}. Formulas change: check the list on your package. To check another product, paste its list into the <a href="/tools/comedogenic-ingredient-checker/">pore-clogging ingredient checker</a>.</p>
-
   {alts.length > 0 && <>
-    <h2>Alternatives</h2>
-    <div class="pd-grid">{alts.map((x) => <a class="pd-mini" href={productUrl(x)}>
-      <span class="pd-mini-img">{x.photo ? <img src={x.photo} alt="" width="72" height="72" loading="lazy"> : <img src={x.logo} alt="" width="48" height="48" loading="lazy">}</span>
-      <span><b>{x.brand}</b> {x.name}<br><span class={'rate ' + TAG[x.pore === 'ok' ? 'ok' : x.pore]}>{x.pore === 'ok' ? 'No known pore cloggers' : x.pore === 'low' ? 'Low pore risk' : x.pore === 'mid' ? 'Moderate pore risk' : 'Higher pore risk'}</span></span></a>)}</div>
-    {catPage && <p>See all <a href={catUrl(catPage)}>{catPage.noun} for acne-prone skin</a>.</p>}
+    <h2 id="alternatives">Similar products to compare</h2>
+    <ProductCards items={[p, ...alts]} current={p.id} />
+    {catPage && <p><a href={catUrl(catPage)}>All {catPage.noun} for acne-prone skin</a></p>}
   </>}
 
   {sameBrand.length > 0 && <>
     <h2>More from {p.brand}</h2>
-    <ul>{sameBrand.slice(0, 8).map((x) => <li><a href={productUrl(x)}>{x.brand} {x.name}</a></li>)}</ul>
+    <ul class="poplinks">{sameBrand.slice(0, 8).map((x) => <li><a href={productUrl(x)}>{x.name}</a></li>)}</ul>
   </>}
 
-  <h2>Your skin is not an average</h2>
-  <p>An ingredient list tells you what is in a product, not how your skin will react. AcneTrack follows your skin with a regular face scan, so you can see whether a product actually helps your acne over the weeks.</p>
+  <h2 id="how-we-rate">How we rate</h2>
+  <p>We read the official ingredient list and apply the same rules to every product. No reviews, no paid placement. Each product starts at 3 out of 5:</p>
+  <ul>
+    <li>No ingredient with a pore-clogging rating of 3 or more: plus 1. Moderate risk: minus 1. Higher risk: minus 2.</li>
+    <li>An ingredient used to treat acne (benzoyl peroxide, salicylic acid, adapalene, tretinoin or azelaic acid): plus 1.</li>
+    <li>Fragrance or drying alcohol in a product you leave on the skin: minus 1.</li>
+  </ul>
+  <p>Fungal acne is shown apart because it is a different condition. The rating cannot see the dose of each ingredient or how your own skin reacts.</p>
 </Article>

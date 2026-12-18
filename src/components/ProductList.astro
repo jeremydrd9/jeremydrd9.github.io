@@ -1,14 +1,15 @@
 ---
-import { productUrl, type Product } from '../programmatic/products';
+import { FIT, fitOf, productUrl, treats, type Product } from '../programmatic/products';
 interface Props { items: Product[]; rank?: boolean }
 const { items, rank = false } = Astro.props;
-const PORE = { ok: ['No known pore cloggers', 'rate-ok'], low: ['Low pore risk', 'rate-low'], mid: ['Moderate pore risk', 'rate-mid'], high: ['Higher pore risk', 'rate-high'] } as const;
-const FUN = { safe: ['Fungal acne: no known triggers', 'rate-ok'], mixed: ['Fungal acne: uncertain', 'rate-mid'], feed: ['Not fungal acne safe', 'rate-high'] } as const;
+const PORE = { ok: ['No known pore cloggers', 'y'], low: ['Low pore risk', 'm'], mid: ['Moderate pore risk', 'n'], high: ['Higher pore risk', 'n'] } as const;
+const FUN = { safe: ['No known fungal trigger', 'y'], mixed: ['Fungal acne: uncertain', 'm'], feed: ['Not fungal acne safe', 'n'] } as const;
 ---
-<ol class={'pd-list' + (rank ? ' is-ranked' : '')}>
-  {items.map((x) => <li><a class="pd-row" href={productUrl(x)}>
-    <span class="pd-mini-img">{x.photo ? <img src={x.photo} alt="" width="72" height="72" loading="lazy"> : <img src={x.logo} alt="" width="48" height="48" loading="lazy">}</span>
-    <span class="pd-row-main"><b>{x.brand}</b> {x.name}
-      <span class="pd-pills"><span class={'rate ' + PORE[x.pore][1]}>{PORE[x.pore][0]}</span><span class={'rate ' + FUN[x.fungal][1]}>{FUN[x.fungal][0]}</span>{x.acneActives.length > 0 && <span class="rate rate-ok">Treats acne</span>}</span>
-    </span></a></li>)}
+<ol class={'pp-list' + (rank ? ' is-ranked' : '')}>
+  {items.map((x, i) => { const f = FIT[fitOf(x)]; return <li><a href={productUrl(x)}>
+    {rank && <span class="pp-rank">{i + 1}</span>}
+    <span class={'pp-c-img' + (x.photo ? '' : ' is-logo')}><img src={x.photo ?? x.logo} alt="" width={x.photo ? 96 : 52} height={x.photo ? 96 : 52} loading="lazy"></span>
+    <span class="pp-l-main"><span class="pp-c-b">{x.brand}</span><span class="pp-c-n">{x.name}</span>
+      <span class="pp-c-l"><span class={PORE[x.pore][1]}>{PORE[x.pore][0]}</span><span class={FUN[x.fungal][1]}>{FUN[x.fungal][0]}</span>{treats(x).length > 0 && <span class="y">Treats acne</span>}</span></span>
+    <span class={'pp-pill ' + f.cls}>{f.label}</span></a></li>; })}
 </ol>

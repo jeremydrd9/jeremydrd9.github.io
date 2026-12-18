@@ -1,7 +1,7 @@
 ---
 import Article from '../../../layouts/Article.astro';
 import ProductList from '../../../components/ProductList.astro';
-import { LIVE_CATS, PUBLISHED, SOURCES_COMEDO, catProducts, catUrl } from '../../../programmatic/products';
+import { LIVE_CATS, PUBLISHED, UPDATED, SOURCES_COMEDO, catProducts, catUrl } from '../../../programmatic/products';
 
 /* « Meilleurs X pour une peau acnéique » : classement transparent, calculé sur les ingrédients. */
 export async function getStaticPaths() {
@@ -16,11 +16,12 @@ const others = LIVE_CATS.filter((x) => x.slug !== c.slug);
 <Article lang="en" path={catUrl(c)} alternates={{ en: catUrl(c) }} kind="guide"
   title={c.title} description={`${items.length} popular ${c.noun} ranked for acne-prone skin by their ingredients: pore cloggers, fungal acne triggers and acne actives. No reviews, no paid placement.`}
   h1={c.h1} lead={`We ranked ${items.length} popular ${c.noun} by what is in them, not by marketing. At the top: ${top.join(', ')}.`}
-  published={date} updated={date} crumbs={[{ name: 'Products', url: '/products/' }]} sources={SOURCES_COMEDO}
+  published={date} updated={new Date(UPDATED)} crumbs={[{ name: 'Products', url: '/products/' }]} sources={SOURCES_COMEDO}
   related={others.map((x) => ({ title: x.h1, url: catUrl(x) }))}>
   <ProductList items={items} rank />
   <h2>How this ranking works</h2>
-  <p>Each product gets points from its official ingredient list. An ingredient with clinical evidence against acne (benzoyl peroxide, salicylic acid, adapalene, retinol, azelaic acid, AHA, niacinamide) adds the most. No pore-clogging ingredient rated 3 or more adds points, and an ingredient rated 4 or 5 high in the list of a leave-on product takes points away. No known fungal acne trigger adds a point.</p>
+  <p>Products are sorted by their five-level fit first. Each one starts at 3 out of 5. No ingredient with a pore-clogging rating of 3 or more adds a point, a moderate risk takes one away and a higher risk takes two. An ingredient used to treat acne (benzoyl peroxide, salicylic acid, adapalene, tretinoin or azelaic acid) adds a point. Fragrance or drying alcohol in a product you leave on the skin takes one away.</p>
+  <p>At the same level, products with more helpful ingredients, fewer pore cloggers and no known fungal acne trigger come first.</p>
   <p>The ranking says nothing about texture, price or how your own skin reacts. Two products close in the list are equally good choices. Formulas change, so check the list on your package.</p>
   <h2>What to look for</h2>
   <ul>

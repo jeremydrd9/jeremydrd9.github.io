@@ -1,7 +1,7 @@
 ---
 import Article from '../../../layouts/Article.astro';
 import ProductList from '../../../components/ProductList.astro';
-import { BRANDS, PUBLISHED, SOURCES_COMEDO, brandIndexed, brandUrl } from '../../../programmatic/products';
+import { fitOf, treats, BRANDS, PUBLISHED, SOURCES_COMEDO, brandIndexed, brandUrl } from '../../../programmatic/products';
 
 /* Une page par marque présente dans la base (anglais, lot test). */
 export async function getStaticPaths() {
@@ -10,7 +10,7 @@ export async function getStaticPaths() {
 const { b } = Astro.props as { b: (typeof BRANDS)[number] };
 const n = b.products.length;
 const clean = b.products.filter((p) => p.pore === 'ok' || p.pore === 'low').length;
-const treat = b.products.filter((p) => p.acneActives.length).length;
+const treat = b.products.filter((p) => treats(p).length).length;
 const fungalSafe = b.products.filter((p) => p.fungal === 'safe').length;
 const date = new Date(PUBLISHED);
 const lead = `We checked the ingredient lists of ${n} ${b.name} product${n > 1 ? 's' : ''} for acne-prone skin: ${clean} of ${n} with no or low pore-clogging risk, ${treat} with an ingredient that treats acne, and ${fungalSafe} with no known fungal acne trigger.`;
@@ -34,7 +34,7 @@ const others = BRANDS.filter((x) => x.key !== b.key).slice(0, 10);
     </div>
   </div>
   <h2>{b.name} products for acne-prone skin</h2>
-  <ProductList items={[...b.products].sort((x, y) => y.score - x.score)} />
+  <ProductList items={[...b.products].sort((x, y) => fitOf(y) - fitOf(x) || y.score - x.score)} />
   <h2>How we check</h2>
   <p>Each product is checked from its official ingredient list with the same rules as our free tools: pore-clogging ratings from published lab tests, ingredients that fed the fungal acne yeast in lab cultures, and ingredients with clinical evidence against acne. We do not use reviews or ratings, and no brand pays to appear.</p>
 </Article>
