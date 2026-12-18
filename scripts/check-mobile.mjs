@@ -28,14 +28,25 @@ const server = http.createServer((q, r) => {
 await new Promise((ok) => server.listen(0, '127.0.0.1', ok));
 const base = `http://127.0.0.1:${server.address().port}`;
 
-const profile = fs.mkdtempSync(path.join(os.tmpdir(), 'check-mobile-'));
-const proc = spawn(chrome, ['--headless=new', '--remote-debugging-port=0', `--user-data-dir=${profile}`, '--no-first-run', '--no-sandbox', '--lang=en-US', 'about:blank'], { stdio: ['ignore', 'ignore', 'pipe'] });
+// Chrome met parfois trop longtemps à démarrer sur le serveur : trois essais, chacun avec un profil neuf.
+let proc, profile, ws;
+function launch() {
+  profile = fs.mkdtempSync(path.join(os.tmpdir(), 'check-mobile-'));
+  proc = spawn(chrome, ['--headless=new', '--remote-debugging-port=0', `--user-data-dir=${profile}`, '--no-first-run', '--no-sandbox', '--disable-dev-shm-usage', '--disable-gpu', '--lang=en-US', 'about:blank'], { stdio: ['ignore', 'ignore', 'pipe'] });
+  return new Promise((ok) => {
+    let buf = '';
+    const t = setTimeout(() => ok(null), 20000);
+    proc.stderr.on('data', (d) => { buf += d; const m = buf.match(/ws:\/\/\S+/); if (m) { clearTimeout(t); ok(m[0]); } });
+    proc.on('error', () => { clearTimeout(t); ok(null); });
+    proc.on('exit', () => { clearTimeout(t); ok(null); });
+  });
+}
 const end = (code) => { proc.kill(); server.close(); setTimeout(() => { fs.rmSync(profile, { recursive: true, force: true, maxRetries: 3 }); process.exit(code); }, 300); };
-const ws = await new Promise((ok, ko) => {
-  let buf = '';
-  proc.stderr.on('data', (d) => { buf += d; const m = buf.match(/ws:\/\/\S+/); if (m) ok(m[0]); });
-  setTimeout(() => ko(new Error('Chrome ne démarre pas')), 20000);
-});
+for (let n = 1; n <= 3 && !ws; n++) {
+  ws = await launch();
+  if (!ws) { console.error(`Contrôle mobile : Chrome ne démarre pas (essai ${n} sur 3).`); proc.kill('SIGKILL'); }
+}
+if (!ws) process.exit(1);
 const sock = new WebSocket(ws);
 await new Promise((ok) => sock.addEventListener('open', ok));
 let id = 0; const wait = new Map(), loaded = new Map();
