@@ -25,13 +25,25 @@ function dropLabels(text: string): string {
 /** « Salicylic Acid (2%) », « 2% Salicylic Acid », « Benzoyl Peroxide – 10% » : le dosage ne fait pas partie du nom. */
 const dropDose = (s: string) => s.replace(/\(\s*\d+([.,§]\d+)?\s*%[^)]*\)/g, ' ').replace(/[-–—]?\s*\d+([.,§]\d+)?\s*%(\s*w\/w)?/g, ' ');
 
+/** Certaines marques séparent par des tirets (« AQUA - GLYCERIN - ... », Bioderma) ou des points (« WATER. GLYCERIN. ... », Avène).
+    On ne s'en sert que si les séparateurs habituels ne découpent presque rien, pour ne pas casser les listes normales. */
+function parts(text: string): string[] {
+  const usual = text.split(/[,;\n•·|]+/);
+  if (usual.filter((x) => x.trim()).length > 2) return usual;
+  for (const sep of [/\s+[-–—]\s+/, /\.\s+/]) {
+    const alt = usual.flatMap((x) => x.split(sep));
+    if (alt.length >= usual.length + 3) return alt;
+  }
+  return usual;
+}
+
 /** Découpe la liste en ingrédients, sans doublon, dans l'ordre. */
 export function splitInci(input: string): { raw: string; pos: number }[] {
   const text = dropLabels(input).replace(/^\s*(ingredients?|ingr[ée]dients?|inhaltsstoffe|inci|composition|zusammensetzung)\s*:/i, '')
     .replace(/(\d),(?=\d)/g, '$1§'); // « 1,2-Hexanediol » reste entier
   const seen = new Set<string>();
   const rows: { raw: string; pos: number }[] = [];
-  for (const part of text.split(/[,;\n•·|]+/)) {
+  for (const part of parts(text)) {
     const raw = dropDose(part).replace(/§/g, ',').replace(/\s+/g, ' ').trim().replace(/[\s*.]+$/g, '');
     const key = norm(raw);
     if (!key || key.length > 80 || seen.has(key)) continue;

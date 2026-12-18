@@ -25,9 +25,12 @@ export type Raw = { id: string; brand: string; brandKey: string; name: string; c
 
 const RINSE: Cat[] = ['cleanser'];
 const ACNE_ACTIVES: Id[] = ['bpo', 'salicylic', 'adapalene', 'tretinoin', 'retinol', 'azelaic', 'aha', 'niacinamide'];
-const FRAGRANCE = /^(parfum|fragrance|aroma|perfume|linalool|limonene|citral|geraniol|citronellol|eugenol|coumarin|benzyl (alcohol|benzoate|salicylate|cinnamate)|hexyl cinnamal|cinnamal|farnesol|isoeugenol|amyl cinnamal|alpha isomethyl ionone)$/;
+const FRAGRANCE = /^((masking |natural )?fragrance|parfum|aroma|perfume|linalool|limonene|citral|geraniol|citronellol|eugenol|coumarin|benzyl (alcohol|benzoate|salicylate|cinnamate)|hexyl cinnamal|cinnamal|farnesol|isoeugenol|amyl cinnamal|alpha isomethyl ionone)$/;
 const ESSENTIAL = /\b(flower|leaf|peel|bark|wood|herb|root|bud|needle|twig|rhizome|zest|blossom|stem)\b.*\boil\b/;
 const ALCOHOL = /^(alcohol denat|alcohol|sd alcohol \w+|ethanol|denatured alcohol)$/;
+
+/** « PARFUM / FRAGRANCE » ou « FRAGRANCE (PARFUM) » : chaque nom compte. */
+const names = (raw: string) => [raw, ...raw.split(/[/()]+/)].map(norm).filter(Boolean);
 
 export type Level = 'ok' | 'low' | 'mid' | 'high';
 export type Product = Raw & {
@@ -42,10 +45,12 @@ function analyse(p: Raw): Product | null {
   if (!p.inci) return null;
   const co = comedoCheck(p.inci), fu = fungalCheck(p.inci);
   const rows = co.map((r, i) => {
-    const k = norm(r.raw);
+    const k = norm(r.raw), all = names(r.raw);
     return { raw: r.raw, pos: r.pos, comedo: r.ing ? r.ing.r : null, fungal: fu[i]?.rule?.level ?? null,
-      fragrance: FRAGRANCE.test(k) || ESSENTIAL.test(k), alcohol: ALCOHOL.test(k) };
+      fragrance: all.some((n) => FRAGRANCE.test(n)) || ESSENTIAL.test(k), alcohol: all.some((n) => ALCOHOL.test(n)) };
   });
+  // Liste illisible : on arrête le build plutôt que d'écrire « rien à signaler » sans donnée.
+  if (rows.length < 4) throw new Error(`Liste INCI illisible pour ${p.id} : ${rows.length} ingrédient(s) lu(s)`);
   const leaveOn = !RINSE.includes(p.category);
   const poreHits = rows.filter((r) => (r.comedo ?? 0) >= 3).map((r) => ({ raw: r.raw, pos: r.pos, r: r.comedo! }));
   const top = (n: number, min: number) => poreHits.some((h) => h.pos <= n && h.r >= min);
@@ -72,6 +77,9 @@ export const brandUrl = (key: string) => `/brands/${key}/`;
 export const BRANDS = [...new Map(PRODUCTS.map((p) => [p.brandKey, p.brand])).entries()]
   .map(([key, name]) => ({ key, name, products: PRODUCTS.filter((p) => p.brandKey === key) }))
   .sort((a, b) => b.products.length - a.products.length || a.name.localeCompare(b.name));
+
+/** Une marque avec un seul produit répète la page du produit : hors de Google et du sitemap tant qu'elle n'en a pas deux. */
+export const brandIndexed = (b: (typeof BRANDS)[number]) => b.products.length >= 2;
 
 /* Pages « meilleurs X pour une peau acnéique » : une par catégorie qui a au moins 4 produits. */
 export const CATS: { cat: Cat[]; slug: string; noun: string; title: string; h1: string }[] = [

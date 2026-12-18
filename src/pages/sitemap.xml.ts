@@ -36,7 +36,7 @@ export const GET: APIRoute = async () => {
   const one = (loc: string, priority: number) => urls.push({ loc, lastmod: prod.PUBLISHED, priority, alternates: { en: loc } });
   one('/products/', 0.7);
   for (const c of prod.LIVE_CATS) one(prod.catUrl(c), 0.7);
-  for (const b of prod.BRANDS) one(prod.brandUrl(b.key), 0.5);
+  for (const b of prod.BRANDS.filter(prod.brandIndexed)) one(prod.brandUrl(b.key), 0.5);
   for (const p of prod.PRODUCTS) one(prod.productUrl(p), 0.5);
   // Blog (articles Pushrank publiés ; les dépubliés sortent du sitemap). Pas d'hreflang : un article = une langue.
   const posts = await blogPosts();

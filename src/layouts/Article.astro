@@ -25,8 +25,10 @@ interface Props {
   disclaimer?: string;
   /** Outils : clé de l'outil et phrase courte du haut de page (le chapeau complet ouvre alors le texte). */
   tool?: ToolKey; sub?: string;
+  /** Page visible mais hors de Google (contenu trop mince). */
+  noindex?: boolean;
 }
-const { lang, path, alternates, title, description, h1, lead, published, updated, crumbs, author, sources = [], faq = [], related = [], kind = 'guide', disclaimer, summary = [], toc = [], minutes, tool, sub } = Astro.props;
+const { lang, path, alternates, title, description, h1, lead, published, updated, crumbs, author, sources = [], faq = [], related = [], kind = 'guide', disclaimer, summary = [], toc = [], minutes, tool, sub, noindex = false } = Astro.props;
 const guide = kind !== 'page';
 const url = SITE + path;
 const org = { '@type': 'Organization', '@id': SITE + '/#organization', name: 'AcneTrack', url: SITE + '/' };
@@ -45,7 +47,7 @@ const jsonLd: object[] = [
 if (faq.length) jsonLd.push({ '@context': 'https://schema.org', '@type': 'FAQPage',
   mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) });
 ---
-<Base lang={lang} title={title} description={description} path={path} alternates={alternates} ogType={kind === 'guide' ? 'article' : 'website'} jsonLd={jsonLd}>
+<Base lang={lang} title={title} description={description} path={path} alternates={alternates} ogType={kind === 'guide' ? 'article' : 'website'} jsonLd={jsonLd} noindex={noindex}>
   {!guide && <PageHead lang={lang} h1={h1} lead={lead} updated={updated} trail={trail} kind={kind} author={author} />}
   {kind === 'tool' && <ToolHero lang={lang} h1={h1} sub={sub ?? lead} tool={tool} trail={trail}><slot name="tool" /></ToolHero>}
   <div class={guide ? `with-rail${kind === 'tool' ? ' is-tool' : ''}` : 'no-rail'}>

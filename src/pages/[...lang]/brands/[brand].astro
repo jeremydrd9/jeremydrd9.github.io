@@ -1,7 +1,7 @@
 ---
 import Article from '../../../layouts/Article.astro';
 import ProductList from '../../../components/ProductList.astro';
-import { BRANDS, PUBLISHED, SOURCES_COMEDO, brandUrl } from '../../../programmatic/products';
+import { BRANDS, PUBLISHED, SOURCES_COMEDO, brandIndexed, brandUrl } from '../../../programmatic/products';
 
 /* Une page par marque présente dans la base (anglais, lot test). */
 export async function getStaticPaths() {
@@ -13,11 +13,11 @@ const clean = b.products.filter((p) => p.pore === 'ok' || p.pore === 'low').leng
 const treat = b.products.filter((p) => p.acneActives.length).length;
 const fungalSafe = b.products.filter((p) => p.fungal === 'safe').length;
 const date = new Date(PUBLISHED);
-const lead = `We checked the ingredient lists of ${n} ${b.name} product${n > 1 ? 's' : ''} for acne-prone skin: ${clean} of ${n} have no or low pore-clogging risk, ${treat} contain an ingredient that treats acne, and ${fungalSafe} have no known fungal acne trigger.`;
+const lead = `We checked the ingredient lists of ${n} ${b.name} product${n > 1 ? 's' : ''} for acne-prone skin: ${clean} of ${n} with no or low pore-clogging risk, ${treat} with an ingredient that treats acne, and ${fungalSafe} with no known fungal acne trigger.`;
 const others = BRANDS.filter((x) => x.key !== b.key).slice(0, 10);
 ---
-<Article lang="en" path={brandUrl(b.key)} alternates={{ en: brandUrl(b.key) }} kind="guide"
-  title={`Is ${b.name} Good for Acne? ${n} Products Checked`} description={`${b.name} for acne-prone skin: pore-clogging ingredients, fungal acne safety and acne actives in ${n} popular products, checked against published studies.`}
+<Article lang="en" path={brandUrl(b.key)} alternates={{ en: brandUrl(b.key) }} kind="guide" noindex={!brandIndexed(b)}
+  title={`Is ${b.name} Good for Acne? ${n} Product${n > 1 ? 's' : ''} Checked`} description={`${b.name} for acne-prone skin: pore-clogging ingredients, fungal acne safety and acne actives in ${n} popular product${n > 1 ? 's' : ''}, checked against published studies.`}
   h1={`Is ${b.name} good for acne-prone skin?`} lead={lead} published={date} updated={date}
   crumbs={[{ name: 'Products', url: '/products/' }]} sources={SOURCES_COMEDO}
   related={others.map((x) => ({ title: x.name, url: brandUrl(x.key) }))}>
