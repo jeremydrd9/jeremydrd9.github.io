@@ -39,10 +39,10 @@
 
   /* ── Suivi des liens vers les stores ──
      Chaque lien reçoit, au moment du clic, le type de page et l'emplacement du bouton : les pages gardent des liens propres.
-     App Store : ct=web_<type>_<emplacement>, visible dans App Store Connect (Analyses, Campagnes). Il faut l'identifiant
-     de fournisseur (pt) : tant que APPLE_PT est vide, le lien Apple reste inchangé. Même valeur dans public/get/index.html.
+     App Store : ct=web_<type>_<emplacement>, visible dans App Store Connect (Analyses, Campagnes). APPLE_PT est l'identifiant
+     de fournisseur (pt) du compte. Même valeur dans public/get/index.html.
      Google Play : paramètres utm dans « referrer ». La page exacte du clic est dans PostHog (store_click). */
-  var APPLE_PT = '';
+  var APPLE_PT = '127694036';
   var TYPES = ['tools', 'guides', 'products', 'brands', 'best', 'ingredients', 'mix', 'blog'];
   var PLACES = [['.rail', 'rail'], ['.appcard', 'card'], ['.dock', 'dock'], ['.app-note', 'note'], ['.nav', 'menu'], ['.hero', 'hero'], ['#download', 'download'], ['footer', 'footer']];
   function pageType() {

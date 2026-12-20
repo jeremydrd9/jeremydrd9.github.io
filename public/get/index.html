@@ -15,7 +15,7 @@
   /* Lien du QR code de la colonne app : envoie vers le bon store selon le téléphone.
      ?t=<type de page> dit quel QR code a été scanné ; même règle de suivi que public/site.js. */
   (function () {
-    var APPLE_PT = ''; // même valeur que dans public/site.js
+    var APPLE_PT = '127694036'; // même valeur que dans public/site.js
     var m = /[?&]t=([a-z]{1,12})(&|$)/.exec(location.search), type = m ? m[1] : 'unknown';
     var IOS = 'https://apps.apple.com/us/app/acnetrack-your-acne-journey/id6743371480' + (APPLE_PT ? '?pt=' + APPLE_PT + '&ct=web_' + type + '_qr&mt=8' : '');
     var PLAY = 'https://play.google.com/store/apps/details?id=com.acnetrack.app&referrer=' + encodeURIComponent('utm_source=acne-track.com&utm_medium=qr&utm_campaign=web_' + type);
