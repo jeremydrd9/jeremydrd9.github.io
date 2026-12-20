@@ -82,9 +82,35 @@
       ]
     },
     {
+      "key": "fungal-acne-safe-products",
+      "topic": "Fungal acne safe moisturizer, sunscreen and cleanser: how to read the label and which ingredients matter",
+      "queries": "fungal acne safe moisturizer; fungal acne safe sunscreen; fungal acne safe cleanser; fungal acne safe face wash; what ingredients to avoid fungal acne; crème acné fongique; fungal akne creme",
+      "cluster": "tool",
+      "status": "todo",
+      "semrush": {
+        "us": [
+          3600,
+          18,
+          "fungal acne safe moisturizer"
+        ],
+        "us2": [
+          880,
+          6,
+          "fungal acne safe sunscreen"
+        ],
+        "us3": [
+          480,
+          4,
+          "fungal acne safe cleanser"
+        ]
+      },
+      "langs_with_demand": "us 3600+880+480+480 ; suggestions nettes en fr et de (volumes à vérifier) ; uk 260",
+      "note": "Ajouté en tête le 20 déc 2026 (revue hebdo) : l'outil acné fongique est la 2e page du site (2 430 impressions, 28 clics, position 8,4) et « fungal acne checker » la 1re recherche hors marque (1 252 impressions, 15 clics). Volumes : seo/research/markets/all.csv. Le guide fungal-acne-vs-acne traite « comment reconnaître », celui-ci traite « quoi mettre sur la peau » : lier les deux, ne pas répéter. Pas de classement « meilleur produit », 3 produits nommés au plus. Écrire que l'efficacité de ces produits sur des gens n'a pas d'étude, sauf si une source lue dit autre chose."
+    },
+    {
       "key": "non-comedogenic-products",
       "topic": "Non-comedogenic sunscreen, makeup, moisturizer: what the label means and how to check",
-      "queries": "non comedogenic spf; non comedogenic makeup; non comedogenic moisturizers for acne; fond de teint non comédogène; nicht komedogene gesichtscreme",
+      "queries": "non comedogenic spf; non comedogenic makeup; non comedogenic moisturizers for acne; fond de teint non comédogène; nicht komedogene gesichtscreme; non comedogenic meaning; comedogenic meaning",
       "cluster": "tool",
       "status": "todo",
       "semrush": {
@@ -94,7 +120,7 @@
         ]
       },
       "langs_with_demand": "us 8100+4400+2900, fr 2200, de 1600, it 720, br 720",
-      "note": "Monté en tête le 17 déc 2026 (revue hebdo) : l'outil comédogène reçoit des impressions dans 6 langues (EN 412 à la position 29,7 ; ES 204 et 8 clics à la position 10 ; IT, PT, FI, DE) et « pore clogging ingredients checker » donne 2 clics. Guide relié à l'outil. Relié à l outil comédogène. Pas de classement « meilleur produit »."
+      "note": "Monté en tête le 17 déc 2026 (revue hebdo) : l'outil comédogène reçoit des impressions dans 6 langues (EN 412 à la position 29,7 ; ES 204 et 8 clics à la position 10 ; IT, PT, FI, DE) et « pore clogging ingredients checker » donne 2 clics. Guide relié à l'outil. Relié à l outil comédogène. Pas de classement « meilleur produit ». Le 20 déc 2026 : le sujet non-comedogenic-meaning y est fusionné (même requête), commencer par la définition."
     },
     {
       "key": "acne-scan-explained",
@@ -103,7 +129,31 @@
       "cluster": "app",
       "status": "todo",
       "source": "pushrank",
-      "note": "Monté le 13 déc 2026 (revue hebdo) : « acne app » 172 impressions (position 8,4) et « acne scanner » 26 impressions (position 16) sans page dédiée."
+      "note": "Monté le 13 déc 2026 (revue hebdo) : « acne app » 172 impressions (position 8,4) et « acne scanner » 26 impressions (position 16) sans page dédiée. Le 20 déc 2026 : « acne scan » 68 impressions (position 10,1) et « acne scanner » 68 (15,6), 1 clic chacune."
+    },
+    {
+      "key": "hormonal-acne",
+      "topic": "Hormonal acne: signs, causes and what helps",
+      "queries": "hormonal acne",
+      "cluster": "hormones",
+      "status": "todo",
+      "source": "pushrank",
+      "semrush": {
+        "us": [
+          27100,
+          77
+        ],
+        "fr": [
+          1600,
+          49
+        ],
+        "de": [
+          4400,
+          48
+        ]
+      },
+      "langs_with_demand": "pl 4400 (KD 15), br 2900 (22), fi 1300, ro 1000, cz 1000, nl 880, se 720 ; attendre en en/de/fr (KD 48 à 77)",
+      "note": "Monté le 17 déc 2026 (revue hebdo) : le guide menton, front, joues reçoit 358 impressions en DE (position 10,6) et « boutons sur le menton signification femme » 1 clic en FR. Écrire d'abord pl, pt (KD bas), en/de/fr ensuite. Placé 4e le 20 déc 2026 : le guide menton, front, joues en portugais reçoit 763 impressions et 6 clics (position 8,7)."
     },
     {
       "key": "creatine-acne",
@@ -141,30 +191,6 @@
         ]
       },
       "langs_with_demand": "kr 9900, uk 6600 (KD 22), pl 5400, us 2900, it 2400, es 1600, de 1300, fr 480"
-    },
-    {
-      "key": "hormonal-acne",
-      "topic": "Hormonal acne: signs, causes and what helps",
-      "queries": "hormonal acne",
-      "cluster": "hormones",
-      "status": "todo",
-      "source": "pushrank",
-      "semrush": {
-        "us": [
-          27100,
-          77
-        ],
-        "fr": [
-          1600,
-          49
-        ],
-        "de": [
-          4400,
-          48
-        ]
-      },
-      "langs_with_demand": "pl 4400 (KD 15), br 2900 (22), fi 1300, ro 1000, cz 1000, nl 880, se 720 ; attendre en en/de/fr (KD 48 à 77)",
-      "note": "Monté le 17 déc 2026 (revue hebdo) : le guide menton, front, joues reçoit 358 impressions en DE (position 10,6) et « boutons sur le menton signification femme » 1 clic en FR. Écrire d'abord pl, pt (KD bas), en/de/fr ensuite."
     },
     {
       "key": "tretinoin-timeline",
@@ -250,6 +276,14 @@
         ]
       },
       "langs_with_demand": "anglais seulement"
+    },
+    {
+      "key": "beef-tallow-acne",
+      "topic": "Does beef tallow cause acne",
+      "queries": "does beef tallow cause acne; is tallow good for acne; does tallow cause breakouts; is tallow comedogenic",
+      "cluster": "products",
+      "status": "todo",
+      "note": "Ajouté le 20 déc 2026 (revue hebdo) : 10 suggestions Google US sur « does tallow cause acne » et 10 sur « is tallow good for acne ». Volume Semrush non vérifié (plus d'unités API)."
     },
     {
       "key": "azelaic-acid-timeline",
@@ -434,13 +468,6 @@
           51
         ]
       }
-    },
-    {
-      "key": "non-comedogenic-meaning",
-      "topic": "What non-comedogenic really means",
-      "queries": "non comedogenic meaning",
-      "cluster": "products",
-      "status": "todo"
     },
     {
       "key": "sweat-working-out-acne",
