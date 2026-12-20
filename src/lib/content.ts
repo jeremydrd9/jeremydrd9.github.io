@@ -40,7 +40,10 @@ export const blogUrl = (p: { data: { lang: Lang; slug: string } }) => localPath(
 export async function footerLinks(lang: Lang) {
   const [guides, tools] = [await published('guides'), await published('tools')];
   const blog = await blogPosts();
+  const pages = await published('pages');
+  const page = (key: string) => { const e = pages.find((x) => x.data.key === key && entryLang(x) === lang); return e ? entryUrl('pages', e) : null; };
   return {
+    editorial: page('editorial-policy'), method: page('methodology'),
     blog: blog.some((p) => p.data.lang === lang) ? localPath(lang, '/blog/') : null,
     guides: guides.some((g) => entryLang(g) === lang) ? localPath(lang, '/guides/') : null,
     tools: tools.some((x) => entryLang(x) === lang) ? localPath(lang, '/tools/') : null,

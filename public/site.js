@@ -37,6 +37,37 @@
     q.appendChild(go);
   });
 
+  /* ── Suivi des liens vers les stores ──
+     Chaque lien reçoit, au moment du clic, le type de page et l'emplacement du bouton : les pages gardent des liens propres.
+     App Store : ct=web_<type>_<emplacement>, visible dans App Store Connect (Analyses, Campagnes). Il faut l'identifiant
+     de fournisseur (pt) : tant que APPLE_PT est vide, le lien Apple reste inchangé. Même valeur dans public/get/index.html.
+     Google Play : paramètres utm dans « referrer ». La page exacte du clic est dans PostHog (store_click). */
+  var APPLE_PT = '';
+  var TYPES = ['tools', 'guides', 'products', 'brands', 'best', 'ingredients', 'mix', 'blog'];
+  var PLACES = [['.rail', 'rail'], ['.appcard', 'card'], ['.dock', 'dock'], ['.app-note', 'note'], ['.nav', 'menu'], ['.hero', 'hero'], ['#download', 'download'], ['footer', 'footer']];
+  function pageType() {
+    var p = location.pathname.replace(/^\/[a-z]{2}(?=\/)/, '');
+    if (p === '/' || p === '/index.html') return 'home';
+    var first = p.split('/')[1];
+    return TYPES.indexOf(first) >= 0 ? first : 'info';
+  }
+  function tagStore(e) {
+    var a = e.target && e.target.closest ? e.target.closest('a[href*="apps.apple.com"], a[href*="play.google.com"]') : null;
+    if (!a) return;
+    var place = 'page', type = pageType();
+    for (var i = 0; i < PLACES.length; i++) if (a.closest(PLACES[i][0])) { place = PLACES[i][1]; break; }
+    a.dataset.place = place; a.dataset.type = type; // lus par analytics.js
+    var u = new URL(a.href);
+    if (u.hostname === 'play.google.com') {
+      u.searchParams.set('referrer', 'utm_source=acne-track.com&utm_medium=' + place + '&utm_campaign=web_' + type);
+    } else if (APPLE_PT) {
+      u.searchParams.set('pt', APPLE_PT); u.searchParams.set('ct', 'web_' + type + '_' + place); u.searchParams.set('mt', '8');
+    }
+    a.href = u.href;
+  }
+  // window en capture : passe avant l'écouteur de analytics.js, posé sur document.
+  ['click', 'auxclick', 'contextmenu'].forEach(function (n) { addEventListener(n, tagStore, true); });
+
   $$('.cta').forEach(function (a) {
     if (FUNNEL_URL) a.href = FUNNEL_URL;
     else if (storeHref) { a.href = storeHref; a.target = '_blank'; a.rel = 'noopener'; }

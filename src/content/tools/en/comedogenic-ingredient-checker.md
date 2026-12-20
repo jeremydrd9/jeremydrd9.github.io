@@ -1,13 +1,13 @@
 ---
-title: "Pore Clogger Checker: Pore-Clogging Ingredients (Free)"
-h1: "Pore clogger checker: find pore-clogging ingredients"
+title: "Pore Clogging Checker: Find Pore Clogger Ingredients (Free)"
+h1: "Pore clogging checker for skincare ingredients"
 description: "Paste any skincare or makeup ingredient list and see which ingredients are rated comedogenic, on the 0 to 5 scale from published lab tests. Free."
 lead: "Paste an ingredient list. See in one second which ingredients are known to clog pores, and how seriously to take it."
 card: "Paste an ingredient list and see which ingredients are rated pore-clogging, from 0 to 5."
 key: comedogenic-checker
 tool: comedogenic
 published: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-20
 sources:
   - title: "Comedogenicity and irritancy of commonly used ingredients in skin care products (1989)"
     publisher: "Fulton JE Jr., Journal of the Society of Cosmetic Chemists"

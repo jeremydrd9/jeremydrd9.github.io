@@ -78,3 +78,7 @@ const WHO: Record<string, [zJob: string, zFocus: string, mJob: string, mFocus: s
 for (const [l, [zJob, zFocus, mJob, mFocus]] of Object.entries(WHO)) Object.assign(EXTRA[l], {
   'ppl.job.zain-maqbool': zJob, 'ppl.focus.zain-maqbool': zFocus, 'ppl.job.malaika-afzal': mJob, 'ppl.focus.malaika-afzal': mFocus,
 });
+
+/* Pages de confiance : libellés du pied de page. Le lien ne s'affiche que dans les langues où la page existe. */
+Object.assign(EXTRA.en, { 'foot.editorial': 'Editorial policy', 'foot.method': 'How we rate' });
+Object.assign(EXTRA.fr, { 'foot.editorial': 'Politique éditoriale', 'foot.method': 'Notre méthode de notation' });

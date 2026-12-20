@@ -43,14 +43,14 @@ function setMeta(root: HTMLElement, selector: string, value: string) {
   if (el) el.setAttribute('content', value);
 }
 
-export type FooterExtras = { guides: string | null; tools: string | null; toolLinks?: ToolLink[]; labels: { guides: string; tools: string } };
+export type FooterExtras = { guides: string | null; tools: string | null; toolLinks?: ToolLink[]; editorial?: string | null; method?: string | null; labels: { guides: string; tools: string; editorial: string; method: string } };
 
 export function renderLegacy(name: string, lang: Lang, extras?: FooterExtras): string {
   const page = LEGACY_PAGES[name];
   const root = parse(fs.readFileSync(path.resolve('legacy', `${name}.html`), 'utf8'), { comment: true });
   const dict = lang === 'en' ? {} : legacyDicts()[lang] || {};
   const head = root.querySelector('head')!;
-  head.insertAdjacentHTML('beforeend', '<script src="/analytics.js?v=2" defer></script>\n');
+  head.insertAdjacentHTML('beforeend', '<script src="/analytics.js?v=3" defer></script>\n');
   const body = root.querySelector('body')!;
   const pg = body.getAttribute('data-page') ? body.getAttribute('data-page') + '.' : '';
 
@@ -108,6 +108,8 @@ export function renderLegacy(name: string, lang: Lang, extras?: FooterExtras): s
   if (extras) {
     addLink('foot.product', 'nav.faq', extras.guides, extras.labels.guides);
     addLink('foot.product', 'foot.techpage', extras.tools, extras.labels.tools);
+    addLink('foot.company', 'foot.careers', extras.editorial ?? null, extras.labels.editorial);
+    addLink('foot.company', 'foot.careers', extras.method ?? null, extras.labels.method);
   }
 
   // Sélecteur de langue : une entrée par langue du site, chaque bouton connaît l'URL de la page dans sa langue

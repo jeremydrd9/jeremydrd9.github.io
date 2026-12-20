@@ -41,7 +41,7 @@
       var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
       if (!a) return;
       var store = /apps\.apple\.com/.test(a.href) ? 'ios' : /play\.google\.com/.test(a.href) ? 'android' : null;
-      if (store) ph.capture('store_click', { store: store, path: location.pathname });
+      if (store) ph.capture('store_click', { store: store, path: location.pathname, page_type: a.dataset.type, place: a.dataset.place });
     }, true);
   };
   document.head.appendChild(s);

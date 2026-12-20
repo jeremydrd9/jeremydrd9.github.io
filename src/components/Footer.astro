@@ -27,6 +27,8 @@ const extra = await footerLinks(lang);
       </ul></div>
       <div><h5>{t(lang, 'foot.company')}</h5><ul>
         <li><a href={legacyUrl('about', lang)}>{t(lang, 'foot.aboutpage')}</a></li>
+        {extra.editorial && <li><a href={extra.editorial}>{t(lang, 'foot.editorial')}</a></li>}
+        {extra.method && <li><a href={extra.method}>{t(lang, 'foot.method')}</a></li>}
         <li><a href={legacyUrl('careers', lang)}>{t(lang, 'foot.careers')}</a></li>
         <li><a href="mailto:contact@acne-track.com">{t(lang, 'foot.contact')}</a></li>
       </ul></div>
