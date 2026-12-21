@@ -2,15 +2,39 @@
   "version": "0.0.1",
   "configurations": [
     {
+      "name": "Header et outils (aperçu)",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "--prefix",
+        "/Users/test/acne-track-header-outils",
+        "run",
+        "dev",
+        "--",
+        "--port",
+        "4330"
+      ],
+      "port": 4330
+    },
+    {
       "name": "Static Server (Python)",
       "runtimeExecutable": "python3",
-      "runtimeArgs": ["-m", "http.server", "8080"],
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "8080"
+      ],
       "port": 8080
     },
     {
       "name": "Static Server (npx serve)",
       "runtimeExecutable": "npx",
-      "runtimeArgs": ["serve", ".", "-p", "3000", "--no-clipboard"],
+      "runtimeArgs": [
+        "serve",
+        ".",
+        "-p",
+        "3000",
+        "--no-clipboard"
+      ],
       "port": 3000
     }
   ]
