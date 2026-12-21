@@ -86,7 +86,7 @@
       "topic": "Fungal acne safe moisturizer, sunscreen and cleanser: how to read the label and which ingredients matter",
       "queries": "fungal acne safe moisturizer; fungal acne safe sunscreen; fungal acne safe cleanser; fungal acne safe face wash; what ingredients to avoid fungal acne; crème acné fongique; fungal akne creme",
       "cluster": "tool",
-      "status": "todo",
+      "status": "done",
       "semrush": {
         "us": [
           3600,
@@ -105,7 +105,13 @@
         ]
       },
       "langs_with_demand": "us 3600+880+480+480 ; suggestions nettes en fr et de (volumes à vérifier) ; uk 260",
-      "note": "Ajouté en tête le 20 déc 2026 (revue hebdo) : l'outil acné fongique est la 2e page du site (2 430 impressions, 28 clics, position 8,4) et « fungal acne checker » la 1re recherche hors marque (1 252 impressions, 15 clics). Volumes : seo/research/markets/all.csv. Le guide fungal-acne-vs-acne traite « comment reconnaître », celui-ci traite « quoi mettre sur la peau » : lier les deux, ne pas répéter. Pas de classement « meilleur produit », 3 produits nommés au plus. Écrire que l'efficacité de ces produits sur des gens n'a pas d'étude, sauf si une source lue dit autre chose."
+      "note": "Ajouté en tête le 20 déc 2026 (revue hebdo) : l'outil acné fongique est la 2e page du site (2 430 impressions, 28 clics, position 8,4) et « fungal acne checker » la 1re recherche hors marque (1 252 impressions, 15 clics). Volumes : seo/research/markets/all.csv. Le guide fungal-acne-vs-acne traite « comment reconnaître », celui-ci traite « quoi mettre sur la peau » : lier les deux, ne pas répéter. Pas de classement « meilleur produit », 3 produits nommés au plus. Écrire que l'efficacité de ces produits sur des gens n'a pas d'étude, sauf si une source lue dit autre chose.",
+      "done": "2026-12-21",
+      "urls": [
+        "/guides/fungal-acne-safe-products/",
+        "/fr/guides/creme-acne-fongique/",
+        "/de/guides/fungal-akne-creme/"
+      ]
     },
     {
       "key": "non-comedogenic-products",
