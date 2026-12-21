@@ -39,6 +39,32 @@ export const GUIDE_IMAGES: Record<string, GuideImage> = {
     fr: 'Femme avec des patchs anti-boutons sur la joue qui regarde un tube de crème avec méfiance',
     de: 'Frau mit Pickel-Patches auf der Wange, die skeptisch auf eine Cremetube schaut',
   } },
+  'salicylic-acid-vs-benzoyl-peroxide': { file: 'salicylic-acid-vs-benzoyl-peroxide', ai: true, alt: {
+    en: 'Woman holding a tube of cream in each hand, unsure which one to choose',
+    fr: 'Femme qui tient un tube de crème dans chaque main et hésite entre les deux',
+    de: 'Frau hält in jeder Hand eine Cremetube und kann sich nicht entscheiden',
+    es: 'Mujer con un tubo de crema en cada mano que duda entre los dos',
+    it: 'Donna con un tubetto di crema in ogni mano, indecisa tra i due',
+    pt: 'Mulher com um tubo de creme em cada mão, em dúvida entre os dois',
+    nl: 'Vrouw met in elke hand een tube crème die twijfelt tussen de twee',
+    pl: 'Kobieta trzyma w każdej dłoni tubkę kremu i nie może się zdecydować',
+    sv: 'Kvinna med en krämtub i varje hand som tvekar mellan de två',
+    da: 'Kvinde med en tube creme i hver hånd, der er i tvivl om, hvilken hun skal vælge',
+    nb: 'Kvinne med en kremtube i hver hånd som er usikker på hvilken hun skal velge',
+    ro: 'Femeie care ține câte un tub de cremă în fiecare mână și ezită între ele',
+    el: 'Γυναίκα που κρατά ένα σωληνάριο κρέμας σε κάθε χέρι και διστάζει ανάμεσα στα δύο',
+    he: 'אישה מחזיקה שפופרת קרם בכל יד ומתלבטת בין השתיים',
+    ko: '양손에 크림 튜브를 하나씩 들고 무엇을 고를지 고민하는 여성',
+  } },
+  'acne-scan-explained': { file: 'acne-scan-explained', ai: true, alt: {
+    en: 'Man with pimple patches on his cheek scanning his face with his phone',
+    fr: 'Homme avec des patchs anti-boutons sur la joue qui scanne son visage avec son téléphone',
+    de: 'Mann mit Pickel-Patches auf der Wange, der sein Gesicht mit dem Handy scannt',
+    it: 'Uomo con cerotti per brufoli sulla guancia che scansiona il viso con il telefono',
+    nl: 'Man met puistjespleisters op zijn wang die zijn gezicht scant met zijn telefoon',
+    da: 'Mand med bumseplastre på kinden, der scanner sit ansigt med telefonen',
+    cs: 'Muž s náplastmi na pupínky na tváři si skenuje obličej telefonem',
+  } },
 };
 
 /* Mention sous une image générée, dans les 17 langues. Masquée à la demande de Jérémy (18 déc 2026) : repasser à true pour la remettre partout. */
