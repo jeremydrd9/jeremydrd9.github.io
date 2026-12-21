@@ -2,7 +2,7 @@ import { getCollection, type CollectionEntry } from 'astro:content';
 import { LANGS, localPath, type Lang } from '../consts';
 import { TOOL_ORDER } from '../i18n/toolnav';
 
-type Name = 'guides' | 'tools' | 'pages';
+type Name = 'guides' | 'tools' | 'pages' | 'is-it-acne';
 export const entryLang = (e: { id: string }) => e.id.split('/')[0] as Lang;
 export const entrySlug = (e: { id: string }) => e.id.split('/').slice(1).join('/');
 

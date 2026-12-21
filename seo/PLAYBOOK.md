@@ -79,6 +79,13 @@ Les 17 langues du site sont ouvertes au contenu. Les 4 outils existent dans les 
 
 86 pages produit, 35 marques, 6 classements, en anglais, générés par `src/programmatic/products.ts` à partir de `src/tools/products/data-{a,b,c}.json`. Modèle : Lovi (voir `seo/research/lovi-trafic-2026-12-11.md`). **N'ajoute ni produit ni langue à l'annuaire** sans feu vert de Jérémy : on mesure d'abord ce lot dans la Search Console (impressions des URL /products/, /brands/, /best/). Jamais d'avis, de note étoilée ou de citation inventés.
 
+## Rubrique « acné ou autre chose ? » (21 déc 2026, plan Pushrank type 11)
+
+- `/is-it-acne/<slug>/`, anglais seulement : `src/content/is-it-acne/en/`. Même forme qu'un guide, plus `card` (une phrase de signes). La page d'accueil de la rubrique a un tableau écrit à la main dans `src/pages/[...lang]/is-it-acne/index.astro` : y ajouter une ligne par nouvelle page.
+- Toujours : renvoi vers un médecin, « pas un diagnostic », et l'app ne reconnaît pas ces maladies (l'écrire).
+- Pas de dermatite périorale, orgelet, rosacée ni fiche traitement tant qu'aucun relecteur médical n'est confirmé.
+- Pas de traduction avant des impressions dans la Search Console.
+
 ## Listes filtrées et plan de site (21 déc 2026, feu vert de Jérémy)
 
 - `/non-comedogenic/<catégorie>/` et `/fungal-acne-safe/<catégorie>/` : 5 listes en anglais, code dans `src/programmatic/lists.ts` (règle, textes) et `src/components/FilteredList.astro` (page). Une liste existe à partir de 6 produits retenus. Pas de nouvelle liste ni de nouvelle langue avant que la Search Console montre des impressions sur celles-ci. Aucun lien d'affiliation.

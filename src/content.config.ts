@@ -30,6 +30,19 @@ const guides = defineCollection({
   }),
 });
 
+/* « Acné ou autre chose ? » (plan Pushrank, type 11) : /is-it-acne/<slug>/. Même forme qu'un guide, plus la phrase du tableau de la page d'accueil de la rubrique. */
+const isItAcne = defineCollection({
+  loader: glob({ pattern: '*/*.md', base: './src/content/is-it-acne' }),
+  schema: z.object({
+    ...base,
+    lead: z.string(), card: z.string().max(140),
+    summary: z.array(z.string().max(220)).min(3).max(6),
+    sources: z.array(z.object({ title: z.string(), publisher: z.string(), url: z.string().url() })).min(2),
+    faq: z.array(z.object({ q: z.string(), a: z.string() })).min(3),
+    related: z.array(z.string()).default([]),
+  }),
+});
+
 /* Outils : le texte est ici, le composant interactif est choisi par `tool` (src/tools/<tool>/). */
 const tools = defineCollection({
   loader: glob({ pattern: '*/*.md', base: './src/content/tools' }),
@@ -64,4 +77,4 @@ const blog = defineCollection({
   }),
 });
 
-export const collections = { guides, tools, pages, blog };
+export const collections = { guides, tools, pages, blog, 'is-it-acne': isItAcne };

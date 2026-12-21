@@ -46,7 +46,7 @@
      et bouton pour l'accueil (web_fr_home_hero), par type de page et bouton ailleurs (web_guides_note).
      APPLE_PT est l'identifiant de fournisseur du compte. Même valeur dans public/get/index.html. */
   var APPLE_PT = '127694036';
-  var TYPES = ['tools', 'guides', 'products', 'brands', 'best', 'ingredients', 'mix', 'blog'];
+  var TYPES = ['tools', 'guides', 'products', 'brands', 'best', 'ingredients', 'mix', 'blog', 'is-it-acne', 'non-comedogenic', 'fungal-acne-safe'];
   var PLACES = [['.rail', 'rail'], ['.appcard', 'card'], ['.dock', 'dock'], ['.app-note', 'note'], ['.nav', 'menu'], ['.hero', 'hero'], ['#download', 'download'], ['footer', 'footer']];
   var pageLang = (/^\/([a-z]{2})(?=\/)/.exec(location.pathname) || [])[1] || 'en';
   var pagePath = location.pathname.replace(/^\/[a-z]{2}(?=\/)/, '').replace(/(index)?\.html$/, '').replace(/^\/|\/$/g, '');

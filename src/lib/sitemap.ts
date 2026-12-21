@@ -18,10 +18,10 @@ export async function sitemapUrls(): Promise<Typed[]> {
     const alternates = Object.fromEntries(page.langs.map((l) => [l, legacyUrl(name, l)]));
     for (const l of page.langs) add('pages', l, { loc: legacyUrl(name, l), lastmod: page.lastmod, priority: page.priority, alternates });
   }
-  for (const name of ['guides', 'tools', 'pages'] as const) {
+  for (const name of ['guides', 'is-it-acne', 'tools', 'pages'] as const) {
     const all = await published(name);
     for (const e of all.filter((x) => !x.data.draft)) {
-      add(name, entryLang(e), { loc: entryUrl(name, e), lastmod: e.data.updated.toISOString().slice(0, 10), priority: name === 'guides' ? 0.7 : name === 'tools' ? 0.9 : 0.4, alternates: alternatesOf(name, all, e.data.key) });
+      add(name, entryLang(e), { loc: entryUrl(name, e), lastmod: e.data.updated.toISOString().slice(0, 10), priority: name === 'guides' || name === 'is-it-acne' ? 0.7 : name === 'tools' ? 0.9 : 0.4, alternates: alternatesOf(name, all, e.data.key) });
     }
     if (name !== 'pages' && all.some((x) => !x.data.draft)) {
       const live = all.filter((x) => !x.data.draft);
