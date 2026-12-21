@@ -14,7 +14,9 @@ import { splitInci, variants } from '../inci';
 export type Level = 'feed' | 'mixed' | 'safe' | 'untested';
 export type Rule = { id: string; level: Level; test: RegExp };
 
-const LONG = 'laurate|myristate|palmitate|palmitoleate|stearate|isostearate|hydroxystearate|oleate|linoleate|linolenate|arachidate|behenate|erucate|ricinoleate|cocoate|tallowate|olivate|shea butterate';
+/* Préfixe : « distearate », « diisostearate », « tetrastearate », « sesquioleate » sont les mêmes esters, en plusieurs exemplaires.
+   Les polyhydroxystéarates restent dehors : les esters d'acides gras hydroxylés n'ont pas nourri la levure (Dobler 2019). */
+const LONG = '(?:mono|di|tri|tetra|penta|hexa|hepta|octa|deca|sesqui)?(?:laurate|myristate|palmitate|palmitoleate|stearate|isostearate|oleate|linoleate|linolenate|arachidate|behenate|erucate|ricinoleate|cocoate|tallowate|olivate)|hydroxystearate|shea butterate';
 const ESSENTIAL = /\b(flower|leaf|peel|bark|wood|herb|root|bud|needle|twig|rhizome|zest|essential|blossom|stem|branch|cone)\b/;
 
 /* L'ordre compte : la première règle qui correspond gagne. */

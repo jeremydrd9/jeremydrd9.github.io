@@ -1,0 +1,43 @@
+---
+import Article from '../layouts/Article.astro';
+import ProductList from './ProductList.astro';
+import { LISTS, LISTS_PUBLISHED, LISTS_UPDATED, listSources, listUrl, type List } from '../programmatic/lists';
+import { productUrl } from '../programmatic/products';
+/* Page d'une liste filtrée : ce qui passe, ce qui passe de justesse, ce qui ne passe pas et pourquoi. */
+interface Props { l: List }
+const { l } = Astro.props;
+const pore = l.kind === 'pore', kept = l.clean.length + l.nearly.length;
+const lead = pore
+  ? `${kept} of the ${l.total} popular ${l.noun} we checked have no pore-clogging ingredient rated 3 or more among their first ten ingredients. ${l.clean.length} of them have none anywhere in the list.`
+  : `${l.clean.length} of the ${l.total} popular ${l.noun} we checked contain nothing known to feed Malassezia, the yeast behind fungal acne, in lab tests. ${l.nearly.length} more ${l.nearly.length === 1 ? 'is' : 'are'} uncertain and ${l.out.length} contain a fat that feeds it.`;
+const description = pore
+  ? `${kept} of ${l.total} popular ${l.noun} pass our pore-clogging check. See the full list, the ones that do not pass, and the exact ingredient behind each result.`
+  : `${l.clean.length} of ${l.total} popular ${l.noun} have no known fungal acne trigger. See the full list, the uncertain ones, and the exact ingredient behind each result.`;
+---
+<Article lang="en" path={listUrl(l)} alternates={{ en: listUrl(l) }} kind="guide" title={l.title} description={description} h1={l.h1} lead={lead}
+  published={new Date(LISTS_PUBLISHED)} updated={new Date(LISTS_UPDATED)} crumbs={[{ name: 'Products', url: '/products/' }]} sources={listSources(l)} faq={l.faq}
+  items={[...l.clean, ...(pore ? l.nearly : [])].map((p) => ({ name: `${p.brand} ${p.name}`, url: productUrl(p) }))}
+  related={LISTS.filter((x) => x !== l).map((x) => ({ title: x.h1, url: listUrl(x) }))}>
+  {l.intro.map((x) => <p>{x}</p>)}
+  <h2>{pore ? `${l.clean.length} ${l.noun} with no ingredient rated 3 or more` : `${l.clean.length} ${l.noun} with no known fungal acne trigger`}</h2>
+  <ProductList items={l.clean} />
+  {l.nearly.length > 0 && <>
+    <h2>{pore ? `${l.nearly.length} more with one only low in the list` : `${l.nearly.length} more with uncertain ingredients`}</h2>
+    <p>{pore ? 'These have an ingredient rated 3 or more, but after the tenth position, where the dose is usually small. Often it is tocopherol, a form of vitamin E.' : 'These contain ingredients that fed only some species of the yeast, or only weakly, such as polysorbates or cetearyl alcohol. They are a minor concern at most.'}</p>
+    <ProductList items={l.nearly} />
+  </>}
+  {l.out.length > 0 && <>
+    <h2>Which {l.noun} did not make the list, and why</h2>
+    <p>{pore ? 'A flag here is a reason to look closer, not a reason to throw away a product that suits you.' : 'Each of these contains at least one fat that made the yeast grow in lab cultures. That does not prove it will on your skin.'}</p>
+    <table class="cmp-table is-prose"><thead><tr><th>Product</th><th>{pore ? 'Ingredient, rating and position' : 'Ingredients that feed the yeast'}</th></tr></thead>
+      <tbody>{l.out.map((o) => <tr><td><a href={productUrl(o.p)}>{o.p.brand} {o.p.name}</a></td><td>{o.why.map((w) => w.raw + (w.note ? ` (${w.note})` : '')).join(', ')}</td></tr>)}</tbody></table>
+  </>}
+  <h2>How to choose from this list</h2>
+  <ul>{l.tips.map((x) => <li>{x}</li>)}</ul>
+  {l.guide && <p>{l.guide.text} <a href={l.guide.url}>{l.guide.label}</a>.</p>}
+  <h2>How we checked</h2>
+  {pore
+    ? <p>We read each ingredient list from the brand or a retailer and matched it with published pore-clogging ratings, from 0 to 5. A product stays out if an ingredient rated 3 or more sits in its first ten. Those ratings come mostly from rabbit ear tests, which overestimate the risk on human skin. Inside each group, products are sorted by our <a href="/methodology/">overall rating for acne-prone skin</a>.</p>
+    : <p>We read each ingredient list from the brand or a retailer and matched it with published lab cultures of Malassezia. A product stays out if it contains a plant oil, a long-chain fatty acid or an ester of one. Inside each group, products are sorted by our <a href="/methodology/">overall rating for acne-prone skin</a>, which is separate from fungal acne.</p>}
+  <p>No brand paid to be here, and we earn nothing if you buy. Formulas change by country and over time, so compare with the pack in your hand. Your {l.one} is not listed? Paste its ingredients into the {pore ? <a href="/tools/comedogenic-ingredient-checker/">pore clogging checker</a> : <a href="/tools/fungal-acne-safe-checker/">fungal acne checker</a>}.</p>
+</Article>

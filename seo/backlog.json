@@ -1,5 +1,5 @@
 {
-  "note": "File de sujets des guides. Ordre = priorité. Statuts : todo, doing, done, draft. Voir seo/PLAYBOOK.md. Champ semrush (10 déc 2026) : {pays: [recherches par mois, difficulté sur 100, requête si différente]}. Ordre refait le 10 déc 2026 : volume élevé et difficulté sous 30 d abord. Champ langs_with_demand (étude multi-pays du 10 déc 2026, seo/research/markets/SYNTHESE.md) : pays où le sujet a un volume ; une version n est écrite que dans les langues ouvertes (voir PLAYBOOK).",
+  "note": "File de sujets des guides. Ordre = priorité. Statuts : todo, doing, done, draft, pushrank (sujet laissé au blog Pushrank). Voir seo/PLAYBOOK.md. Champ semrush (10 déc 2026) : {pays: [recherches par mois, difficulté sur 100, requête si différente]}. Ordre refait le 10 déc 2026 : volume élevé et difficulté sous 30 d abord. Champ langs_with_demand (étude multi-pays du 10 déc 2026, seo/research/markets/SYNTHESE.md) : pays où le sujet a un volume ; une version n est écrite que dans les langues ouvertes (voir PLAYBOOK).",
   "guides": [
     {
       "key": "purging-vs-breakout",
@@ -152,7 +152,7 @@
       "topic": "Hormonal acne: signs, causes and what helps",
       "queries": "hormonal acne",
       "cluster": "hormones",
-      "status": "todo",
+      "status": "pushrank",
       "source": "pushrank",
       "semrush": {
         "us": [
@@ -169,27 +169,28 @@
         ]
       },
       "langs_with_demand": "pl 4400 (KD 15), br 2900 (22), fi 1300, ro 1000, cz 1000, nl 880, se 720 ; attendre en en/de/fr (KD 48 à 77)",
-      "note": "Monté le 17 déc 2026 (revue hebdo) : le guide menton, front, joues reçoit 358 impressions en DE (position 10,6) et « boutons sur le menton signification femme » 1 clic en FR. Écrire d'abord pl, pt (KD bas), en/de/fr ensuite. Placé 4e le 20 déc 2026 : le guide menton, front, joues en portugais reçoit 763 impressions et 6 clics (position 8,7)."
+      "note": "Monté le 17 déc 2026 (revue hebdo) : le guide menton, front, joues reçoit 358 impressions en DE (position 10,6) et « boutons sur le menton signification femme » 1 clic en FR. Écrire d'abord pl, pt (KD bas), en/de/fr ensuite. Placé 4e le 20 déc 2026 : le guide menton, front, joues en portugais reçoit 763 impressions et 6 clics (position 8,7). Réservé le 21 déc 2026 : article 2 du plan Pushrank (blog, anglais). Ne pas écrire ici, sinon deux pages sur la même recherche."
     },
     {
       "key": "creatine-acne",
       "topic": "Does creatine cause acne",
       "queries": "does creatine cause acne",
       "cluster": "sport",
-      "status": "todo",
+      "status": "pushrank",
       "semrush": {
         "us": [
           3600,
           16
         ]
-      }
+      },
+      "note": "Réservé le 21 déc 2026 : article 39 du plan Pushrank (blog, anglais). Ne pas écrire ici, sinon deux pages sur la même recherche."
     },
     {
       "key": "closed-comedones",
       "topic": "Closed comedones: what they are and how to get rid of them",
       "queries": "how to get rid of closed comedones; closed comedones; microkystes; unterlagerungen",
       "cluster": "types",
-      "status": "todo",
+      "status": "pushrank",
       "semrush": {
         "us": [
           2900,
@@ -206,7 +207,8 @@
           "unterlagerungen"
         ]
       },
-      "langs_with_demand": "kr 9900, uk 6600 (KD 22), pl 5400, us 2900, it 2400, es 1600, de 1300, fr 480"
+      "langs_with_demand": "kr 9900, uk 6600 (KD 22), pl 5400, us 2900, it 2400, es 1600, de 1300, fr 480",
+      "note": "Réservé le 21 déc 2026 : article 10 du plan Pushrank (blog, anglais). Ne pas écrire ici, sinon deux pages sur la même recherche."
     },
     {
       "key": "tretinoin-timeline",
@@ -240,15 +242,16 @@
       "topic": "Back acne: causes and what works",
       "queries": "acné dans le dos; pickel am rücken; brufoli sulla schiena; espinhas nas costas; trądzik na plecach; granos en la espalda",
       "cluster": "zone",
-      "status": "todo",
-      "langs_with_demand": "br 5400 (KD 22), mx 4400 (39), de 3600 (30), it 2400 (17), pl 2400 (14), fr 1900 (17), se 880 ; us trop dur (KD 47)"
+      "status": "pushrank",
+      "langs_with_demand": "br 5400 (KD 22), mx 4400 (39), de 3600 (30), it 2400 (17), pl 2400 (14), fr 1900 (17), se 880 ; us trop dur (KD 47)",
+      "note": "Réservé le 21 déc 2026 : article 21 du plan Pushrank (blog, anglais). Ne pas écrire ici, sinon deux pages sur la même recherche."
     },
     {
       "key": "stress-acne",
       "topic": "Does stress cause acne",
       "queries": "does stress cause acne",
       "cluster": "lifestyle",
-      "status": "todo",
+      "status": "pushrank",
       "semrush": {
         "us": [
           1900,
@@ -259,14 +262,15 @@
           13,
           "stress pickel"
         ]
-      }
+      },
+      "note": "Réservé le 21 déc 2026 : article 26 du plan Pushrank (blog, anglais). Ne pas écrire ici, sinon deux pages sur la même recherche."
     },
     {
       "key": "cystic-acne",
       "topic": "Cystic acne: what it is, what works, when to see a doctor",
       "queries": "acné kystique; zystische akne; cystic acne",
       "cluster": "types",
-      "status": "todo",
+      "status": "pushrank",
       "semrush": {
         "fr": [
           1900,
@@ -277,7 +281,7 @@
           16
         ]
       },
-      "note": "Priorité FR et DE, où la difficulté est basse. EN seulement si les suggestions donnent un angle précis."
+      "note": "Priorité FR et DE, où la difficulté est basse. EN seulement si les suggestions donnent un angle précis. Réservé le 21 déc 2026 : article 4 du plan Pushrank (blog, anglais). Ne pas écrire ici, sinon deux pages sur la même recherche."
     },
     {
       "key": "salicylic-acid-cause-acne",
@@ -327,9 +331,9 @@
       "topic": "Acne scars or marks: how to tell and what works",
       "queries": "cicatrices de acné; blizny po trądziku; akne ärr; cicatrici acne; akne narben",
       "cluster": "type",
-      "status": "todo",
+      "status": "pushrank",
       "langs_with_demand": "mx 2400, pl 2400 (17), de 1900 (30), fr 1600 (30), se 1300 (11), it 1000 (16), br 1000 (13) ; us trop dur (KD 77)",
-      "note": "Fusionne avec scars-vs-hyperpigmentation pour l anglais."
+      "note": "Fusionne avec scars-vs-hyperpigmentation pour l anglais. Réservé le 21 déc 2026 : article 14 et 16 du plan Pushrank (blog, anglais). Ne pas écrire ici, sinon deux pages sur la même recherche."
     },
     {
       "key": "salicylic-acid-timeline",
@@ -387,13 +391,14 @@
       "topic": "Does sugar cause acne (glycemic index)",
       "queries": "does sugar cause acne",
       "cluster": "food",
-      "status": "todo",
+      "status": "pushrank",
       "semrush": {
         "us": [
           3600,
           39
         ]
-      }
+      },
+      "note": "Réservé le 21 déc 2026 : article 25 du plan Pushrank (blog, anglais). Ne pas écrire ici, sinon deux pages sur la même recherche."
     },
     {
       "key": "niacinamide-timeline",
@@ -451,9 +456,9 @@
       "topic": "Skincare routine for acne-prone skin (step by step, links the routine order tool)",
       "queries": "skincare routine for acne prone skin; skincare routine for acne; how to build an acne skincare routine",
       "cluster": "routine",
-      "status": "todo",
+      "status": "pushrank",
       "source": "pushrank",
-      "note": "base possible : brouillon Pushrank seo/pushrank-drafts/"
+      "note": "base possible : brouillon Pushrank seo/pushrank-drafts/ Réservé le 21 déc 2026 : article 15 du plan Pushrank (blog, anglais). Ne pas écrire ici, sinon deux pages sur la même recherche."
     },
     {
       "key": "acne-causes",
@@ -469,42 +474,47 @@
       "topic": "Acne scars vs hyperpigmentation (PIH, PIE): how to tell",
       "queries": "acne scars vs hyperpigmentation",
       "cluster": "condition",
-      "status": "todo",
-      "source": "pushrank"
+      "status": "pushrank",
+      "source": "pushrank",
+      "note": "Réservé le 21 déc 2026 : article 14 du plan Pushrank (blog, anglais). Ne pas écrire ici, sinon deux pages sur la même recherche."
     },
     {
       "key": "dairy-milk-acne",
       "topic": "Does milk / dairy cause acne",
       "queries": "does milk cause acne; does dairy cause acne",
       "cluster": "food",
-      "status": "todo",
+      "status": "pushrank",
       "semrush": {
         "us": [
           1900,
           51
         ]
-      }
+      },
+      "note": "Réservé le 21 déc 2026 : article 24 du plan Pushrank (blog, anglais). Ne pas écrire ici, sinon deux pages sur la même recherche."
     },
     {
       "key": "sweat-working-out-acne",
       "topic": "Does sweat / working out cause acne",
       "queries": "does sweat cause acne; does working out cause acne",
       "cluster": "sport",
-      "status": "todo"
+      "status": "pushrank",
+      "note": "Réservé le 21 déc 2026 : article 36 du plan Pushrank (blog, anglais). Ne pas écrire ici, sinon deux pages sur la même recherche."
     },
     {
       "key": "birth-control-acne",
       "topic": "Does birth control cause or help acne",
       "queries": "does birth control cause acne",
       "cluster": "hormones",
-      "status": "todo"
+      "status": "pushrank",
+      "note": "Réservé le 21 déc 2026 : article 27 du plan Pushrank (blog, anglais). Ne pas écrire ici, sinon deux pages sur la même recherche."
     },
     {
       "key": "coffee-acne",
       "topic": "Does coffee cause acne",
       "queries": "does coffee cause acne",
       "cluster": "food",
-      "status": "todo"
+      "status": "pushrank",
+      "note": "Réservé le 21 déc 2026 : article 34 du plan Pushrank (blog, anglais). Ne pas écrire ici, sinon deux pages sur la même recherche."
     },
     {
       "key": "niacinamide-breakouts",
@@ -525,14 +535,16 @@
       "topic": "Does alcohol cause acne",
       "queries": "does alcohol cause acne",
       "cluster": "lifestyle",
-      "status": "todo"
+      "status": "pushrank",
+      "note": "Réservé le 21 déc 2026 : article 50 du plan Pushrank (blog, anglais). Ne pas écrire ici, sinon deux pages sur la même recherche."
     },
     {
       "key": "testosterone-acne",
       "topic": "Does testosterone cause acne",
       "queries": "does testosterone cause acne",
       "cluster": "hormones",
-      "status": "todo"
+      "status": "pushrank",
+      "note": "Réservé le 21 déc 2026 : article 47 du plan Pushrank (blog, anglais). Ne pas écrire ici, sinon deux pages sur la même recherche."
     },
     {
       "key": "smoking-vaping-acne",
@@ -563,7 +575,8 @@
       "topic": "Do biotin and vitamin B12 cause acne",
       "queries": "does biotin cause acne; does vitamin b12 cause acne",
       "cluster": "supplements",
-      "status": "todo"
+      "status": "pushrank",
+      "note": "Réservé le 21 déc 2026 : article 38 du plan Pushrank (blog, anglais). Ne pas écrire ici, sinon deux pages sur la même recherche."
     },
     {
       "key": "eggs-acne",
@@ -577,21 +590,24 @@
       "topic": "Does chocolate cause acne",
       "queries": "does chocolate cause acne",
       "cluster": "food",
-      "status": "todo"
+      "status": "pushrank",
+      "note": "Réservé le 21 déc 2026 : article 35 du plan Pushrank (blog, anglais). Ne pas écrire ici, sinon deux pages sur la même recherche."
     },
     {
       "key": "pcos-acne",
       "topic": "Does PCOS cause acne",
       "queries": "does pcos cause acne",
       "cluster": "hormones",
-      "status": "todo"
+      "status": "pushrank",
+      "note": "Réservé le 21 déc 2026 : article 32 du plan Pushrank (blog, anglais). Ne pas écrire ici, sinon deux pages sur la même recherche."
     },
     {
       "key": "shaving-acne",
       "topic": "Does shaving cause acne",
       "queries": "does shaving cause acne",
       "cluster": "habits",
-      "status": "todo"
+      "status": "pushrank",
+      "note": "Réservé le 21 déc 2026 : article 41 du plan Pushrank (blog, anglais). Ne pas écrire ici, sinon deux pages sur la même recherche."
     },
     {
       "key": "hair-products-dandruff-acne",

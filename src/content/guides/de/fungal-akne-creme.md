@@ -6,7 +6,7 @@ lead: "Eine Creme für Fungal Akne, ein „safe“ Sonnenschutz oder Reiniger ko
 summary:
   - "Ein „fungal acne safe“ Produkt enthält keine Pflanzenöle, keine langkettigen Fettsäuren (ab 12 Kohlenstoffatomen) und keine Ester daraus, weil der Hefepilz Malassezia im Labor auf diesen Fetten wächst."
   - "„Fungal acne safe“ Produkte wurden nie an Menschen mit Fungal Akne getestet: Wir haben keine Studie gefunden, die zeigt, dass das Meiden dieser Inhaltsstoffe sie abheilen lässt oder fernhält."
-  - "Keine der 16 bekannten Feuchtigkeitscremes in unserer Datenbank ist frei von markierten Inhaltsstoffen: Mindestens 12 enthalten ein Fett, das den Hefepilz im Labor füttert, die übrigen Stoffe mit gemischter Datenlage."
+  - "Keine der 16 bekannten Feuchtigkeitscremes in unserer Datenbank ist frei von markierten Inhaltsstoffen: 14 enthalten ein Fett, das den Hefepilz im Labor füttert, die anderen beiden Stoffe mit gemischter Datenlage."
   - "Caprylic/Capric Triglyceride, Silikone und PEGs haben Malassezia im Labor nicht gefüttert und sind deshalb die unproblematischsten pflegenden Stoffe auf dem Etikett."
   - "Prüfe zuerst, was auf der Haut bleibt, also Creme und Sonnenschutz, denn ein Reiniger wird nach etwa einer Minute abgespült."
   - "Fungal Akne wird mit Antimykotika behandelt, und eine noch so gut gewählte Feuchtigkeitscreme ersetzt sie nicht."
@@ -108,13 +108,13 @@ Die klarste Regel ist die Kettenlänge: Fette ab 12 Kohlenstoffatomen können de
 
 Die Autoren von 2019 schränken selbst ein: Auf echter Haut, zwischen Tausenden anderer Mikroben, kann sich der Hefepilz anders verhalten als in der Petrischale.
 
-Du musst dir das nicht merken. Füge eine Inhaltsstoffliste in den [Pilzakne-Inhaltsstoffe-Checker](/de/tools/pilzakne-inhaltsstoffe-checker/) ein, er ordnet jeden Stoff nach den Labordaten ein. Eine Grenze solltest du kennen: Er kann Ester mit Vorsilbe übersehen, etwa Distearate, Diisostearate oder Tetrastearate. Achte selbst darauf.
+Du musst dir das nicht merken. Füge eine Inhaltsstoffliste in den [Pilzakne-Inhaltsstoffe-Checker](/de/tools/pilzakne-inhaltsstoffe-checker/) ein, er ordnet jeden Stoff nach den Labordaten ein.
 
 ## Welche Feuchtigkeitscreme bei Fungal Akne?
 
 Such ein leichtes Gel oder eine Lotion auf Basis von Wasser, Glycerin, Silikonen oder Caprylic/Capric Triglyceride, ohne Pflanzenöl und Pflanzenbutter. Stell dich auf einen Kompromiss ein, denn ein perfektes Etikett ist selten.
 
-Wir haben die 16 Feuchtigkeitscremes aus unserer Produktdatenbank mit den Regeln des Checkers geprüft. **Bei keiner blieb die Liste ohne Markierung.** Mindestens 12 enthalten ein Fett, das den Hefepilz im Labor füttert, am häufigsten Glyceryl Stearate, einen sehr verbreiteten Emulgator. Die übrigen enthalten Stoffe mit gemischter Datenlage, zum Beispiel Cetearyl Alcohol.
+Wir haben die 16 Feuchtigkeitscremes aus unserer Produktdatenbank mit den Regeln des Checkers geprüft. **Bei keiner blieb die Liste ohne Markierung.** 14 enthalten ein Fett, das den Hefepilz im Labor füttert, am häufigsten Glyceryl Stearate, einen sehr verbreiteten Emulgator. Die anderen beiden enthalten Stoffe mit gemischter Datenlage, zum Beispiel Cetearyl Alcohol.
 
 Was das praktisch heißt:
 
@@ -131,7 +131,7 @@ Auch die Textur zählt. DermNet nennt Cremes und Sonnenschutz, die die Haut wie 
 
 Benutz weiter Sonnenschutz und nimm lieber ein leichtes Fluid als eine reichhaltige Creme. Der britische Gesundheitsdienst NHS rät zu mindestens Lichtschutzfaktor 30 und häufigem Nachcremen. Ihn wegen ein paar Fetten wegzulassen, hieße, ein unbewiesenes Risiko gegen ein bewiesenes zu tauschen.
 
-Mindestens 5 der 8 Sonnenschutzprodukte fürs Gesicht in unserer Datenbank enthalten ein Fett, das den Hefepilz im Labor füttert. Ein Beispiel ohne solche Fette auf der Liste ist [EltaMD UV Clear SPF 46](https://eltamd.com/products/uv-clear-broad-spectrum-spf-46), eine US-Marke, die auf Silikone statt Öle setzt. Formeln ändern sich je nach Land und mit der Zeit, prüf also immer die Packung in deiner Hand.
+6 der 8 Sonnenschutzprodukte fürs Gesicht in unserer Datenbank enthalten ein Fett, das den Hefepilz im Labor füttert. Ein Beispiel ohne solche Fette auf der Liste ist [EltaMD UV Clear SPF 46](https://eltamd.com/products/uv-clear-broad-spectrum-spf-46), eine US-Marke, die auf Silikone statt Öle setzt. Formeln ändern sich je nach Land und mit der Zeit, prüf also immer die Packung in deiner Hand.
 
 Zwei Gewohnheiten helfen mehr als die Suche nach dem perfekten Filter:
 
@@ -142,7 +142,7 @@ Zwei Gewohnheiten helfen mehr als die Suche nach dem perfekten Filter:
 
 Nimm ein einfaches Waschgel und mach dir darüber weniger Gedanken als über deine Creme. Ein Reiniger berührt die Haut nur kurz und wird abgespült. In den Labortests hatte der Hefepilz 7 bis 14 Tage Kontakt mit jedem Stoff, sie sagen also wenig über einen Reiniger aus.
 
-Mindestens 9 der 30 Reiniger in unserer Datenbank enthalten ein Fett, das den Hefepilz im Labor füttert. Gele mit milden Tensiden haben oft keines: Der [Cetaphil Daily Facial Cleanser](https://www.cetaphil.com/us/products/product-categories/all-cleansers/cetaphil-daily-facial-cleanser/302993927341.html) (US-Version) ist ein Beispiel. Er enthält Duftstoffe und ist deshalb nicht die beste Wahl für sehr empfindliche Haut.
+10 der 30 Reiniger in unserer Datenbank enthalten ein Fett, das den Hefepilz im Labor füttert. Gele mit milden Tensiden haben oft keines: Der [Cetaphil Daily Facial Cleanser](https://www.cetaphil.com/us/products/product-categories/all-cleansers/cetaphil-daily-facial-cleanser/302993927341.html) (US-Version) ist ein Beispiel. Er enthält Duftstoffe und ist deshalb nicht die beste Wahl für sehr empfindliche Haut.
 
 Meide Reinigungsöle und Reinigungsbalsame, wenn du streng sein willst. Sie bestehen vor allem aus den Fetten aus der Tabelle, und Reste bleiben auf der Haut.
 

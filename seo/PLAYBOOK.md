@@ -79,11 +79,18 @@ Les 17 langues du site sont ouvertes au contenu. Les 4 outils existent dans les 
 
 86 pages produit, 35 marques, 6 classements, en anglais, générés par `src/programmatic/products.ts` à partir de `src/tools/products/data-{a,b,c}.json`. Modèle : Lovi (voir `seo/research/lovi-trafic-2026-12-11.md`). **N'ajoute ni produit ni langue à l'annuaire** sans feu vert de Jérémy : on mesure d'abord ce lot dans la Search Console (impressions des URL /products/, /brands/, /best/). Jamais d'avis, de note étoilée ou de citation inventés.
 
+## Listes filtrées et plan de site (21 déc 2026, feu vert de Jérémy)
+
+- `/non-comedogenic/<catégorie>/` et `/fungal-acne-safe/<catégorie>/` : 5 listes en anglais, code dans `src/programmatic/lists.ts` (règle, textes) et `src/components/FilteredList.astro` (page). Une liste existe à partir de 6 produits retenus. Pas de nouvelle liste ni de nouvelle langue avant que la Search Console montre des impressions sur celles-ci. Aucun lien d'affiliation.
+- Les chiffres du guide `fungal-acne-safe-products` (14 hydratants sur 16, 6 solaires sur 8, 10 nettoyants sur 30) sont écrits à la main dans 3 langues : à recompter si la base de produits ou `src/tools/fungal/rules.ts` change.
+- `/sitemap.xml` est un index. Chaque type de page et chaque langue a son fichier, `/sitemaps/<type>-<langue>.xml` (code : `src/lib/sitemap.ts`). Pour compter les adresses, additionner ces fichiers.
+
 ## Blog Pushrank (branché le 12 déc 2026)
 
 Pushrank publie ses articles par webhook : la fonction Supabase `pushrank-webhook` (code dans `pushrank/`, tests `npm run test:pushrank`) écrit `src/content/blog/<id>.json` et `public/blog/<id>.<ext>` par un commit direct sur main, et le site se reconstruit. Conséquences pour toi :
 - **Avant chaque `git push`, fais `git pull --rebase --autostash origin main`** : Pushrank a pu pousser entre-temps.
 - **Ne modifie jamais `src/content/blog/` à la main** : la prochaine mise à jour depuis Pushrank écraserait ta modification. Un problème dans un article se signale à Jérémy dans `seo/LOG.md`.
+- Les 51 sujets du plan Pushrank (décembre 2026) sont réservés au blog : statut `pushrank` dans `seo/backlog.json`. Ne les écris pas et ne les remets pas en `todo` sans demande de Jérémy.
 - Avant d'écrire un guide, regarde si un article du blog traite déjà la même requête : si oui, choisis un autre sujet ou signale le doublon à Jérémy, ne publie pas deux pages sur la même requête.
 - La fonction refuse les promesses interdites (même liste que `scripts/check-content.mjs`) et remplace les tirets longs ; elle ne contrôle ni les sources ni le mot « scan ».
 

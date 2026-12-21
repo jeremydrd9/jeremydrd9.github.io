@@ -2,6 +2,7 @@ import type { APIRoute } from 'astro';
 import { SITE } from '../consts';
 import { entryLang, entryUrl, published } from '../lib/content';
 import { TOPICS, find, rating, topicUrl } from '../programmatic/ingredients';
+import { LISTS, listUrl } from '../programmatic/lists';
 import { PAIRS, pairLabel, pairUrl } from '../programmatic/pairs';
 
 /* llms.txt : plan du site lisible par les assistants IA (anglais, avec renvoi vers les versions fr et de). */
@@ -28,6 +29,9 @@ export const GET: APIRoute = async () => {
     '',
     '## Can you use these actives together?',
     ...PAIRS.map((p) => line(cap(pairLabel(p, 'en')), pairUrl(p, 'en'), 'What published studies and product labels show about using both in one routine.')),
+    '',
+    '## Product lists by ingredient check',
+    ...LISTS.map((l) => line(l.h1, listUrl(l), `${l.total} popular ${l.noun} checked, with the ingredient behind each result.`)),
     '',
     '## App',
     line('AcneTrack on the App Store', '', 'https://apps.apple.com/us/app/acnetrack-your-acne-journey/id6743371480').replace(`(${SITE})`, '(https://apps.apple.com/us/app/acnetrack-your-acne-journey/id6743371480)').replace(/: https.*$/, ': iPhone app.'),

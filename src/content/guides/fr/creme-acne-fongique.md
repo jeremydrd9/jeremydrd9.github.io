@@ -6,7 +6,7 @@ lead: "Une crème pour acné fongique, un solaire ou un nettoyant « compatible 
 summary:
   - "Un produit compatible avec l'acné fongique ne contient ni huile végétale, ni acide gras à longue chaîne (12 carbones ou plus), ni ester de ces acides gras, parce que la levure Malassezia pousse dessus en laboratoire."
   - "Les produits « fungal acne safe » n'ont jamais été testés sur des personnes avec une acné fongique : nous n'avons trouvé aucun essai montrant qu'éviter ces ingrédients la fait partir ou l'empêche de revenir."
-  - "Aucun des 16 hydratants connus de notre base n'est sans ingrédient signalé : au moins 12 contiennent un corps gras qui nourrit la levure en laboratoire, et les autres des ingrédients aux résultats mitigés."
+  - "Aucun des 16 hydratants connus de notre base n'est sans ingrédient signalé : 14 contiennent un corps gras qui nourrit la levure en laboratoire, et les deux autres des ingrédients aux résultats mitigés."
   - "Le caprylic/capric triglyceride, les silicones et les PEG n'ont pas nourri Malassezia en laboratoire : ce sont les ingrédients gras ou soyeux les plus faciles à accepter sur une étiquette."
   - "Vérifie d'abord ce qui reste sur ta peau, donc l'hydratant et le solaire, parce qu'un nettoyant se rince en une minute environ."
   - "L'acné fongique se traite avec des antifongiques, et une crème hydratante, même bien choisie, ne les remplace pas."
@@ -108,13 +108,13 @@ La règle la plus claire est la longueur de la chaîne : les corps gras de 12 ca
 
 Les auteurs de 2019 ajoutent eux-mêmes une réserve : sur une vraie peau, au milieu de milliers d'autres microbes, la levure peut se comporter autrement que dans une boîte de culture.
 
-Pas besoin de retenir tout ça. Colle une liste d'ingrédients dans le [vérificateur acné fongique](/fr/tools/verificateur-acne-fongique/) : il classe chaque ingrédient selon les données de laboratoire. Une limite à connaître : il peut rater les esters avec un préfixe, comme distearate, diisostearate ou tetrastearate. Cherche-les toi-même.
+Pas besoin de retenir tout ça. Colle une liste d'ingrédients dans le [vérificateur acné fongique](/fr/tools/verificateur-acne-fongique/) : il classe chaque ingrédient selon les données de laboratoire.
 
 ## Quelle crème hydratante pour l'acné fongique ?
 
 Cherche un gel ou une lotion légère à base d'eau, de glycérine, de silicones ou de caprylic/capric triglyceride, sans huile ni beurre végétal. Prépare-toi à faire un compromis, parce qu'une étiquette parfaite est rare.
 
-Nous avons passé les 16 hydratants de notre base de produits dans les règles du vérificateur. **Aucun n'est ressorti sans ingrédient signalé.** Au moins 12 contiennent un corps gras qui nourrit la levure en laboratoire, le plus souvent le glyceryl stearate, un émulsifiant très courant. Les autres contiennent des ingrédients aux résultats mitigés, comme le cetearyl alcohol.
+Nous avons passé les 16 hydratants de notre base de produits dans les règles du vérificateur. **Aucun n'est ressorti sans ingrédient signalé.** 14 contiennent un corps gras qui nourrit la levure en laboratoire, le plus souvent le glyceryl stearate, un émulsifiant très courant. Les deux autres contiennent des ingrédients aux résultats mitigés, comme le cetearyl alcohol.
 
 En pratique :
 
@@ -131,7 +131,7 @@ La texture compte aussi. DermNet cite les crèmes et solaires qui couvrent la pe
 
 Continue à mettre de la crème solaire, et choisis un fluide léger plutôt qu'une crème riche. Le NHS, le service de santé britannique, conseille au moins un indice 30, remis souvent. L'arrêter pour éviter quelques corps gras reviendrait à échanger un risque non prouvé contre un risque prouvé.
 
-Au moins 5 des 8 solaires visage de notre base contiennent un corps gras qui nourrit la levure en laboratoire. Un exemple qui n'en a pas dans sa liste : [EltaMD UV Clear SPF 46](https://eltamd.com/products/uv-clear-broad-spectrum-spf-46), une marque américaine, à base de silicones plutôt que d'huiles. Les formules changent selon le pays et avec le temps : vérifie toujours l'emballage que tu as en main.
+6 des 8 solaires visage de notre base contiennent un corps gras qui nourrit la levure en laboratoire. Un exemple qui n'en a pas dans sa liste : [EltaMD UV Clear SPF 46](https://eltamd.com/products/uv-clear-broad-spectrum-spf-46), une marque américaine, à base de silicones plutôt que d'huiles. Les formules changent selon le pays et avec le temps : vérifie toujours l'emballage que tu as en main.
 
 Deux habitudes aident plus que la recherche du filtre parfait :
 
@@ -142,7 +142,7 @@ Deux habitudes aident plus que la recherche du filtre parfait :
 
 Prends un gel nettoyant simple, et inquiète-t'en moins que de ta crème. Un nettoyant touche ta peau brièvement, puis se rince. Dans les tests de laboratoire, la levure restait en contact avec chaque ingrédient pendant 7 à 14 jours : ils en disent peu sur un nettoyant.
 
-Au moins 9 des 30 nettoyants de notre base contiennent un corps gras qui nourrit la levure en laboratoire. Les gels à base de tensioactifs doux n'en ont souvent aucun : le [Cetaphil Daily Facial Cleanser](https://www.cetaphil.com/us/products/product-categories/all-cleansers/cetaphil-daily-facial-cleanser/302993927341.html) (version américaine) en est un exemple. Il contient du parfum, donc ce n'est pas le meilleur choix pour une peau très réactive.
+10 des 30 nettoyants de notre base contiennent un corps gras qui nourrit la levure en laboratoire. Les gels à base de tensioactifs doux n'en ont souvent aucun : le [Cetaphil Daily Facial Cleanser](https://www.cetaphil.com/us/products/product-categories/all-cleansers/cetaphil-daily-facial-cleanser/302993927341.html) (version américaine) en est un exemple. Il contient du parfum, donc ce n'est pas le meilleur choix pour une peau très réactive.
 
 Évite les huiles et baumes démaquillants si tu veux être strict. Ils sont surtout faits des corps gras du tableau, et ce qui n'est pas rincé reste sur ta peau.
 

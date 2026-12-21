@@ -30,8 +30,10 @@ interface Props {
   noindex?: boolean;
   /** Guides : image du haut de l'article, aussi utilisée au partage et dans les données structurées. */
   image?: ReturnType<typeof guideImage>;
+  /** Listes de produits : éléments déclarés dans les données structurées (ItemList). */
+  items?: { name: string; url: string }[];
 }
-const { lang, path, alternates, title, description, h1, lead, published, updated, crumbs, author, sources = [], faq = [], related = [], kind = 'guide', disclaimer, summary = [], toc = [], minutes, tool, sub, noindex = false, image } = Astro.props;
+const { lang, path, alternates, title, description, h1, lead, published, updated, crumbs, author, sources = [], faq = [], related = [], kind = 'guide', disclaimer, summary = [], toc = [], minutes, tool, sub, noindex = false, image, items = [] } = Astro.props;
 const guide = kind !== 'page';
 const url = SITE + path;
 const org = { '@type': 'Organization', '@id': SITE + '/#organization', name: 'AcneTrack', url: SITE + '/' };
@@ -48,6 +50,8 @@ const jsonLd: object[] = [
     ...(summary.length ? { abstract: summary.join(' ') } : {}),
     ...(sources.length ? { citation: sources.map((s) => s.url) } : {}) },
 ];
+if (items.length) jsonLd.push({ '@context': 'https://schema.org', '@type': 'ItemList', name: h1, numberOfItems: items.length,
+  itemListElement: items.map((x, i) => ({ '@type': 'ListItem', position: i + 1, name: x.name, url: SITE + x.url })) });
 if (faq.length) jsonLd.push({ '@context': 'https://schema.org', '@type': 'FAQPage',
   mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) });
 ---

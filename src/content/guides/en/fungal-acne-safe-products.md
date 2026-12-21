@@ -6,7 +6,7 @@ lead: "A fungal acne safe moisturizer, sunscreen or cleanser is one without the 
 summary:
   - "A fungal acne safe product has no plant oils, no long-chain fatty acids (12 carbons or more) and no esters made from them, because the yeast Malassezia grows on these fats in the lab."
   - "Fungal acne safe products have never been tested on people with fungal acne: we found no trial showing that avoiding these ingredients clears it or keeps it away."
-  - "None of the 16 popular moisturizers in our database is free of flagged ingredients: at least 12 contain a fat that feeds the yeast in the lab, and the others contain ingredients with mixed evidence."
+  - "None of the 16 popular moisturizers in our database is free of flagged ingredients: 14 contain a fat that feeds the yeast in the lab, and the other two contain ingredients with mixed evidence."
   - "Caprylic/capric triglyceride, silicones and PEGs did not feed Malassezia in lab tests, so they are the easiest oily or silky ingredients to accept on a label."
   - "Check what stays on your skin first, meaning moisturizer and sunscreen, because a cleanser is rinsed off within a minute or so."
   - "Fungal acne is treated with antifungal medicine, and a moisturizer, even a well chosen one, does not replace it."
@@ -108,13 +108,13 @@ The clearest rule is chain length: fats with 12 carbons or more can feed the yea
 
 The 2019 authors add a caution of their own: on real skin, among thousands of other microbes, the yeast may behave differently than in a dish.
 
-You do not need to memorise any of this. Paste an ingredient list into the [fungal acne ingredient checker](/tools/fungal-acne-safe-checker/) and it sorts each ingredient by the lab evidence. One limit to know: it can miss esters with a prefix, such as distearate, diisostearate or tetrastearate, so look for those yourself.
+You do not need to memorise any of this. Paste an ingredient list into the [fungal acne ingredient checker](/tools/fungal-acne-safe-checker/) and it sorts each ingredient by the lab evidence.
 
 ## How to choose a fungal acne safe moisturizer
 
 Look for a light gel or lotion built on water, glycerin, silicones or caprylic/capric triglyceride, with no plant oil or butter. Be ready to compromise, because a perfect label is rare.
 
-We ran the 16 moisturizers in our product database through the checker's rules. **Not one came out with nothing flagged.** At least 12 contain a fat that feeds the yeast in the lab, most often glyceryl stearate, a very common emulsifier. The rest contain ingredients with mixed evidence, such as cetearyl alcohol.
+We ran the 16 moisturizers in our product database through the checker's rules. **Not one came out with nothing flagged.** 14 contain a fat that feeds the yeast in the lab, most often glyceryl stearate, a very common emulsifier. The other two contain ingredients with mixed evidence, such as cetearyl alcohol.
 
 What that means in practice:
 
@@ -131,7 +131,7 @@ Texture counts too. DermNet lists creams and sunscreens that seal the skin among
 
 Keep wearing sunscreen, and pick a light fluid rather than a rich cream. The NHS advises at least factor 30, reapplied often. Dropping it to avoid a few fats would swap an unproven risk for a proven one.
 
-At least 5 of the 8 face sunscreens in our database contain a fat that feeds the yeast in the lab. An example without any on its list is [EltaMD UV Clear SPF 46](https://eltamd.com/products/uv-clear-broad-spectrum-spf-46), built on silicones instead of oils. Formulas change by country and over time, so check the pack in your hand.
+6 of the 8 face sunscreens in our database contain a fat that feeds the yeast in the lab. An example without any on its list is [EltaMD UV Clear SPF 46](https://eltamd.com/products/uv-clear-broad-spectrum-spf-46), built on silicones instead of oils. Formulas change by country and over time, so check the pack in your hand.
 
 Two habits help more than hunting for a perfect filter:
 
@@ -142,7 +142,7 @@ Two habits help more than hunting for a perfect filter:
 
 Choose a simple gel cleanser, and worry about it less than about your cream. A cleanser touches your skin briefly and is rinsed off. The lab tests kept the yeast in contact with each ingredient for 7 to 14 days, so they say little about a face wash.
 
-At least 9 of the 30 cleansers in our database contain a fat that feeds the yeast in the lab. Gels made with mild detergents often have none: [Cetaphil Daily Facial Cleanser](https://www.cetaphil.com/us/products/product-categories/all-cleansers/cetaphil-daily-facial-cleanser/302993927341.html) is one example. It contains fragrance, so it is not the best pick for very reactive skin.
+10 of the 30 cleansers in our database contain a fat that feeds the yeast in the lab. Gels made with mild detergents often have none: [Cetaphil Daily Facial Cleanser](https://www.cetaphil.com/us/products/product-categories/all-cleansers/cetaphil-daily-facial-cleanser/302993927341.html) is one example. It contains fragrance, so it is not the best pick for very reactive skin. See the full list of [fungal acne safe cleansers](/fungal-acne-safe/cleansers/).
 
 Avoid cleansing oils and balms if you want to be strict. They are mostly made of the fats on the list above, and any residue stays on your skin.
 
