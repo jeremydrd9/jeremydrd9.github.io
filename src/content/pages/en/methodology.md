@@ -4,8 +4,8 @@ h1: "How we rate products and ingredients"
 description: "The exact rules behind AcneTrack product ratings, the pore-clogging scale, the fungal acne check and the active mixing checker, with their limits."
 lead: "Our ratings come from fixed rules applied to the ingredient list. Here are the rules, and what they cannot tell you."
 key: methodology
-published: 2026-12-20
-updated: 2026-12-20
+published: 2026-12-21
+updated: 2026-12-21
 ---
 
 ## The product rating

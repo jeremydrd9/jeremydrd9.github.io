@@ -82,3 +82,18 @@ for (const [l, [zJob, zFocus, mJob, mFocus]] of Object.entries(WHO)) Object.assi
 /* Pages de confiance : libellés du pied de page. Le lien ne s'affiche que dans les langues où la page existe. */
 Object.assign(EXTRA.en, { 'foot.editorial': 'Editorial policy', 'foot.method': 'How we rate' });
 Object.assign(EXTRA.fr, { 'foot.editorial': 'Politique éditoriale', 'foot.method': 'Notre méthode de notation' });
+Object.assign(EXTRA.de, { 'foot.editorial': 'Redaktionelle Richtlinien', 'foot.method': 'So bewerten wir' });
+Object.assign(EXTRA.es, { 'foot.editorial': 'Política editorial', 'foot.method': 'Cómo calificamos' });
+Object.assign(EXTRA.it, { 'foot.editorial': 'Politica editoriale', 'foot.method': 'Come valutiamo' });
+Object.assign(EXTRA.pt, { 'foot.editorial': 'Política editorial', 'foot.method': 'Como avaliamos' });
+Object.assign(EXTRA.nl, { 'foot.editorial': 'Redactioneel beleid', 'foot.method': 'Zo beoordelen we' });
+Object.assign(EXTRA.pl, { 'foot.editorial': 'Zasady redakcyjne', 'foot.method': 'Jak oceniamy produkty' });
+Object.assign(EXTRA.sv, { 'foot.editorial': 'Redaktionell policy', 'foot.method': 'Så sätter vi betyg' });
+Object.assign(EXTRA.da, { 'foot.editorial': 'Redaktionelle retningslinjer', 'foot.method': 'Sådan vurderer vi' });
+Object.assign(EXTRA.nb, { 'foot.editorial': 'Redaksjonelle retningslinjer', 'foot.method': 'Slik vurderer vi' });
+Object.assign(EXTRA.fi, { 'foot.editorial': 'Toimitukselliset periaatteet', 'foot.method': 'Näin arvioimme' });
+Object.assign(EXTRA.cs, { 'foot.editorial': 'Redakční zásady', 'foot.method': 'Jak hodnotíme' });
+Object.assign(EXTRA.ro, { 'foot.editorial': 'Politica editorială', 'foot.method': 'Cum evaluăm' });
+Object.assign(EXTRA.el, { 'foot.editorial': 'Συντακτική πολιτική', 'foot.method': 'Πώς βαθμολογούμε' });
+Object.assign(EXTRA.he, { 'foot.editorial': 'מדיניות העריכה', 'foot.method': 'איך אנחנו מדרגים' });
+Object.assign(EXTRA.ko, { 'foot.editorial': '편집 원칙', 'foot.method': '평가 방법' });

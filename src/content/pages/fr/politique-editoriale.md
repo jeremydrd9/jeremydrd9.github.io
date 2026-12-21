@@ -4,8 +4,8 @@ h1: "Politique éditoriale"
 description: "Qui écrit les guides et outils AcneTrack, quelles sources nous acceptons, comment nous utilisons l'IA et comment nous signaler une erreur."
 lead: "L'acné est un sujet de santé. Voici comment nous en parlons, ce que nous vérifions et ce que nous n'affirmons pas."
 key: editorial-policy
-published: 2026-12-20
-updated: 2026-12-20
+published: 2026-12-21
+updated: 2026-12-21
 ---
 
 Cette politique couvre les guides, les outils, les pages ingrédients et les fiches produits d'acne-track.com. Le site et l'app sont édités par Bsr Labs.

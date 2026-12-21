@@ -4,8 +4,8 @@ h1: "Comment nous notons les produits et les ingrédients"
 description: "Les règles exactes de nos notes produits, de l'échelle comédogène, du contrôle de l'acné fongique et du mélange d'actifs, avec leurs limites."
 lead: "Nos notes viennent de règles fixes, appliquées à la liste d'ingrédients. Voici ces règles, et ce qu'elles ne peuvent pas te dire."
 key: methodology
-published: 2026-12-20
-updated: 2026-12-20
+published: 2026-12-21
+updated: 2026-12-21
 ---
 
 ## La note d'un produit

@@ -7,7 +7,7 @@ card: "Paste an ingredient list and see which ingredients are rated pore-cloggin
 key: comedogenic-checker
 tool: comedogenic
 published: 2026-12-08
-updated: 2026-12-20
+updated: 2026-12-21
 sources:
   - title: "Comedogenicity and irritancy of commonly used ingredients in skin care products (1989)"
     publisher: "Fulton JE Jr., Journal of the Society of Cosmetic Chemists"
