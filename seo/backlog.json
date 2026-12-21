@@ -127,9 +127,19 @@
       "topic": "How an AI acne face scan works and its limits (only features listed in the PLAYBOOK, never 'photo')",
       "queries": "how acne face scanning works; AI acne scanner app",
       "cluster": "app",
-      "status": "todo",
+      "status": "done",
       "source": "pushrank",
-      "note": "Monté le 13 déc 2026 (revue hebdo) : « acne app » 172 impressions (position 8,4) et « acne scanner » 26 impressions (position 16) sans page dédiée. Le 20 déc 2026 : « acne scan » 68 impressions (position 10,1) et « acne scanner » 68 (15,6), 1 clic chacune."
+      "note": "Monté le 13 déc 2026 (revue hebdo) : « acne app » 172 impressions (position 8,4) et « acne scanner » 26 impressions (position 16) sans page dédiée. Le 20 déc 2026 : « acne scan » 68 impressions (position 10,1) et « acne scanner » 68 (15,6), 1 clic chacune.",
+      "done": "2026-12-21",
+      "urls": [
+        "/guides/acne-scanner-app-accuracy/",
+        "/fr/guides/scanner-acne-fiabilite/",
+        "/cs/guides/analyza-pleti-presnost/",
+        "/da/guides/hudanalyse-app-palidelighed/",
+        "/de/guides/hautanalyse-app-genauigkeit/",
+        "/it/guides/app-analisi-pelle-acne-affidabilita/",
+        "/nl/guides/huidanalyse-app-betrouwbaarheid/"
+      ]
     },
     {
       "key": "hormonal-acne",
@@ -605,6 +615,32 @@
       "cluster": "lifestyle",
       "status": "todo",
       "source": "pushrank"
+    },
+    {
+      "key": "salicylic-acid-vs-benzoyl-peroxide",
+      "topic": "Salicylic acid or benzoyl peroxide: which for your acne",
+      "queries": "salicylic acid or benzoyl peroxide; acide salicylique ou peroxyde de benzoyle",
+      "cluster": "ingredient",
+      "status": "done",
+      "source": "pushrank",
+      "done": "2026-12-21",
+      "urls": [
+        "/guides/salicylic-acid-vs-benzoyl-peroxide/",
+        "/fr/guides/acide-salicylique-ou-peroxyde-de-benzoyle/",
+        "/da/guides/salicylsyre-eller-benzoylperoxid/",
+        "/de/guides/salicylsaeure-oder-benzoylperoxid/",
+        "/el/guides/salicylic-acid-vs-benzoyl-peroxide/",
+        "/es/guides/acido-salicilico-o-peroxido-de-benzoilo/",
+        "/he/guides/salicylic-acid-vs-benzoyl-peroxide/",
+        "/it/guides/acido-salicilico-o-perossido-di-benzoile/",
+        "/ko/guides/salicylic-acid-vs-benzoyl-peroxide/",
+        "/nb/guides/salisylsyre-eller-benzoylperoksid/",
+        "/nl/guides/salicylzuur-of-benzoylperoxide/",
+        "/pl/guides/kwas-salicylowy-czy-nadtlenek-benzoilu/",
+        "/pt/guides/acido-salicilico-ou-peroxido-de-benzoila/",
+        "/ro/guides/acid-salicilic-sau-peroxid-de-benzoil/",
+        "/sv/guides/salicylsyra-eller-bensoylperoxid/"
+      ]
     }
   ],
   "later": [
