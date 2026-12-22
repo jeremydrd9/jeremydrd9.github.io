@@ -3,23 +3,29 @@ import fs from 'node:fs';
 import { localPath, type Lang } from '../consts';
 import { RESULT_APP } from '../i18n/resultapp';
 import { t } from '../lib/i18n';
-/* Bloc app juste sous le résultat d'un outil : une question liée au résultat, une phrase, un seul bouton.
+/* Bloc app juste sous le résultat d'un outil : la question que pose ce résultat, un seul bouton, puis trois iPhones
+   (score, scan du visage, routine : la même démo que l'accueil). Images réduites : assets/app/<langue>/<nom>-s.webp.
    `.cta` : public/site.js met le store du téléphone (sinon la section de téléchargement). Clic compté sous l'emplacement « result ».
    data-clear : titre affiché quand rien n'est signalé (src/tools/ui.ts). */
-interface Props { lang: Lang; tool: 'comedogenic' | 'fungal' | 'routine' | 'mix'; title: string }
-const { lang, tool, title } = Astro.props;
+interface Props { lang: Lang; tool: 'comedogenic' | 'fungal' | 'routine' | 'mix' }
+const { lang, tool } = Astro.props;
 const r = RESULT_APP[lang];
-const main = tool === 'comedogenic' ? r.flagged : title;
+const main = { comedogenic: r.flagged, fungal: r.typeH, routine: r.routineH, mix: r.mixH }[tool];
 const text = tool === 'comedogenic' ? r.causes : tool === 'fungal' ? r.type : r.routine;
-const shot = { comedogenic: 'cause', fungal: 'quiz', routine: 'routine', mix: 'routine' }[tool];
-const src = [lang, 'en'].map((l) => `/assets/app/${l}/${shot}.jpg`).find((f) => fs.existsSync('public' + f));
+const shot = (n: string) => [lang, 'en'].map((l) => `/assets/app/${l}/${n}-s.webp`).find((f) => fs.existsSync('public' + f));
+// « 2 minutes » et « 4,7 ★ » : déjà traduits dans hero.note et dock.p
+const note = [t(lang, 'hero.note').split(' · ')[1], t(lang, 'dock.p').split(' · ')[1], 'iPhone & Android'].join(' · ');
 ---
 <aside class="resapp" data-flagged={main} data-clear={tool === 'comedogenic' ? r.clear : main}>
   <div class="resapp-t">
     <p class="resapp-h">{main}</p>
     <p class="resapp-p">{text}</p>
+    <a class="btn btn-dark cta resapp-btn" href={localPath(lang, '/') + '#download'}>{r.btn}</a>
+    <p class="resapp-n">{note}</p>
   </div>
-  <img class="resapp-shot" data-of={shot} src={src} width="640" height="1391" alt="" loading="lazy" decoding="async">
-  <a class="btn btn-dark cta resapp-btn" href={localPath(lang, '/') + '#download'}>{r.btn}</a>
-  <p class="resapp-n">AcneTrack · {t(lang, 'dock.p')}</p>
+  <div class="resapp-fan" aria-hidden="true">
+    <div class="phone resapp-l"><img src={shot('dashboard')} width="360" height="782" alt="" loading="lazy" decoding="async"></div>
+    <div class="phone resapp-r"><img src={shot('routine')} width="360" height="782" alt="" loading="lazy" decoding="async"></div>
+    <div class="phone resapp-c"><div class="scr facescan"><img src="/assets/app/facescan-s.webp" width="426" height="690" alt="" loading="lazy" decoding="async"></div></div>
+  </div>
 </aside>
