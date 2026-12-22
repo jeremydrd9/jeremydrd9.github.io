@@ -77,6 +77,8 @@ export function mountInciTool(id: string, tool: string, analyze: (input: string,
     const r = analyze(input.value, S);
     if (!r) { input.focus(); input.setAttribute('placeholder', S.empty); return; }
     out.dataset.state = r.state;
+    const app = $('.resapp');
+    $('.resapp-h').textContent = r.state === 'high' || r.state === 'mid' ? app.dataset.flagged! : app.dataset.clear!;
     const forEl = $('.verdict-for');
     forEl.hidden = !product;
     if (product) forEl.textContent = `${product.b} ${product.n}`;

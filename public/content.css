@@ -741,3 +741,22 @@ body[data-page="content"] .nav:not(.scrolled) { background: transparent; -webkit
 .guide-fig figcaption { margin-top: 8px; font-size: 12px; color: var(--fg-55); }
 .rail-main:has(> .guide-fig) > .phead { padding-bottom: 28px; }
 @media (max-width: 899px) { .guide-fig { margin: 0 var(--gutter) 24px; } }
+
+/* ── Bloc app sous le résultat d'un outil (22 déc 2026) : une question liée au résultat, un seul bouton ── */
+.resapp { display: grid; grid-template-columns: minmax(0, 1fr) 96px; column-gap: 14px; margin-top: 12px; padding: 18px 18px 14px; border-radius: 22px; overflow: hidden; text-align: start;
+  background: linear-gradient(180deg, #FFF4EC 0%, #FFE7D6 100%); }
+.resapp-t { align-self: center; }
+.resapp-h { margin: 0 0 6px; font-size: 18px; font-weight: 700; line-height: 1.25; color: var(--fg); text-wrap: balance; }
+.resapp-p { margin: 0; font-size: 14.5px; line-height: 1.45; color: var(--fg-70); }
+.resapp-shot { width: 96px; height: 118px; border-radius: 14px; object-fit: cover; object-position: 50% 13%; box-shadow: 0 0 0 3px #fff, 0 10px 22px -10px rgba(27, 23, 20, .35); }
+.resapp .resapp-btn { grid-column: 1 / -1; height: 48px; margin-top: 16px; padding: 0 16px; color: #fff; text-decoration: none; }
+.resapp-n { grid-column: 1 / -1; margin: 8px 0 0; font-size: 12.5px; text-align: center; color: var(--fg-70); }
+/* Sur téléphone, le grand encart ferait doublon ; seul celui des comédogènes parle d'autre chose (scanner un produit). */
+@media (max-width: 719px) { .tool:not(#checker) .tool-out .appcard { display: none; } }
+@media (min-width: 720px) {
+  .resapp { grid-template-columns: minmax(0, 1fr) auto 104px; align-items: center; column-gap: 22px; padding: 18px 22px; }
+  .resapp-shot { grid-column: 3; grid-row: 1 / span 2; width: 104px; }
+  .resapp .resapp-btn { grid-column: 2; grid-row: 1; align-self: end; margin: 0; padding: 0 22px; }
+  .resapp-t { grid-row: 1 / span 2; }
+  .resapp-n { grid-column: 2; grid-row: 2; align-self: start; }
+}

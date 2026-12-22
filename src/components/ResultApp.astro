@@ -1,0 +1,25 @@
+---
+import fs from 'node:fs';
+import { localPath, type Lang } from '../consts';
+import { RESULT_APP } from '../i18n/resultapp';
+import { t } from '../lib/i18n';
+/* Bloc app juste sous le résultat d'un outil : une question liée au résultat, une phrase, un seul bouton.
+   `.cta` : public/site.js met le store du téléphone (sinon la section de téléchargement). Clic compté sous l'emplacement « result ».
+   data-clear : titre affiché quand rien n'est signalé (src/tools/ui.ts). */
+interface Props { lang: Lang; tool: 'comedogenic' | 'fungal' | 'routine' | 'mix'; title: string }
+const { lang, tool, title } = Astro.props;
+const r = RESULT_APP[lang];
+const main = tool === 'comedogenic' ? r.flagged : title;
+const text = tool === 'comedogenic' ? r.causes : tool === 'fungal' ? r.type : r.routine;
+const shot = { comedogenic: 'cause', fungal: 'quiz', routine: 'routine', mix: 'routine' }[tool];
+const src = [lang, 'en'].map((l) => `/assets/app/${l}/${shot}.jpg`).find((f) => fs.existsSync('public' + f));
+---
+<aside class="resapp" data-flagged={main} data-clear={tool === 'comedogenic' ? r.clear : main}>
+  <div class="resapp-t">
+    <p class="resapp-h">{main}</p>
+    <p class="resapp-p">{text}</p>
+  </div>
+  <img class="resapp-shot" data-of={shot} src={src} width="640" height="1391" alt="" loading="lazy" decoding="async">
+  <a class="btn btn-dark cta resapp-btn" href={localPath(lang, '/') + '#download'}>{r.btn}</a>
+  <p class="resapp-n">AcneTrack · {t(lang, 'dock.p')}</p>
+</aside>

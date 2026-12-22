@@ -1,10 +1,11 @@
 ---
 import type { Lang } from '../consts';
 import AppCard from '../components/AppCard.astro';
+import ResultApp from '../components/ResultApp.astro';
 import { t } from '../lib/i18n';
 import { PRODUCTS } from '../programmatic/products';
-interface Props { id: string; lang: Lang; strings: Record<string, string>; example: string }
-const { id, lang, strings: s, example } = Astro.props;
+interface Props { id: string; tool: 'comedogenic' | 'fungal'; lang: Lang; strings: Record<string, string>; example: string }
+const { id, tool, lang, strings: s, example } = Astro.props;
 /* Textes communs aux outils d'ingrédients (coller, recherche produit, partage, historique) : clés c.tool.* de src/i18n/ui.ts. */
 const KEYS = ['paste', 'or', 'search', 'searchPh', 'noMatch', 'recent', 'share', 'copied', 'again', 'page'];
 const u = Object.fromEntries(KEYS.map((k) => [k, t(lang, 'c.tool.' + k)]));
@@ -46,8 +47,9 @@ const count = String(PRODUCTS.filter((p) => p.inci).length);
         <button type="button" class="verdict-btn" data-act="again"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12a8 8 0 0 1 13.7-5.6L20 8.5M20 4v4.5h-4.5M20 12a8 8 0 0 1-13.7 5.6L4 15.5M4 20v-4.5h4.5"/></svg>{u.again}</button>
       </div>
     </div>
+    <ResultApp lang={lang} tool={tool} title={s.ctaH} />
     <div class="flags" hidden><h3>{s.flagged}</h3><div class="flag-groups"></div></div>
     <details class="all-rows"><summary><span></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><ul></ul></details>
-    <AppCard lang={lang} title={s.ctaH} text={s.ctaP} />
+    {tool === 'comedogenic' ? <AppCard lang={lang} title={s.ctaH} text={s.ctaP} /> : <AppCard lang={lang} />}
   </div>
 </section>

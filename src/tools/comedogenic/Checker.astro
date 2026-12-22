@@ -5,7 +5,7 @@ import { EXAMPLE, STRINGS } from './strings';
 interface Props { lang: Lang }
 const { lang } = Astro.props;
 ---
-<InciForm id="checker" lang={lang} strings={STRINGS[lang]} example={EXAMPLE} />
+<InciForm id="checker" tool="comedogenic" lang={lang} strings={STRINGS[lang]} example={EXAMPLE} />
 
 <script>
   import { fill, mountInciTool, type Item } from '../ui';

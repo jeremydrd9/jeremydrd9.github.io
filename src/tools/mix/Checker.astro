@@ -1,6 +1,7 @@
 ---
 import type { Lang } from '../../consts';
 import AppCard from '../../components/AppCard.astro';
+import ResultApp from '../../components/ResultApp.astro';
 import { ACTIVES, EXAMPLE } from './rules';
 import { STRINGS } from './strings';
 interface Props { lang: Lang }
@@ -21,8 +22,9 @@ const s = STRINGS[lang];
   </form>
   <div class="tool-out" aria-live="polite" hidden>
     <div class="verdict"><h2 class="verdict-h"></h2><p class="verdict-p"></p><div class="verdict-pills"></div></div>
+    <ResultApp lang={lang} tool="mix" title={s.ctaH} />
     <div class="flags"><h3>{s.pairs}</h3><ul></ul></div>
-    <AppCard lang={lang} title={s.ctaH} text={s.ctaP} />
+    <AppCard lang={lang} />
   </div>
 </section>
 
