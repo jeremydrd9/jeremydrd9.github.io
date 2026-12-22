@@ -1,0 +1,35 @@
+---
+import Article from '../../../layouts/Article.astro';
+import { entryLang, entryUrl, published } from '../../../lib/content';
+
+export async function getStaticPaths() { return [{ params: { lang: undefined } }]; }
+const pages = (await published('is-it-acne')).filter((x) => entryLang(x) === 'en').sort((a, b) => a.data.title.localeCompare(b.data.title));
+const dates = pages.map((x) => +x.data.updated).sort();
+const url = '/is-it-acne/';
+const rows = [
+  { name: 'Cold sore', sign: 'Tingles first, then a cluster of small blisters that crust', where: 'On or around the lips', key: 'pimple-vs-cold-sore' },
+  { name: 'Milia', sign: 'Tiny, hard, pearly white beads that do not squeeze out', where: 'Eyelids, cheeks, forehead', key: 'milia-vs-acne' },
+  { name: 'Sebaceous filaments', sign: 'Many small, flat, pale dots, evenly spread', where: 'Nose and centre of the face', key: 'sebaceous-filaments-vs-blackheads' },
+];
+const link = (key: string) => { const e = pages.find((x) => x.data.key === key); if (!e) throw new Error(`Page absente : ${key}`); return entryUrl('is-it-acne', e); };
+const sources = [...new Map(pages.flatMap((x) => x.data.sources).filter((s) => /dermnetnz|nhs\.uk/.test(s.url)).map((s) => [s.url, s])).values()];
+---
+<Article lang="en" path={url} alternates={{ en: url }} kind="guide" title="Is It Acne or Something Else? Common Look-Alikes Compared"
+  description="Not every bump is acne. Compare pimples with cold sores, milia, sebaceous filaments and fungal acne: the signs to look for, and when to see a doctor."
+  h1="Is it acne, or something else?" lead="Not every bump on your face is acne, and acne products do nothing for most look-alikes. Find the description that matches what you see, then read the full comparison."
+  published={new Date(dates[0])} updated={new Date(dates[dates.length - 1])} crumbs={[]} sources={sources}
+  items={pages.map((x) => ({ name: x.data.h1 ?? x.data.title, url: entryUrl('is-it-acne', x) }))}>
+  <h2>What does your bump look like?</h2>
+  <table class="cmp-table is-prose"><thead><tr><th>It could be</th><th>What you see</th><th>Where</th></tr></thead><tbody>
+    <tr><td><strong>Acne</strong></td><td>A mix of blackheads, whiteheads, red bumps and sometimes deep lumps</td><td>Face, chest, back</td></tr>
+    {rows.map((r) => <tr><td><a href={link(r.key)}>{r.name}</a></td><td>{r.sign}</td><td>{r.where}</td></tr>)}
+    <tr><td><a href="/guides/fungal-acne-vs-acne/">Fungal acne</a></td><td>Small bumps that itch and all look alike, no blackheads</td><td>Forehead, hairline, chest, upper back</td></tr>
+  </tbody></table>
+  <h2>Compare them side by side</h2>
+  <ul>{pages.map((x) => <li><a href={entryUrl('is-it-acne', x)}>{x.data.h1 ?? x.data.title}</a>. {x.data.card}</li>)}
+    <li><a href="/guides/fungal-acne-vs-acne/">Fungal acne vs regular acne: how to tell the difference</a>. Itchy bumps that all look alike: ask about yeast.</li></ul>
+  <h2>When to see a doctor</h2>
+  <p>These pages help you describe what you see. They are not a diagnosis. See a doctor if a bump grows, bleeds, changes or does not heal, if it is very painful, if the skin around it is hot and swollen, or if you simply cannot tell. A sore near the eye needs an eye doctor straight away.</p>
+  <h2>If it is acne</h2>
+  <p>The next question is what is behind it. The <a href="/#download">AcneTrack app</a> starts with a face scan and a few questions, then shows the probable causes of your breakouts and a plan. You can also read <a href="/guides/acne-on-chin-forehead-cheeks/">what acne on the chin, forehead and cheeks really means</a>.</p>
+</Article>

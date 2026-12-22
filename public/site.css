@@ -15,6 +15,7 @@
   --peach-deep: #FF9248;
   --peach-soft: #FFEADB;
   --grad: linear-gradient(135deg, #FF9248 0%, #FFC8A2 100%);
+  --grad-btn: linear-gradient(135deg, #FF9248 0%, #FFB27A 100%); /* boutons : même dégradé, arrêté plus tôt pour que le texte blanc reste lisible */
   --ink: #17120F;
   --shadow: 0 1px 2px rgba(27, 23, 20, .04), 0 10px 28px -14px rgba(27, 23, 20, .16);
   --shadow-phone: 0 24px 50px -18px rgba(27, 23, 20, .34), 0 8px 18px -10px rgba(27, 23, 20, .18);
@@ -725,9 +726,9 @@ summary:hover svg { color: var(--peach-deep); }
 .tic svg { width: 34px; height: 34px; }
 .tic-comedogenic { background: #FFF0E4; } .tic-fungal { background: #E9F7EF; } .tic-routine { background: #EAF2FF; } .tic-mix { background: #F3ECFD; }
 .chev { width: 15px; height: 15px; flex: none; transition: transform .22s var(--ease-out); }
-.nav .btn-glow { background: #FF7A2E; box-shadow: none; }
+.nav .btn-glow { background: var(--grad-btn); box-shadow: none; }
 .nav .btn-glow::after { content: none; }
-.nav .btn-glow:hover { background: #F06A1C; filter: none; }
+.nav .btn-glow:hover { background: var(--grad-btn); filter: brightness(.96); }
 .tl { display: flex; align-items: center; gap: 14px; padding: 8px 12px; border-radius: 16px; }
 .tl:hover { background: var(--bg-2); }
 .tl-t { display: flex; flex-direction: column; gap: 2px; min-width: 0; }

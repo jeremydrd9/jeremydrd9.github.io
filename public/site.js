@@ -37,6 +37,48 @@
     q.appendChild(go);
   });
 
+  /* ── Suivi des liens vers les stores ──
+     Au moment du clic, chaque bouton reçoit un nom : les pages gardent des liens propres.
+     L'emplacement est numéroté si une page a plusieurs boutons au même endroit (note, note2).
+     PostHog (store_click) : page exacte + emplacement, donc un nom unique par bouton.
+     Google Play : utm_campaign unique par page et bouton (fr-guides-acne-fongique-note) ; utm_source garde le total du site.
+     App Store : 30 caractères au plus, et Apple masque toute campagne sous 5 premiers téléchargements. Donc un nom par langue
+     et bouton pour l'accueil (web_fr_home_hero), par type de page et bouton ailleurs (web_guides_note).
+     APPLE_PT est l'identifiant de fournisseur du compte. Même valeur dans public/get/index.html. */
+  var APPLE_PT = '127694036';
+  var TYPES = ['tools', 'guides', 'products', 'brands', 'best', 'ingredients', 'mix', 'blog', 'is-it-acne', 'non-comedogenic', 'fungal-acne-safe'];
+  var PLACES = [['.rail', 'rail'], ['.appcard', 'card'], ['.dock', 'dock'], ['.app-note', 'note'], ['.nav', 'menu'], ['.hero', 'hero'], ['#download', 'download'], ['footer', 'footer']];
+  var pageLang = (/^\/([a-z]{2})(?=\/)/.exec(location.pathname) || [])[1] || 'en';
+  var pagePath = location.pathname.replace(/^\/[a-z]{2}(?=\/)/, '').replace(/(index)?\.html$/, '').replace(/^\/|\/$/g, '');
+  function pageType() {
+    if (!pagePath) return 'home';
+    var first = pagePath.split('/')[0];
+    return TYPES.indexOf(first) >= 0 ? first : 'info';
+  }
+  function placeOf(a) {
+    for (var i = 0; i < PLACES.length; i++) if (a.closest(PLACES[i][0])) return PLACES[i][1];
+    return 'page';
+  }
+  function tagStore(e) {
+    var a = e.target && e.target.closest ? e.target.closest('a[href*="apps.apple.com"], a[href*="play.google.com"]') : null;
+    if (!a) return;
+    var u = new URL(a.href), type = pageType(), place = placeOf(a);
+    var n = $$('a[href*="' + u.hostname + '"]').filter(function (x) { return placeOf(x) === place; }).indexOf(a) + 1;
+    if (n > 1) place += n;
+    a.dataset.place = place; a.dataset.type = type; // lus par analytics.js
+    if (u.hostname === 'play.google.com') {
+      var page = pageLang + '-' + (pagePath ? pagePath.replace(/[^a-z0-9]+/gi, '-') : 'home');
+      u.searchParams.set('referrer', 'utm_source=acne-track.com&utm_medium=' + place + '&utm_campaign=' + page + '-' + place);
+    } else {
+      u.searchParams.set('pt', APPLE_PT);
+      u.searchParams.set('ct', 'web_' + (type === 'home' ? pageLang + '_' : '') + type + '_' + place);
+      u.searchParams.set('mt', '8');
+    }
+    a.href = u.href;
+  }
+  // window en capture : passe avant l'écouteur de analytics.js, posé sur document.
+  ['click', 'auxclick', 'contextmenu'].forEach(function (n) { addEventListener(n, tagStore, true); });
+
   $$('.cta').forEach(function (a) {
     if (FUNNEL_URL) a.href = FUNNEL_URL;
     else if (storeHref) { a.href = storeHref; a.target = '_blank'; a.rel = 'noopener'; }

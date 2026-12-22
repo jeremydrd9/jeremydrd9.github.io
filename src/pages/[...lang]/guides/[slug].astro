@@ -3,6 +3,7 @@ import { render } from 'astro:content';
 import Article from '../../../layouts/Article.astro';
 import { localPath } from '../../../consts';
 import { person } from '../../../data/people';
+import { guideImage } from '../../../data/guideImages';
 import { t } from '../../../lib/i18n';
 import { alternatesOf, entryLang, entrySlug, entryUrl, published, readMin } from '../../../lib/content';
 
@@ -26,6 +27,6 @@ const related = d.related
 <Article lang={lang} path={entryUrl('guides', entry)} alternates={alternatesOf('guides', all, d.key)}
   title={d.title} description={d.description} h1={d.h1 ?? d.title} lead={d.lead} published={d.published} updated={d.updated}
   crumbs={[{ name: t(lang, 'c.guides'), url: localPath(lang, '/guides/') }]}
-  author={person(d.author)} sources={d.sources} faq={d.faq} related={related} summary={d.summary} toc={toc} minutes={readMin(entry)}>
+  author={person(d.author)} sources={d.sources} faq={d.faq} related={related} summary={d.summary} toc={toc} minutes={readMin(entry)} image={guideImage(d.key)}>
   <Content />
 </Article>

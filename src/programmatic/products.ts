@@ -180,5 +180,5 @@ export const SOURCES_COMEDO = [
 ];
 export const SOURCES_FUNGAL = [
   { title: 'Growth requirements and lipid metabolism of Pityrosporum orbiculare (1976)', publisher: 'Nazzaro-Porro M et al., Journal of Investigative Dermatology', url: 'https://pubmed.ncbi.nlm.nih.gov/1249447/' },
-  { title: 'Malassezia spp. growth in the presence of cosmetic ingredients (2019)', publisher: 'Dobler D et al., Cosmetics', url: 'https://doi.org/10.3390/cosmetics6030045' },
+  { title: 'Impact of Selected Cosmetic Ingredients on Common Microorganisms of Healthy Human Skin (2019)', publisher: 'Dobler D et al., Cosmetics', url: 'https://doi.org/10.3390/cosmetics6030045' },
 ];

@@ -14,6 +14,10 @@ const { lang, current } = Astro.props;
 const IOS = 'https://apps.apple.com/us/app/acnetrack-your-acne-journey/id6743371480';
 const ANDROID = 'https://play.google.com/store/apps/details?id=com.acnetrack.app';
 
+/* Un QR code par type de page (public/assets/qr/), vers /get/?t=<type> : voir « Suivi des liens » dans public/site.js. */
+const type = current.replace(/^\/[a-z]{2}(?=\/)/, '').split('/')[1];
+const qr = fs.existsSync(path.resolve('public/assets/qr', `${type}.svg`)) ? `/assets/qr/${type}.svg` : '/assets/qr-get.svg';
+
 const video = [`rail-${lang}.mp4`, 'rail-en.mp4'].find((f) => fs.existsSync(path.resolve('public/assets/video', f)));
 const SHOTS = ['dashboard', 'routine', 'product-scan', 'evolution'];
 
@@ -44,7 +48,7 @@ const guideLinks = guides.filter((g) => entryLang(g) === lang)
         {['c.app.b1', 'c.app.b2', 'c.app.b3'].map((k) => <li>{t(lang, k)}</li>)}
       </ul>
       <div class="rail-qr">
-        <img src="/assets/qr-get.svg" width="84" height="84" alt="" decoding="async">
+        <img src={qr} width="84" height="84" alt="" decoding="async">
         <p>{t(lang, 'rail.qr')}</p>
       </div>
       <div class="rail-stores">

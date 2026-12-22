@@ -1,13 +1,13 @@
 ---
-title: "Skincare Routine Builder: Right Order, Morning and Night"
-h1: "Skincare routine builder: your order, morning and night"
+title: "Skincare Routine Order: Free Builder, Morning and Night"
+h1: "Skincare routine order: build yours, morning and night"
 description: "Add your products and get your skincare routine order for morning and night: cleanser, treatment, moisturizer, sunscreen, with the source behind each step."
 lead: "Pick your products and get your skincare routine order for morning and night. Cleanser first, treatment next, then moisturizer, and sunscreen last in the morning, with the source behind each step and a clear note when no official rule exists."
 card: "Add your products and see them in the right order, morning and night, with the source behind each step."
 key: routine-order
 tool: routine
 published: 2026-12-10
-updated: 2026-12-10
+updated: 2026-12-21
 sources:
   - title: "Should I apply my skin care products in a certain order?"
     publisher: "American Academy of Dermatology"

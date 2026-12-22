@@ -12,6 +12,6 @@ export function getStaticPaths() {
 
 export const GET: APIRoute = async ({ props }) => {
   const lang = props.lang as Lang;
-  const extras = { ...(await footerLinks(lang)), labels: { guides: t(lang, 'c.guides'), tools: t(lang, 'c.tools') } };
+  const extras = { ...(await footerLinks(lang)), labels: { guides: t(lang, 'c.guides'), tools: t(lang, 'c.tools'), editorial: t(lang, 'foot.editorial'), method: t(lang, 'foot.method') } };
   return new Response(renderLegacy(props.name as string, lang, extras), { headers: { 'Content-Type': 'text/html; charset=utf-8' } });
 };

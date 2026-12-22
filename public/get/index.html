@@ -12,12 +12,17 @@
   a { display: block; margin: 10px auto; padding: 13px 22px; max-width: 240px; border-radius: 999px; background: #1B1714; color: #fff; text-decoration: none; font-weight: 600; }
 </style>
 <script>
-  /* Lien du QR code de la colonne app : envoie vers le bon store selon le téléphone. */
+  /* Lien du QR code de la colonne app : envoie vers le bon store selon le téléphone.
+     ?t=<type de page> dit quel QR code a été scanné ; même règle de suivi que public/site.js. */
   (function () {
+    var APPLE_PT = '127694036'; // même valeur que dans public/site.js
+    var m = /[?&]t=([a-z]{1,12})(&|$)/.exec(location.search), type = m ? m[1] : 'unknown';
+    var IOS = 'https://apps.apple.com/us/app/acnetrack-your-acne-journey/id6743371480' + (APPLE_PT ? '?pt=' + APPLE_PT + '&ct=web_' + type + '_qr&mt=8' : '');
+    var PLAY = 'https://play.google.com/store/apps/details?id=com.acnetrack.app&referrer=' + encodeURIComponent('utm_source=acne-track.com&utm_medium=qr&utm_campaign=web_' + type);
     var ua = navigator.userAgent || '';
     var ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && 'ontouchend' in document);
-    if (ios) location.replace('https://apps.apple.com/us/app/acnetrack-your-acne-journey/id6743371480');
-    else if (/Android/.test(ua)) location.replace('https://play.google.com/store/apps/details?id=com.acnetrack.app');
+    if (ios) location.replace(IOS);
+    else if (/Android/.test(ua)) location.replace(PLAY);
   })();
 </script>
 </head>

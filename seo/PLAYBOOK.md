@@ -79,11 +79,25 @@ Les 17 langues du site sont ouvertes au contenu. Les 4 outils existent dans les 
 
 86 pages produit, 35 marques, 6 classements, en anglais, générés par `src/programmatic/products.ts` à partir de `src/tools/products/data-{a,b,c}.json`. Modèle : Lovi (voir `seo/research/lovi-trafic-2026-12-11.md`). **N'ajoute ni produit ni langue à l'annuaire** sans feu vert de Jérémy : on mesure d'abord ce lot dans la Search Console (impressions des URL /products/, /brands/, /best/). Jamais d'avis, de note étoilée ou de citation inventés.
 
+## Rubrique « acné ou autre chose ? » (21 déc 2026, plan Pushrank type 11)
+
+- `/is-it-acne/<slug>/`, anglais seulement : `src/content/is-it-acne/en/`. Même forme qu'un guide, plus `card` (une phrase de signes). La page d'accueil de la rubrique a un tableau écrit à la main dans `src/pages/[...lang]/is-it-acne/index.astro` : y ajouter une ligne par nouvelle page.
+- Toujours : renvoi vers un médecin, « pas un diagnostic », et l'app ne reconnaît pas ces maladies (l'écrire).
+- Pas de dermatite périorale, orgelet, rosacée ni fiche traitement tant qu'aucun relecteur médical n'est confirmé.
+- Pas de traduction avant des impressions dans la Search Console.
+
+## Listes filtrées et plan de site (21 déc 2026, feu vert de Jérémy)
+
+- `/non-comedogenic/<catégorie>/` et `/fungal-acne-safe/<catégorie>/` : 5 listes en anglais, code dans `src/programmatic/lists.ts` (règle, textes) et `src/components/FilteredList.astro` (page). Une liste existe à partir de 6 produits retenus. Pas de nouvelle liste ni de nouvelle langue avant que la Search Console montre des impressions sur celles-ci. Aucun lien d'affiliation.
+- Les chiffres du guide `fungal-acne-safe-products` (14 hydratants sur 16, 6 solaires sur 8, 10 nettoyants sur 30) sont écrits à la main dans 3 langues : à recompter si la base de produits ou `src/tools/fungal/rules.ts` change.
+- `/sitemap.xml` est un index. Chaque type de page et chaque langue a son fichier, `/sitemaps/<type>-<langue>.xml` (code : `src/lib/sitemap.ts`). Pour compter les adresses, additionner ces fichiers.
+
 ## Blog Pushrank (branché le 12 déc 2026)
 
 Pushrank publie ses articles par webhook : la fonction Supabase `pushrank-webhook` (code dans `pushrank/`, tests `npm run test:pushrank`) écrit `src/content/blog/<id>.json` et `public/blog/<id>.<ext>` par un commit direct sur main, et le site se reconstruit. Conséquences pour toi :
 - **Avant chaque `git push`, fais `git pull --rebase --autostash origin main`** : Pushrank a pu pousser entre-temps.
 - **Ne modifie jamais `src/content/blog/` à la main** : la prochaine mise à jour depuis Pushrank écraserait ta modification. Un problème dans un article se signale à Jérémy dans `seo/LOG.md`.
+- Les 51 sujets du plan Pushrank (décembre 2026) sont réservés au blog : statut `pushrank` dans `seo/backlog.json`. Ne les écris pas et ne les remets pas en `todo` sans demande de Jérémy.
 - Avant d'écrire un guide, regarde si un article du blog traite déjà la même requête : si oui, choisis un autre sujet ou signale le doublon à Jérémy, ne publie pas deux pages sur la même requête.
 - La fonction refuse les promesses interdites (même liste que `scripts/check-content.mjs`) et remplace les tirets longs ; elle ne contrôle ni les sources ni le mot « scan ».
 
@@ -106,6 +120,17 @@ Pushrank publie ses articles par webhook : la fonction Supabase `pushrank-webhoo
 6. **Fichiers.** Un fichier par langue dans `src/content/guides/<langue>/<slug>.md`, même `key` dans les trois. Slug dans la langue, calqué sur la recherche. Titre de 65 caractères au plus, description de 70 à 165. Les titres des sources sont les titres exacts.
 7. **Publier.** `npm run build`, puis `npm run check:mobile` (toutes les pages à 375 px ; le déploiement est bloqué s'il échoue, corrige la page au lieu de contourner), puis `git add -A ':!.DS_Store'`, commit en anglais (`feat: guide, <sujet> (EN/FR/DE)`, terminé par la ligne `Co-Authored-By: Claude <noreply@anthropic.com>`), `git pull --rebase --autostash origin main`, `git push origin main`. Attends la fin du déploiement (`gh run watch`) et vérifie que les adresses répondent 200.
 8. **Tracer.** Dans `seo/backlog.json`, passe le sujet à `done` avec la date et les adresses. Ajoute trois lignes à `seo/LOG.md` : date, ce qui est publié, ce qui est resté sans source.
+
+### Image du guide
+
+Choix de Jérémy du 18 déc 2026. Une image par guide, la même dans toutes les langues : carte de la liste, haut de l'article et partage.
+
+- **On comprend le sujet sans lire le titre.** L'image montre la question du guide, pas une cause citée au milieu (refusé : un casque de vélo pour les boutons au menton). Test : cache le titre, demande-toi de quoi parle l'image.
+- **Une personne adulte, un geste, un fond uni** de la palette (vert sauge, pêche, crème). Soleil direct venu d'en haut à gauche, peau réelle avec pores et grains de beauté, rien d'autre dans le cadre. Varie les personnes et les fonds d'un guide à l'autre.
+- **Jamais de fausse acné** ni de maladie générée : les boutons se suggèrent par des patchs blancs, la démangeaison par une main qui gratte. Jamais de marque, de texte, de médecin, ni de vraie personne retouchée.
+- **Image générée : `ai: true`.** La mention « Image d'illustration générée par IA » est prête dans les 17 langues mais masquée à la demande de Jérémy (`SHOW_CREDIT` dans `src/data/guideImages.ts`). Ces visages ne vont jamais à côté d'un avis, d'un avant/après ou d'un résultat de l'app.
+- **Fichiers** dans `public/assets/guides/` : `<nom>.webp` (1200 × 630), `<nom>-640.webp` (640 × 336), `<nom>.jpg` (1200 × 630, partage), 150 Ko au plus chacun. Puis une entrée par `key` dans `src/data/guideImages.ts`, avec le texte alternatif dans chaque langue du guide.
+- Sans outil pour créer l'image, publie le guide sans elle (la page s'affiche correctement) et note dans `seo/LOG.md` qu'elle manque.
 
 Un guide par exécution. Si le temps manque, mieux vaut un guide en `draft: true` qu'un guide bâclé en ligne.
 

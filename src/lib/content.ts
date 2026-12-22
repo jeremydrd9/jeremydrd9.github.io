@@ -2,7 +2,7 @@ import { getCollection, type CollectionEntry } from 'astro:content';
 import { LANGS, localPath, type Lang } from '../consts';
 import { TOOL_ORDER } from '../i18n/toolnav';
 
-type Name = 'guides' | 'tools' | 'pages';
+type Name = 'guides' | 'tools' | 'pages' | 'is-it-acne';
 export const entryLang = (e: { id: string }) => e.id.split('/')[0] as Lang;
 export const entrySlug = (e: { id: string }) => e.id.split('/').slice(1).join('/');
 
@@ -40,7 +40,10 @@ export const blogUrl = (p: { data: { lang: Lang; slug: string } }) => localPath(
 export async function footerLinks(lang: Lang) {
   const [guides, tools] = [await published('guides'), await published('tools')];
   const blog = await blogPosts();
+  const pages = await published('pages');
+  const page = (key: string) => { const e = pages.find((x) => x.data.key === key && entryLang(x) === lang); return e ? entryUrl('pages', e) : null; };
   return {
+    editorial: page('editorial-policy'), method: page('methodology'),
     blog: blog.some((p) => p.data.lang === lang) ? localPath(lang, '/blog/') : null,
     guides: guides.some((g) => entryLang(g) === lang) ? localPath(lang, '/guides/') : null,
     tools: tools.some((x) => entryLang(x) === lang) ? localPath(lang, '/tools/') : null,

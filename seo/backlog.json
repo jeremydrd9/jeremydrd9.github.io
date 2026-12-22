@@ -1,5 +1,5 @@
 {
-  "note": "File de sujets des guides. Ordre = priorité. Statuts : todo, doing, done, draft. Voir seo/PLAYBOOK.md. Champ semrush (10 déc 2026) : {pays: [recherches par mois, difficulté sur 100, requête si différente]}. Ordre refait le 10 déc 2026 : volume élevé et difficulté sous 30 d abord. Champ langs_with_demand (étude multi-pays du 10 déc 2026, seo/research/markets/SYNTHESE.md) : pays où le sujet a un volume ; une version n est écrite que dans les langues ouvertes (voir PLAYBOOK).",
+  "note": "File de sujets des guides. Ordre = priorité. Statuts : todo, doing, done, draft, pushrank (sujet laissé au blog Pushrank). Voir seo/PLAYBOOK.md. Champ semrush (10 déc 2026) : {pays: [recherches par mois, difficulté sur 100, requête si différente]}. Ordre refait le 10 déc 2026 : volume élevé et difficulté sous 30 d abord. Champ langs_with_demand (étude multi-pays du 10 déc 2026, seo/research/markets/SYNTHESE.md) : pays où le sujet a un volume ; une version n est écrite que dans les langues ouvertes (voir PLAYBOOK).",
   "guides": [
     {
       "key": "purging-vs-breakout",
@@ -82,9 +82,41 @@
       ]
     },
     {
+      "key": "fungal-acne-safe-products",
+      "topic": "Fungal acne safe moisturizer, sunscreen and cleanser: how to read the label and which ingredients matter",
+      "queries": "fungal acne safe moisturizer; fungal acne safe sunscreen; fungal acne safe cleanser; fungal acne safe face wash; what ingredients to avoid fungal acne; crème acné fongique; fungal akne creme",
+      "cluster": "tool",
+      "status": "done",
+      "semrush": {
+        "us": [
+          3600,
+          18,
+          "fungal acne safe moisturizer"
+        ],
+        "us2": [
+          880,
+          6,
+          "fungal acne safe sunscreen"
+        ],
+        "us3": [
+          480,
+          4,
+          "fungal acne safe cleanser"
+        ]
+      },
+      "langs_with_demand": "us 3600+880+480+480 ; suggestions nettes en fr et de (volumes à vérifier) ; uk 260",
+      "note": "Ajouté en tête le 20 déc 2026 (revue hebdo) : l'outil acné fongique est la 2e page du site (2 430 impressions, 28 clics, position 8,4) et « fungal acne checker » la 1re recherche hors marque (1 252 impressions, 15 clics). Volumes : seo/research/markets/all.csv. Le guide fungal-acne-vs-acne traite « comment reconnaître », celui-ci traite « quoi mettre sur la peau » : lier les deux, ne pas répéter. Pas de classement « meilleur produit », 3 produits nommés au plus. Écrire que l'efficacité de ces produits sur des gens n'a pas d'étude, sauf si une source lue dit autre chose.",
+      "done": "2026-12-21",
+      "urls": [
+        "/guides/fungal-acne-safe-products/",
+        "/fr/guides/creme-acne-fongique/",
+        "/de/guides/fungal-akne-creme/"
+      ]
+    },
+    {
       "key": "non-comedogenic-products",
       "topic": "Non-comedogenic sunscreen, makeup, moisturizer: what the label means and how to check",
-      "queries": "non comedogenic spf; non comedogenic makeup; non comedogenic moisturizers for acne; fond de teint non comédogène; nicht komedogene gesichtscreme",
+      "queries": "non comedogenic spf; non comedogenic makeup; non comedogenic moisturizers for acne; fond de teint non comédogène; nicht komedogene gesichtscreme; non comedogenic meaning; comedogenic meaning",
       "cluster": "tool",
       "status": "todo",
       "semrush": {
@@ -94,60 +126,33 @@
         ]
       },
       "langs_with_demand": "us 8100+4400+2900, fr 2200, de 1600, it 720, br 720",
-      "note": "Monté en tête le 17 déc 2026 (revue hebdo) : l'outil comédogène reçoit des impressions dans 6 langues (EN 412 à la position 29,7 ; ES 204 et 8 clics à la position 10 ; IT, PT, FI, DE) et « pore clogging ingredients checker » donne 2 clics. Guide relié à l'outil. Relié à l outil comédogène. Pas de classement « meilleur produit »."
+      "note": "Monté en tête le 17 déc 2026 (revue hebdo) : l'outil comédogène reçoit des impressions dans 6 langues (EN 412 à la position 29,7 ; ES 204 et 8 clics à la position 10 ; IT, PT, FI, DE) et « pore clogging ingredients checker » donne 2 clics. Guide relié à l'outil. Relié à l outil comédogène. Pas de classement « meilleur produit ». Le 20 déc 2026 : le sujet non-comedogenic-meaning y est fusionné (même requête), commencer par la définition."
     },
     {
       "key": "acne-scan-explained",
       "topic": "How an AI acne face scan works and its limits (only features listed in the PLAYBOOK, never 'photo')",
       "queries": "how acne face scanning works; AI acne scanner app",
       "cluster": "app",
-      "status": "todo",
+      "status": "done",
       "source": "pushrank",
-      "note": "Monté le 13 déc 2026 (revue hebdo) : « acne app » 172 impressions (position 8,4) et « acne scanner » 26 impressions (position 16) sans page dédiée."
-    },
-    {
-      "key": "creatine-acne",
-      "topic": "Does creatine cause acne",
-      "queries": "does creatine cause acne",
-      "cluster": "sport",
-      "status": "todo",
-      "semrush": {
-        "us": [
-          3600,
-          16
-        ]
-      }
-    },
-    {
-      "key": "closed-comedones",
-      "topic": "Closed comedones: what they are and how to get rid of them",
-      "queries": "how to get rid of closed comedones; closed comedones; microkystes; unterlagerungen",
-      "cluster": "types",
-      "status": "todo",
-      "semrush": {
-        "us": [
-          2900,
-          31
-        ],
-        "fr": [
-          480,
-          13,
-          "microkystes"
-        ],
-        "de": [
-          170,
-          9,
-          "unterlagerungen"
-        ]
-      },
-      "langs_with_demand": "kr 9900, uk 6600 (KD 22), pl 5400, us 2900, it 2400, es 1600, de 1300, fr 480"
+      "note": "Monté le 13 déc 2026 (revue hebdo) : « acne app » 172 impressions (position 8,4) et « acne scanner » 26 impressions (position 16) sans page dédiée. Le 20 déc 2026 : « acne scan » 68 impressions (position 10,1) et « acne scanner » 68 (15,6), 1 clic chacune.",
+      "done": "2026-12-21",
+      "urls": [
+        "/guides/acne-scanner-app-accuracy/",
+        "/fr/guides/scanner-acne-fiabilite/",
+        "/cs/guides/analyza-pleti-presnost/",
+        "/da/guides/hudanalyse-app-palidelighed/",
+        "/de/guides/hautanalyse-app-genauigkeit/",
+        "/it/guides/app-analisi-pelle-acne-affidabilita/",
+        "/nl/guides/huidanalyse-app-betrouwbaarheid/"
+      ]
     },
     {
       "key": "hormonal-acne",
       "topic": "Hormonal acne: signs, causes and what helps",
       "queries": "hormonal acne",
       "cluster": "hormones",
-      "status": "todo",
+      "status": "pushrank",
       "source": "pushrank",
       "semrush": {
         "us": [
@@ -164,7 +169,46 @@
         ]
       },
       "langs_with_demand": "pl 4400 (KD 15), br 2900 (22), fi 1300, ro 1000, cz 1000, nl 880, se 720 ; attendre en en/de/fr (KD 48 à 77)",
-      "note": "Monté le 17 déc 2026 (revue hebdo) : le guide menton, front, joues reçoit 358 impressions en DE (position 10,6) et « boutons sur le menton signification femme » 1 clic en FR. Écrire d'abord pl, pt (KD bas), en/de/fr ensuite."
+      "note": "Monté le 17 déc 2026 (revue hebdo) : le guide menton, front, joues reçoit 358 impressions en DE (position 10,6) et « boutons sur le menton signification femme » 1 clic en FR. Écrire d'abord pl, pt (KD bas), en/de/fr ensuite. Placé 4e le 20 déc 2026 : le guide menton, front, joues en portugais reçoit 763 impressions et 6 clics (position 8,7). Réservé le 21 déc 2026 : article 2 du plan Pushrank (blog, anglais). Ne pas écrire ici, sinon deux pages sur la même recherche."
+    },
+    {
+      "key": "creatine-acne",
+      "topic": "Does creatine cause acne",
+      "queries": "does creatine cause acne",
+      "cluster": "sport",
+      "status": "pushrank",
+      "semrush": {
+        "us": [
+          3600,
+          16
+        ]
+      },
+      "note": "Réservé le 21 déc 2026 : article 39 du plan Pushrank (blog, anglais). Ne pas écrire ici, sinon deux pages sur la même recherche."
+    },
+    {
+      "key": "closed-comedones",
+      "topic": "Closed comedones: what they are and how to get rid of them",
+      "queries": "how to get rid of closed comedones; closed comedones; microkystes; unterlagerungen",
+      "cluster": "types",
+      "status": "pushrank",
+      "semrush": {
+        "us": [
+          2900,
+          31
+        ],
+        "fr": [
+          480,
+          13,
+          "microkystes"
+        ],
+        "de": [
+          170,
+          9,
+          "unterlagerungen"
+        ]
+      },
+      "langs_with_demand": "kr 9900, uk 6600 (KD 22), pl 5400, us 2900, it 2400, es 1600, de 1300, fr 480",
+      "note": "Réservé le 21 déc 2026 : article 10 du plan Pushrank (blog, anglais). Ne pas écrire ici, sinon deux pages sur la même recherche."
     },
     {
       "key": "tretinoin-timeline",
@@ -198,15 +242,16 @@
       "topic": "Back acne: causes and what works",
       "queries": "acné dans le dos; pickel am rücken; brufoli sulla schiena; espinhas nas costas; trądzik na plecach; granos en la espalda",
       "cluster": "zone",
-      "status": "todo",
-      "langs_with_demand": "br 5400 (KD 22), mx 4400 (39), de 3600 (30), it 2400 (17), pl 2400 (14), fr 1900 (17), se 880 ; us trop dur (KD 47)"
+      "status": "pushrank",
+      "langs_with_demand": "br 5400 (KD 22), mx 4400 (39), de 3600 (30), it 2400 (17), pl 2400 (14), fr 1900 (17), se 880 ; us trop dur (KD 47)",
+      "note": "Réservé le 21 déc 2026 : article 21 du plan Pushrank (blog, anglais). Ne pas écrire ici, sinon deux pages sur la même recherche."
     },
     {
       "key": "stress-acne",
       "topic": "Does stress cause acne",
       "queries": "does stress cause acne",
       "cluster": "lifestyle",
-      "status": "todo",
+      "status": "pushrank",
       "semrush": {
         "us": [
           1900,
@@ -217,14 +262,15 @@
           13,
           "stress pickel"
         ]
-      }
+      },
+      "note": "Réservé le 21 déc 2026 : article 26 du plan Pushrank (blog, anglais). Ne pas écrire ici, sinon deux pages sur la même recherche."
     },
     {
       "key": "cystic-acne",
       "topic": "Cystic acne: what it is, what works, when to see a doctor",
       "queries": "acné kystique; zystische akne; cystic acne",
       "cluster": "types",
-      "status": "todo",
+      "status": "pushrank",
       "semrush": {
         "fr": [
           1900,
@@ -235,7 +281,7 @@
           16
         ]
       },
-      "note": "Priorité FR et DE, où la difficulté est basse. EN seulement si les suggestions donnent un angle précis."
+      "note": "Priorité FR et DE, où la difficulté est basse. EN seulement si les suggestions donnent un angle précis. Réservé le 21 déc 2026 : article 4 du plan Pushrank (blog, anglais). Ne pas écrire ici, sinon deux pages sur la même recherche."
     },
     {
       "key": "salicylic-acid-cause-acne",
@@ -250,6 +296,14 @@
         ]
       },
       "langs_with_demand": "anglais seulement"
+    },
+    {
+      "key": "beef-tallow-acne",
+      "topic": "Does beef tallow cause acne",
+      "queries": "does beef tallow cause acne; is tallow good for acne; does tallow cause breakouts; is tallow comedogenic",
+      "cluster": "products",
+      "status": "todo",
+      "note": "Ajouté le 20 déc 2026 (revue hebdo) : 10 suggestions Google US sur « does tallow cause acne » et 10 sur « is tallow good for acne ». Volume Semrush non vérifié (plus d'unités API)."
     },
     {
       "key": "azelaic-acid-timeline",
@@ -277,9 +331,9 @@
       "topic": "Acne scars or marks: how to tell and what works",
       "queries": "cicatrices de acné; blizny po trądziku; akne ärr; cicatrici acne; akne narben",
       "cluster": "type",
-      "status": "todo",
+      "status": "pushrank",
       "langs_with_demand": "mx 2400, pl 2400 (17), de 1900 (30), fr 1600 (30), se 1300 (11), it 1000 (16), br 1000 (13) ; us trop dur (KD 77)",
-      "note": "Fusionne avec scars-vs-hyperpigmentation pour l anglais."
+      "note": "Fusionne avec scars-vs-hyperpigmentation pour l anglais. Réservé le 21 déc 2026 : article 14 et 16 du plan Pushrank (blog, anglais). Ne pas écrire ici, sinon deux pages sur la même recherche."
     },
     {
       "key": "salicylic-acid-timeline",
@@ -337,13 +391,14 @@
       "topic": "Does sugar cause acne (glycemic index)",
       "queries": "does sugar cause acne",
       "cluster": "food",
-      "status": "todo",
+      "status": "pushrank",
       "semrush": {
         "us": [
           3600,
           39
         ]
-      }
+      },
+      "note": "Réservé le 21 déc 2026 : article 25 du plan Pushrank (blog, anglais). Ne pas écrire ici, sinon deux pages sur la même recherche."
     },
     {
       "key": "niacinamide-timeline",
@@ -401,9 +456,9 @@
       "topic": "Skincare routine for acne-prone skin (step by step, links the routine order tool)",
       "queries": "skincare routine for acne prone skin; skincare routine for acne; how to build an acne skincare routine",
       "cluster": "routine",
-      "status": "todo",
+      "status": "pushrank",
       "source": "pushrank",
-      "note": "base possible : brouillon Pushrank seo/pushrank-drafts/"
+      "note": "base possible : brouillon Pushrank seo/pushrank-drafts/ Réservé le 21 déc 2026 : article 15 du plan Pushrank (blog, anglais). Ne pas écrire ici, sinon deux pages sur la même recherche."
     },
     {
       "key": "acne-causes",
@@ -419,49 +474,47 @@
       "topic": "Acne scars vs hyperpigmentation (PIH, PIE): how to tell",
       "queries": "acne scars vs hyperpigmentation",
       "cluster": "condition",
-      "status": "todo",
-      "source": "pushrank"
+      "status": "pushrank",
+      "source": "pushrank",
+      "note": "Réservé le 21 déc 2026 : article 14 du plan Pushrank (blog, anglais). Ne pas écrire ici, sinon deux pages sur la même recherche."
     },
     {
       "key": "dairy-milk-acne",
       "topic": "Does milk / dairy cause acne",
       "queries": "does milk cause acne; does dairy cause acne",
       "cluster": "food",
-      "status": "todo",
+      "status": "pushrank",
       "semrush": {
         "us": [
           1900,
           51
         ]
-      }
-    },
-    {
-      "key": "non-comedogenic-meaning",
-      "topic": "What non-comedogenic really means",
-      "queries": "non comedogenic meaning",
-      "cluster": "products",
-      "status": "todo"
+      },
+      "note": "Réservé le 21 déc 2026 : article 24 du plan Pushrank (blog, anglais). Ne pas écrire ici, sinon deux pages sur la même recherche."
     },
     {
       "key": "sweat-working-out-acne",
       "topic": "Does sweat / working out cause acne",
       "queries": "does sweat cause acne; does working out cause acne",
       "cluster": "sport",
-      "status": "todo"
+      "status": "pushrank",
+      "note": "Réservé le 21 déc 2026 : article 36 du plan Pushrank (blog, anglais). Ne pas écrire ici, sinon deux pages sur la même recherche."
     },
     {
       "key": "birth-control-acne",
       "topic": "Does birth control cause or help acne",
       "queries": "does birth control cause acne",
       "cluster": "hormones",
-      "status": "todo"
+      "status": "pushrank",
+      "note": "Réservé le 21 déc 2026 : article 27 du plan Pushrank (blog, anglais). Ne pas écrire ici, sinon deux pages sur la même recherche."
     },
     {
       "key": "coffee-acne",
       "topic": "Does coffee cause acne",
       "queries": "does coffee cause acne",
       "cluster": "food",
-      "status": "todo"
+      "status": "pushrank",
+      "note": "Réservé le 21 déc 2026 : article 34 du plan Pushrank (blog, anglais). Ne pas écrire ici, sinon deux pages sur la même recherche."
     },
     {
       "key": "niacinamide-breakouts",
@@ -482,14 +535,16 @@
       "topic": "Does alcohol cause acne",
       "queries": "does alcohol cause acne",
       "cluster": "lifestyle",
-      "status": "todo"
+      "status": "pushrank",
+      "note": "Réservé le 21 déc 2026 : article 50 du plan Pushrank (blog, anglais). Ne pas écrire ici, sinon deux pages sur la même recherche."
     },
     {
       "key": "testosterone-acne",
       "topic": "Does testosterone cause acne",
       "queries": "does testosterone cause acne",
       "cluster": "hormones",
-      "status": "todo"
+      "status": "pushrank",
+      "note": "Réservé le 21 déc 2026 : article 47 du plan Pushrank (blog, anglais). Ne pas écrire ici, sinon deux pages sur la même recherche."
     },
     {
       "key": "smoking-vaping-acne",
@@ -520,7 +575,8 @@
       "topic": "Do biotin and vitamin B12 cause acne",
       "queries": "does biotin cause acne; does vitamin b12 cause acne",
       "cluster": "supplements",
-      "status": "todo"
+      "status": "pushrank",
+      "note": "Réservé le 21 déc 2026 : article 38 du plan Pushrank (blog, anglais). Ne pas écrire ici, sinon deux pages sur la même recherche."
     },
     {
       "key": "eggs-acne",
@@ -534,21 +590,24 @@
       "topic": "Does chocolate cause acne",
       "queries": "does chocolate cause acne",
       "cluster": "food",
-      "status": "todo"
+      "status": "pushrank",
+      "note": "Réservé le 21 déc 2026 : article 35 du plan Pushrank (blog, anglais). Ne pas écrire ici, sinon deux pages sur la même recherche."
     },
     {
       "key": "pcos-acne",
       "topic": "Does PCOS cause acne",
       "queries": "does pcos cause acne",
       "cluster": "hormones",
-      "status": "todo"
+      "status": "pushrank",
+      "note": "Réservé le 21 déc 2026 : article 32 du plan Pushrank (blog, anglais). Ne pas écrire ici, sinon deux pages sur la même recherche."
     },
     {
       "key": "shaving-acne",
       "topic": "Does shaving cause acne",
       "queries": "does shaving cause acne",
       "cluster": "habits",
-      "status": "todo"
+      "status": "pushrank",
+      "note": "Réservé le 21 déc 2026 : article 41 du plan Pushrank (blog, anglais). Ne pas écrire ici, sinon deux pages sur la même recherche."
     },
     {
       "key": "hair-products-dandruff-acne",
@@ -578,6 +637,32 @@
       "cluster": "lifestyle",
       "status": "todo",
       "source": "pushrank"
+    },
+    {
+      "key": "salicylic-acid-vs-benzoyl-peroxide",
+      "topic": "Salicylic acid or benzoyl peroxide: which for your acne",
+      "queries": "salicylic acid or benzoyl peroxide; acide salicylique ou peroxyde de benzoyle",
+      "cluster": "ingredient",
+      "status": "done",
+      "source": "pushrank",
+      "done": "2026-12-21",
+      "urls": [
+        "/guides/salicylic-acid-vs-benzoyl-peroxide/",
+        "/fr/guides/acide-salicylique-ou-peroxyde-de-benzoyle/",
+        "/da/guides/salicylsyre-eller-benzoylperoxid/",
+        "/de/guides/salicylsaeure-oder-benzoylperoxid/",
+        "/el/guides/salicylic-acid-vs-benzoyl-peroxide/",
+        "/es/guides/acido-salicilico-o-peroxido-de-benzoilo/",
+        "/he/guides/salicylic-acid-vs-benzoyl-peroxide/",
+        "/it/guides/acido-salicilico-o-perossido-di-benzoile/",
+        "/ko/guides/salicylic-acid-vs-benzoyl-peroxide/",
+        "/nb/guides/salisylsyre-eller-benzoylperoksid/",
+        "/nl/guides/salicylzuur-of-benzoylperoxide/",
+        "/pl/guides/kwas-salicylowy-czy-nadtlenek-benzoilu/",
+        "/pt/guides/acido-salicilico-ou-peroxido-de-benzoila/",
+        "/ro/guides/acid-salicilic-sau-peroxid-de-benzoil/",
+        "/sv/guides/salicylsyra-eller-bensoylperoxid/"
+      ]
     }
   ],
   "later": [

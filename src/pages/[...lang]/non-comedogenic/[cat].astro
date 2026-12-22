@@ -1,0 +1,7 @@
+---
+import FilteredList from '../../../components/FilteredList.astro';
+import { LISTS } from '../../../programmatic/lists';
+export async function getStaticPaths() { return LISTS.filter((l) => l.kind === 'pore').map((l) => ({ params: { lang: undefined, cat: l.slug }, props: { l } })); }
+const { l } = Astro.props;
+---
+<FilteredList l={l} />

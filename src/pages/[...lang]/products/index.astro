@@ -1,6 +1,7 @@
 ---
 import Article from '../../../layouts/Article.astro';
 import ProductCards from '../../../components/ProductCards.astro';
+import { LISTS, listUrl } from '../../../programmatic/lists';
 import { BRANDS, LIVE_CATS, PRODUCTS, PUBLISHED, UPDATED, fitOf, SOURCES_COMEDO, brandUrl, catProducts, catUrl } from '../../../programmatic/products';
 
 export async function getStaticPaths() { return [{ params: { lang: undefined } }]; }
@@ -21,6 +22,8 @@ const all = [...PRODUCTS].sort((a, b) => fitOf(b) - fitOf(a) || +!!b.photo - +!!
   <ProductCards items={all} eager={3} />
   <h2>Best products by type</h2>
   <ul class="poplinks">{LIVE_CATS.map((c) => <li><a href={catUrl(c)}>{c.h1} ({catProducts(c).length})</a></li>)}</ul>
+  <h2>Lists by ingredient check</h2>
+  <ul class="poplinks">{LISTS.map((l) => <li><a href={listUrl(l)}>{l.h1.replace(', checked by ingredient', '')}</a></li>)}</ul>
   <h2>By brand</h2>
   <ul class="poplinks">{BRANDS.map((b) => <li><a href={brandUrl(b.key)}>{b.name} ({b.products.length})</a></li>)}</ul>
   <script is:inline>

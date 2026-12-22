@@ -9,6 +9,7 @@ import { SITE, localPath, type Lang } from '../consts';
 import People from '../components/People.astro';
 import { personUrl, type Person } from '../data/people';
 import { t } from '../lib/i18n';
+import { CREDIT, SHOW_CREDIT, type guideImage } from '../data/guideImages';
 interface Crumb { name: string; url: string }
 interface Props {
   lang: Lang; path: string; alternates: Partial<Record<Lang, string>>;
@@ -27,8 +28,12 @@ interface Props {
   tool?: ToolKey; sub?: string;
   /** Page visible mais hors de Google (contenu trop mince). */
   noindex?: boolean;
+  /** Guides : image du haut de l'article, aussi utilisée au partage et dans les données structurées. */
+  image?: ReturnType<typeof guideImage>;
+  /** Listes de produits : éléments déclarés dans les données structurées (ItemList). */
+  items?: { name: string; url: string }[];
 }
-const { lang, path, alternates, title, description, h1, lead, published, updated, crumbs, author, sources = [], faq = [], related = [], kind = 'guide', disclaimer, summary = [], toc = [], minutes, tool, sub, noindex = false } = Astro.props;
+const { lang, path, alternates, title, description, h1, lead, published, updated, crumbs, author, sources = [], faq = [], related = [], kind = 'guide', disclaimer, summary = [], toc = [], minutes, tool, sub, noindex = false, image, items = [] } = Astro.props;
 const guide = kind !== 'page';
 const url = SITE + path;
 const org = { '@type': 'Organization', '@id': SITE + '/#organization', name: 'AcneTrack', url: SITE + '/' };
@@ -40,20 +45,27 @@ const jsonLd: object[] = [
   { '@context': 'https://schema.org', '@type': kind === 'guide' ? 'Article' : kind === 'tool' ? 'WebApplication' : 'WebPage',
     ...(kind === 'tool' ? { applicationCategory: 'HealthApplication', operatingSystem: 'Any', isAccessibleForFree: true, offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' } } : { headline: h1 }), name: kind === 'tool' ? h1 : title, description, url, inLanguage: lang,
     mainEntityOfPage: url, datePublished: published.toISOString().slice(0, 10), dateModified: updated.toISOString().slice(0, 10),
+    ...(image ? { image: image.share } : {}),
     author: author ? ld(author) : org, publisher: org,
     ...(summary.length ? { abstract: summary.join(' ') } : {}),
     ...(sources.length ? { citation: sources.map((s) => s.url) } : {}) },
 ];
+if (items.length) jsonLd.push({ '@context': 'https://schema.org', '@type': 'ItemList', name: h1, numberOfItems: items.length,
+  itemListElement: items.map((x, i) => ({ '@type': 'ListItem', position: i + 1, name: x.name, url: SITE + x.url })) });
 if (faq.length) jsonLd.push({ '@context': 'https://schema.org', '@type': 'FAQPage',
   mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) });
 ---
-<Base lang={lang} title={title} description={description} path={path} alternates={alternates} ogType={kind === 'guide' ? 'article' : 'website'} jsonLd={jsonLd} noindex={noindex}>
+<Base lang={lang} title={title} description={description} path={path} alternates={alternates} ogType={kind === 'guide' ? 'article' : 'website'} jsonLd={jsonLd} noindex={noindex} ogImage={image?.share}>
   {!guide && <PageHead lang={lang} h1={h1} lead={lead} updated={updated} trail={trail} kind={kind} author={author} />}
   {kind === 'tool' && <ToolHero lang={lang} h1={h1} sub={sub ?? lead} tool={tool} trail={trail}><slot name="tool" /></ToolHero>}
   <div class={guide ? `with-rail${kind === 'tool' ? ' is-tool' : ''}` : 'no-rail'}>
     <div class="rail-main">
       {kind === 'guide' && Astro.slots.has('hero') && <slot name="hero" />}
       {kind === 'guide' && !Astro.slots.has('hero') && <PageHead lang={lang} h1={h1} lead={lead} updated={updated} trail={trail} kind={kind} author={author} minutes={minutes} left />}
+      {image && <figure class="guide-fig">
+        <img src={image.src} srcset={`${image.small} 640w, ${image.src} 1200w`} sizes="(max-width: 899px) 92vw, 720px" alt={image.alt[lang] ?? ''} width="1200" height="630" fetchpriority="high" decoding="async">
+        {SHOW_CREDIT && image.ai && <figcaption>{CREDIT[lang]}</figcaption>}
+      </figure>}
       <article class="article">
     {kind === 'tool' && sub && lead && <p class="tool-lead">{lead}</p>}
     {summary.length > 0 && <aside class="tldr">
