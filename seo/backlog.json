@@ -116,7 +116,7 @@
     {
       "key": "non-comedogenic-products",
       "topic": "Non-comedogenic sunscreen, makeup, moisturizer: what the label means and how to check",
-      "queries": "non comedogenic spf; non comedogenic makeup; non comedogenic moisturizers for acne; fond de teint non comédogène; nicht komedogene gesichtscreme; non comedogenic meaning; comedogenic meaning",
+      "queries": "non comedogenic spf; non comedogenic makeup; non comedogenic moisturizers for acne; fond de teint non comédogène; nicht komedogene gesichtscreme; non comedogenic meaning; comedogenic meaning; what ingredients clog pores; pore clogging ingredients list",
       "cluster": "tool",
       "status": "todo",
       "semrush": {
@@ -126,7 +126,122 @@
         ]
       },
       "langs_with_demand": "us 8100+4400+2900, fr 2200, de 1600, it 720, br 720",
-      "note": "Monté en tête le 17 déc 2026 (revue hebdo) : l'outil comédogène reçoit des impressions dans 6 langues (EN 412 à la position 29,7 ; ES 204 et 8 clics à la position 10 ; IT, PT, FI, DE) et « pore clogging ingredients checker » donne 2 clics. Guide relié à l'outil. Relié à l outil comédogène. Pas de classement « meilleur produit ». Le 20 déc 2026 : le sujet non-comedogenic-meaning y est fusionné (même requête), commencer par la définition."
+      "note": "Monté en tête le 17 déc 2026 (revue hebdo) : l'outil comédogène reçoit des impressions dans 6 langues (EN 412 à la position 29,7 ; ES 204 et 8 clics à la position 10 ; IT, PT, FI, DE) et « pore clogging ingredients checker » donne 2 clics. Guide relié à l'outil. Relié à l outil comédogène. Pas de classement « meilleur produit ». Le 20 déc 2026 : le sujet non-comedogenic-meaning y est fusionné (même requête), commencer par la définition. 27 déc 2026 (revue hebdo) : reste en tête. Le vérificateur comédogène passe de 741 à 3 085 impressions sur 28 jours, et « pore clogging checker » fait 422 impressions (position 11,2). Suggestions Google nettes sur « what ingredients clog pores in skincare / sunscreen / makeup » : à traiter ici, pas dans une page à part."
+    },
+    {
+      "key": "fungal-acne-treatment",
+      "topic": "How to get rid of fungal acne: which treatments have evidence, how long it takes, and why it comes back",
+      "queries": "fungal acne treatment; how to get rid of fungal acne; fungal acne routine; fungal acne treatment at home; fungal acne on forehead; acné fongique traitement; fungal akne behandlung",
+      "cluster": "condition",
+      "status": "todo",
+      "semrush": {
+        "us": [
+          6600,
+          26,
+          "fungal acne treatment"
+        ],
+        "uk": [
+          1600,
+          34
+        ],
+        "fr": [
+          210,
+          16,
+          "acné fongique traitement"
+        ],
+        "br": [
+          210,
+          28,
+          "acne fúngica tratamento"
+        ]
+      },
+      "note": "Ajouté le 27 déc 2026 (revue hebdo) : « fungal acne checker » est la première recherche hors marque (3 373 impressions, 48 clics, position 7,3). Le guide fungal-acne-vs-acne a déjà une section courte sur le traitement : y mettre un lien vers cette page, ne pas répéter. Volumes de l'étude du 10 déc 2026. fr et de : volume mesuré sous 300, mais suggestions nettes en français (10), plus faibles en allemand (3), à vérifier avant d'écrire. Antifongiques par voie orale : sur ordonnance, renvoi vers un médecin."
+    },
+    {
+      "key": "tretinoin-timeline",
+      "topic": "Tretinoin: what to expect week by week (before and after, how long it takes)",
+      "queries": "tretinoin before and after; how long does tretinoin take to work; trétinoïne avant après; tretinoin vorher nachher",
+      "cluster": "timeline",
+      "status": "todo",
+      "semrush": {
+        "us": [
+          22200,
+          27
+        ],
+        "us2": [
+          4400,
+          34,
+          "how long does tretinoin take to work"
+        ],
+        "fr": [
+          390,
+          22
+        ],
+        "de": [
+          320,
+          16
+        ]
+      },
+      "note": "Requête « before and after » : les gens veulent voir une évolution. Pas de photos de patients sans droits. Frise semaine par semaine tirée des essais + lien vers le suivi photo de l app."
+    },
+    {
+      "key": "purging-tretinoin-adapalene",
+      "topic": "How long purging lasts on tretinoin and adapalene",
+      "queries": "how long does purging last on tretinoin",
+      "cluster": "treatment",
+      "status": "todo",
+      "note": "Monté le 27 déc 2026 (revue hebdo) : le guide purge reçoit 643 impressions et 7 clics en français (position 10,9), 357 et 6 en allemand (9,1). Le guide purge a déjà une section sur la durée : cette page ne parle que de trétinoïne et d'adapalène, et les deux se renvoient l'une à l'autre. « tretinoin purge » est difficile aux États-Unis (KD 46), « retinol purge » plus accessible (KD 28)."
+    },
+    {
+      "key": "salicylic-acid-cause-acne",
+      "topic": "Can salicylic acid cause acne (and other products that break you out)",
+      "queries": "can salicylic acid cause acne; can irritation cause acne",
+      "cluster": "trigger",
+      "status": "todo",
+      "semrush": {
+        "us": [
+          2400,
+          11
+        ]
+      },
+      "langs_with_demand": "anglais seulement"
+    },
+    {
+      "key": "beef-tallow-acne",
+      "topic": "Does beef tallow cause acne",
+      "queries": "does beef tallow cause acne; is tallow good for acne; does tallow cause breakouts; is tallow comedogenic",
+      "cluster": "products",
+      "status": "todo",
+      "note": "Ajouté le 20 déc 2026 (revue hebdo) : 10 suggestions Google US sur « does tallow cause acne » et 10 sur « is tallow good for acne ». Volume Semrush non vérifié (plus d'unités API). Monté le 27 déc 2026 (revue hebdo), à la suite des recherches d'ingrédients comédogènes."
+    },
+    {
+      "key": "azelaic-acid-timeline",
+      "topic": "Azelaic acid: results week by week",
+      "queries": "azelaic acid before and after; acide azélaïque avant après; azelainsäure vorher nachher",
+      "cluster": "timeline",
+      "status": "todo",
+      "semrush": {
+        "us": [
+          4400,
+          27
+        ],
+        "fr": [
+          480,
+          14
+        ],
+        "de": [
+          480,
+          19
+        ]
+      }
+    },
+    {
+      "key": "collagen-acne",
+      "topic": "Does collagen (powder, peptides, marine) cause acne",
+      "queries": "does collagen cause acne; does collagen powder cause acne; does marine collagen cause acne; pickel durch kollagen; est ce que le collagène donne des boutons",
+      "cluster": "food",
+      "status": "todo",
+      "note": "Ajouté le 27 déc 2026 (revue hebdo) : 10 suggestions Google US, 7 en allemand, 3 en français. Volume non vérifié (Semrush sans unités)."
     },
     {
       "key": "acne-scan-explained",
@@ -211,33 +326,6 @@
       "note": "Réservé le 21 déc 2026 : article 10 du plan Pushrank (blog, anglais). Ne pas écrire ici, sinon deux pages sur la même recherche."
     },
     {
-      "key": "tretinoin-timeline",
-      "topic": "Tretinoin: what to expect week by week (before and after, how long it takes)",
-      "queries": "tretinoin before and after; how long does tretinoin take to work; trétinoïne avant après; tretinoin vorher nachher",
-      "cluster": "timeline",
-      "status": "todo",
-      "semrush": {
-        "us": [
-          22200,
-          27
-        ],
-        "us2": [
-          4400,
-          34,
-          "how long does tretinoin take to work"
-        ],
-        "fr": [
-          390,
-          22
-        ],
-        "de": [
-          320,
-          16
-        ]
-      },
-      "note": "Requête « before and after » : les gens veulent voir une évolution. Pas de photos de patients sans droits. Frise semaine par semaine tirée des essais + lien vers le suivi photo de l app."
-    },
-    {
       "key": "back-acne",
       "topic": "Back acne: causes and what works",
       "queries": "acné dans le dos; pickel am rücken; brufoli sulla schiena; espinhas nas costas; trądzik na plecach; granos en la espalda",
@@ -282,49 +370,6 @@
         ]
       },
       "note": "Priorité FR et DE, où la difficulté est basse. EN seulement si les suggestions donnent un angle précis. Réservé le 21 déc 2026 : article 4 du plan Pushrank (blog, anglais). Ne pas écrire ici, sinon deux pages sur la même recherche."
-    },
-    {
-      "key": "salicylic-acid-cause-acne",
-      "topic": "Can salicylic acid cause acne (and other products that break you out)",
-      "queries": "can salicylic acid cause acne; can irritation cause acne",
-      "cluster": "trigger",
-      "status": "todo",
-      "semrush": {
-        "us": [
-          2400,
-          11
-        ]
-      },
-      "langs_with_demand": "anglais seulement"
-    },
-    {
-      "key": "beef-tallow-acne",
-      "topic": "Does beef tallow cause acne",
-      "queries": "does beef tallow cause acne; is tallow good for acne; does tallow cause breakouts; is tallow comedogenic",
-      "cluster": "products",
-      "status": "todo",
-      "note": "Ajouté le 20 déc 2026 (revue hebdo) : 10 suggestions Google US sur « does tallow cause acne » et 10 sur « is tallow good for acne ». Volume Semrush non vérifié (plus d'unités API)."
-    },
-    {
-      "key": "azelaic-acid-timeline",
-      "topic": "Azelaic acid: results week by week",
-      "queries": "azelaic acid before and after; acide azélaïque avant après; azelainsäure vorher nachher",
-      "cluster": "timeline",
-      "status": "todo",
-      "semrush": {
-        "us": [
-          4400,
-          27
-        ],
-        "fr": [
-          480,
-          14
-        ],
-        "de": [
-          480,
-          19
-        ]
-      }
     },
     {
       "key": "acne-scars-vs-marks",
@@ -624,13 +669,6 @@
       "status": "todo"
     },
     {
-      "key": "purging-tretinoin-adapalene",
-      "topic": "How long purging lasts on tretinoin and adapalene",
-      "queries": "how long does purging last on tretinoin",
-      "cluster": "treatment",
-      "status": "todo"
-    },
-    {
       "key": "acne-triggers-diary",
       "topic": "How to find your acne triggers (diary method), hub page after 4+ 'does X cause acne' guides",
       "queries": "acne triggers; acne triggers and skin care",
@@ -663,6 +701,14 @@
         "/ro/guides/acid-salicilic-sau-peroxid-de-benzoil/",
         "/sv/guides/salicylsyra-eller-bensoylperoxid/"
       ]
+    },
+    {
+      "key": "minoxidil-acne",
+      "topic": "Does minoxidil cause acne (face, forehead, scalp)",
+      "queries": "does minoxidil cause acne; does minoxidil cause acne on forehead; does oral minoxidil cause acne",
+      "cluster": "products",
+      "status": "todo",
+      "note": "Ajouté le 27 déc 2026 (revue hebdo) : 10 suggestions Google US. Volume non vérifié (Semrush sans unités). Notice officielle à lire ; la forme orale est sur ordonnance, en cas de doute draft: true."
     }
   ],
   "later": [
