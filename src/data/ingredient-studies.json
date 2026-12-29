@@ -1,0 +1,331 @@
+{
+  "Zinc": [
+    {
+      "pmid": "32860489",
+      "title": "Serum zinc levels and efficacy of zinc treatment in acne vulgaris: A systematic review and meta-analysis.",
+      "authors": "Yee BE et al.",
+      "journal": "Dermatol Ther",
+      "year": 2020,
+      "finding": "A meta-analysis found that acne patients treated with zinc (oral or topical) had greater improvement in inflammatory papules than those not given zinc.",
+      "verified": true
+    },
+    {
+      "pmid": "8751022",
+      "title": "A double-blind controlled evaluation of the sebosuppressive activity of topical erythromycin-zinc complex.",
+      "authors": "Piérard-Franchimont C et al.",
+      "journal": "Eur J Clin Pharmacol",
+      "year": 1995,
+      "finding": "In 14 volunteers, an erythromycin plus 1.2% zinc lotion reduced forehead sebum output more than erythromycin alone at several time points.",
+      "verified": false
+    },
+    {
+      "pmid": "3158620",
+      "title": "Topical zinc therapy for acne vulgaris.",
+      "authors": "Cochran RJ et al.",
+      "journal": "Int J Dermatol",
+      "year": 1985,
+      "finding": "In 30 patients with mild to moderate acne, 2% zinc sulfate solution did not reduce lesions more than placebo and was more irritating.",
+      "verified": true
+    }
+  ],
+  "Vitamin C": [
+    {
+      "pmid": "20367669",
+      "title": "Sodium L-ascorbyl-2-phosphate 5% lotion for the treatment of acne vulgaris: a randomized, double-blind, controlled trial.",
+      "authors": "Woolery-Lloyd H et al.",
+      "journal": "J Cosmet Dermatol",
+      "year": 2010,
+      "finding": "In 50 people with acne, a 5% sodium ascorbyl phosphate (vitamin C derivative) lotion improved all measured acne outcomes more than its vehicle over 12 weeks.",
+      "verified": true
+    },
+    {
+      "pmid": "19134126",
+      "title": "Comparison of clinical efficacies of sodium ascorbyl phosphate, retinol and their combination in acne treatment.",
+      "authors": "Ruamrak C et al.",
+      "journal": "Int J Cosmet Sci",
+      "year": 2009,
+      "finding": "In a randomized double-blind study, 5% sodium ascorbyl phosphate reduced inflammatory acne lesions by about 49% from baseline at 8 weeks.",
+      "verified": true
+    }
+  ],
+  "Salicylic acid": [
+    {
+      "pmid": "32356369",
+      "title": "Topical azelaic acid, salicylic acid, nicotinamide, sulphur, zinc and fruit acid (alpha-hydroxy acid) for acne.",
+      "authors": "Liu H et al.",
+      "journal": "Cochrane Database Syst Rev",
+      "year": 2020,
+      "finding": "A Cochrane review found there may be little or no difference in overall acne improvement between salicylic acid and tretinoin, based on low-quality evidence.",
+      "verified": true
+    },
+    {
+      "pmid": "40682377",
+      "title": "Clinical Efficacy of a Salicylic Acid-Containing Gel on Acne Management and Skin Barrier Function: A 21-Day Prospective Study.",
+      "authors": "Liu Y et al.",
+      "journal": "J Cosmet Dermatol",
+      "year": 2025,
+      "finding": "In 42 adults with mild to moderate acne, a salicylic acid gel was associated with less sebum and better acne grades after 21 days (no control group).",
+      "verified": false
+    }
+  ],
+  "Retinol": [
+    {
+      "pmid": "17515510",
+      "title": "Improvement of naturally aged skin with vitamin A (retinol).",
+      "authors": "Kafi R et al.",
+      "journal": "Arch Dermatol",
+      "year": 2007,
+      "finding": "In 36 elderly adults (mean age 87), 0.4% retinol lotion improved fine wrinkles on the arm more than vehicle over 24 weeks.",
+      "verified": false
+    },
+    {
+      "pmid": "19134126",
+      "title": "Comparison of clinical efficacies of sodium ascorbyl phosphate, retinol and their combination in acne treatment.",
+      "authors": "Ruamrak C et al.",
+      "journal": "Int J Cosmet Sci",
+      "year": 2009,
+      "finding": "In a randomized double-blind acne study, inflammatory lesions fell about 50% from baseline after 8 weeks with a 0.2% retinol formulation.",
+      "verified": true
+    }
+  ],
+  "Panthenol": [
+    {
+      "pmid": "19753737",
+      "title": "Dexpanthenol enhances skin barrier repair and reduces inflammation after sodium lauryl sulphate-induced irritation.",
+      "authors": "Proksch E et al.",
+      "journal": "J Dermatolog Treat",
+      "year": 2002,
+      "finding": "After detergent-induced irritation, a dexpanthenol cream sped skin barrier repair and reduced redness compared with its vehicle.",
+      "verified": true
+    },
+    {
+      "pmid": "10965426",
+      "title": "Effect of topically applied dexpanthenol on epidermal barrier function and stratum corneum hydration. Results of a human in vivo study.",
+      "authors": "Gehring W et al.",
+      "journal": "Arzneimittelforschung",
+      "year": 2000,
+      "finding": "In a placebo-controlled human study, 7 days of topical dexpanthenol improved skin hydration and reduced water loss compared with the vehicle.",
+      "verified": true
+    }
+  ],
+  "Niacinamide": [
+    {
+      "pmid": "16766489",
+      "title": "The effect of 2% niacinamide on facial sebum production.",
+      "authors": "Draelos ZD et al.",
+      "journal": "J Cosmet Laser Ther",
+      "year": 2006,
+      "finding": "A 2% niacinamide moisturizer lowered sebum excretion rate in 100 Japanese subjects, and casual sebum levels in a split-face study of 30 Caucasian subjects.",
+      "verified": true
+    },
+    {
+      "pmid": "23786503",
+      "title": "Topical 4% nicotinamide vs. 1% clindamycin in moderate inflammatory acne vulgaris.",
+      "authors": "Khodaeiani E et al.",
+      "journal": "Int J Dermatol",
+      "year": 2013,
+      "finding": "In 80 patients with moderate inflammatory acne, 4% nicotinamide gel and 1% clindamycin gel improved acne with no significant difference between them over 8 weeks.",
+      "verified": true
+    }
+  ],
+  "Hyaluronic acid": [
+    {
+      "pmid": "38829483",
+      "title": "Effectiveness of topical hyaluronic acid of different molecular weights in xerosis cutis treatment in elderly: a double-blind, randomized controlled trial.",
+      "authors": "Muhammad P et al.",
+      "journal": "Arch Dermatol Res",
+      "year": 2024,
+      "finding": "In 36 nursing home residents aged 60 to 80 with dry skin, a low molecular weight hyaluronic acid lotion improved hydration more than vehicle after 4 weeks.",
+      "verified": true
+    },
+    {
+      "pmid": "22052267",
+      "title": "Efficacy of cream-based novel formulations of hyaluronic acid of different molecular weights in anti-wrinkle treatment.",
+      "authors": "Pavicic T et al.",
+      "journal": "J Drugs Dermatol",
+      "year": 2011,
+      "finding": "In 76 women aged 30 to 60, 0.1% hyaluronic acid creams improved skin hydration and elasticity compared with vehicle over 60 days.",
+      "verified": true
+    }
+  ],
+  "Glycolic acid": [
+    {
+      "pmid": "21896132",
+      "title": "A 10% glycolic acid containing oil-in-water emulsion improves mild acne: a randomized double-blind placebo-controlled trial.",
+      "authors": "Abels C et al.",
+      "journal": "J Cosmet Dermatol",
+      "year": 2011,
+      "finding": "In 120 people with mild acne, a 10% glycolic acid cream improved acne more than placebo, with a significant difference from day 45.",
+      "verified": true
+    },
+    {
+      "pmid": "24910273",
+      "title": "Significant improvement in mild acne following a twice daily application for 6 weeks of an acidic cleansing product (pH 4).",
+      "authors": "Abels C et al.",
+      "journal": "J Cosmet Dermatol",
+      "year": 2014,
+      "finding": "In 60 patients with mild acne, a pH 4 glycolic acid cleanser used twice daily was associated with improvement after 6 weeks (no control group).",
+      "verified": false
+    }
+  ],
+  "Glycerin": [
+    {
+      "pmid": "10598752",
+      "title": "Glycerol accelerates recovery of barrier function in vivo.",
+      "authors": "Fluhr JW et al.",
+      "journal": "Acta Derm Venereol",
+      "year": 1999,
+      "finding": "In human studies, glycerol-treated skin recovered its barrier faster after experimental damage and showed better hydration.",
+      "verified": true
+    },
+    {
+      "pmid": "20043170",
+      "title": "Effects of glycerol on human skin damaged by acute sodium lauryl sulphate treatment.",
+      "authors": "Atrux-Tallau N et al.",
+      "journal": "Arch Dermatol Res",
+      "year": 2010,
+      "finding": "On detergent-irritated forearm skin, glycerol solutions restored hydration, although water loss through the skin remained high in this short test.",
+      "verified": true
+    }
+  ],
+  "Gluconolactone": [
+    {
+      "pmid": "1303072",
+      "title": "A comparative study of gluconolactone versus benzoyl peroxide in the treatment of acne.",
+      "authors": "Hunt MJ et al.",
+      "journal": "Australas J Dermatol",
+      "year": 1992,
+      "finding": "In 150 patients with mild to moderate acne, 14% gluconolactone lotion reduced lesions significantly, with fewer side effects than 5% benzoyl peroxide.",
+      "verified": true
+    },
+    {
+      "pmid": "15002656",
+      "title": "The use of polyhydroxy acids (PHAs) in photoaged skin.",
+      "authors": "Grimes PE et al.",
+      "journal": "Cutis",
+      "year": 2004,
+      "finding": "A review reports that polyhydroxy acids such as gluconolactone give effects similar to alpha hydroxy acids with less sensory irritation.",
+      "verified": false
+    }
+  ],
+  "Ceramides": [
+    {
+      "pmid": "37276158",
+      "title": "Ceramide-Containing Adjunctive Skin Care for Skin Barrier Restoration During Acne Vulgaris Treatment.",
+      "authors": "Draelos ZD et al.",
+      "journal": "J Drugs Dermatol",
+      "year": 2023,
+      "finding": "In people using adapalene and benzoyl peroxide, a ceramide cleanser and lotion reduced dryness, redness and water loss compared with a basic face wash.",
+      "verified": true
+    },
+    {
+      "pmid": "38299457",
+      "title": "Efficacy of ceramides and niacinamide-containing moisturizer versus hydrophilic cream in combination with topical anti-acne treatment in mild to moderate acne vulgaris: A split face, double-blinded, randomized controlled trial.",
+      "authors": "Tempark T et al.",
+      "journal": "J Cosmet Dermatol",
+      "year": 2024,
+      "finding": "In 40 acne patients, a ceramide and niacinamide moisturizer improved lesion counts more than a basic cream, while water loss and hydration did not differ significantly.",
+      "verified": true
+    }
+  ],
+  "Centella": [
+    {
+      "pmid": "27168678",
+      "title": "Moisturizing and Antiinflammatory Properties of Cosmetic Formulations Containing Centella asiatica Extract.",
+      "authors": "Ratz-Łyko A et al.",
+      "journal": "Indian J Pharm Sci",
+      "year": 2016,
+      "finding": "In 25 volunteers, a formulation with 5% Centella asiatica extract improved skin hydration and water loss on the forearm over four weeks.",
+      "verified": true
+    },
+    {
+      "pmid": "18503551",
+      "title": "Clinical, biometric and structural evaluation of the long-term effects of a topical treatment with ascorbic acid and madecassoside in photoaged human skin.",
+      "authors": "Haftek M et al.",
+      "journal": "Exp Dermatol",
+      "year": 2008,
+      "finding": "In 20 women with sun-aged skin, a cream with 5% vitamin C and 0.1% madecassoside improved wrinkles, firmness and hydration after 6 months.",
+      "verified": false
+    }
+  ],
+  "Benzoyl peroxide": [
+    {
+      "pmid": "32175593",
+      "title": "Topical benzoyl peroxide for acne.",
+      "authors": "Yang Z et al.",
+      "journal": "Cochrane Database Syst Rev",
+      "year": 2020,
+      "finding": "A Cochrane review found benzoyl peroxide may improve acne more than placebo or no treatment, with mostly mild irritation as side effects.",
+      "verified": true
+    },
+    {
+      "pmid": "1303072",
+      "title": "A comparative study of gluconolactone versus benzoyl peroxide in the treatment of acne.",
+      "authors": "Hunt MJ et al.",
+      "journal": "Australas J Dermatol",
+      "year": 1992,
+      "finding": "In 150 patients with mild to moderate acne, 5% benzoyl peroxide lotion significantly reduced both inflamed and non-inflamed lesions.",
+      "verified": true
+    }
+  ],
+  "Azelaic acid": [
+    {
+      "pmid": "37550898",
+      "title": "A systematic review to evaluate the efficacy of azelaic acid in the management of acne, rosacea, melasma and skin aging.",
+      "authors": "King S et al.",
+      "journal": "J Cosmet Dermatol",
+      "year": 2023,
+      "finding": "A systematic review suggests azelaic acid is more effective than vehicle for improving overall acne assessments and reducing acne severity.",
+      "verified": true
+    },
+    {
+      "pmid": "32356369",
+      "title": "Topical azelaic acid, salicylic acid, nicotinamide, sulphur, zinc and fruit acid (alpha-hydroxy acid) for acne.",
+      "authors": "Liu H et al.",
+      "journal": "Cochrane Database Syst Rev",
+      "year": 2020,
+      "finding": "A Cochrane review found azelaic acid is probably less effective than benzoyl peroxide, but probably similar to tretinoin, for acne.",
+      "verified": true
+    }
+  ],
+  "Adapalene": [
+    {
+      "pmid": "9990421",
+      "title": "A comparison of the efficacy and tolerability of adapalene 0.1% gel versus tretinoin 0.025% gel in patients with acne vulgaris: a meta-analysis of five randomized trials.",
+      "authors": "Cunliffe WJ et al.",
+      "journal": "Br J Dermatol",
+      "year": 1998,
+      "finding": "A meta-analysis of 900 patients found adapalene 0.1% gel reduced acne lesions as well as tretinoin 0.025% gel and was better tolerated.",
+      "verified": true
+    },
+    {
+      "pmid": "30674002",
+      "title": "Topical Retinoids in Acne Vulgaris: A Systematic Review.",
+      "authors": "Kolli SS et al.",
+      "journal": "Am J Clin Dermatol",
+      "year": 2019,
+      "finding": "A systematic review found topical retinoids, including adapalene, improved acne more than vehicle, with adapalene showing the best tolerability.",
+      "verified": true
+    }
+  ],
+  "Oat": [
+    {
+      "pmid": "25607563",
+      "title": "A randomized controlled clinical study to evaluate the effectiveness of an active moisturizing lotion with colloidal oatmeal skin protectant versus its vehicle for the relief of xerosis.",
+      "authors": "Kalaaji AN et al.",
+      "journal": "J Drugs Dermatol",
+      "year": 2014,
+      "finding": "In a randomized double-blind study, a colloidal oatmeal lotion improved several measures of dry skin compared with its vehicle.",
+      "verified": true
+    },
+    {
+      "pmid": "32484623",
+      "title": "Effects of Colloidal Oatmeal Topical Atopic Dermatitis Cream on Skin Microbiome and Skin Barrier Properties.",
+      "authors": "Capone K et al.",
+      "journal": "J Drugs Dermatol",
+      "year": 2020,
+      "finding": "In 61 people with mild to moderate eczema, a 1% colloidal oat cream improved skin barrier function and hydration over 14 days.",
+      "verified": true
+    }
+  ]
+}

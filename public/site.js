@@ -41,20 +41,22 @@
      Au moment du clic, chaque bouton reçoit un nom : les pages gardent des liens propres.
      L'emplacement est numéroté si une page a plusieurs boutons au même endroit (note, note2).
      PostHog (store_click) : page exacte + emplacement, donc un nom unique par bouton.
-     Google Play : utm_campaign unique par page et bouton (fr-guides-acne-fongique-note) ; utm_source garde le total du site.
-     App Store : 30 caractères au plus, et Apple masque toute campagne sous 5 premiers téléchargements. Donc un nom par langue
-     et bouton pour l'accueil (web_fr_home_hero), par type de page et bouton ailleurs (web_guides_note).
+     Stores : peu de trafic, et Apple masque toute campagne sous 5 premiers téléchargements. Donc un nom par
+     type de contenu seulement (web_home, web_tools, web_guides, web_pages, web_other), sans langue ni emplacement.
+     Google Play : même regroupement dans utm_campaign. Le détail reste dans PostHog.
      APPLE_PT est l'identifiant de fournisseur du compte. Même valeur dans public/get/index.html. */
   var APPLE_PT = '127694036';
   var TYPES = ['tools', 'guides', 'products', 'brands', 'best', 'ingredients', 'mix', 'blog', 'is-it-acne', 'non-comedogenic', 'fungal-acne-safe'];
   var PLACES = [['.rail', 'rail'], ['.resapp', 'result'], ['.appcard', 'card'], ['.dock', 'dock'], ['.app-note', 'note'], ['.nav', 'menu'], ['.hero', 'hero'], ['#download', 'download'], ['footer', 'footer']];
-  var pageLang = (/^\/([a-z]{2})(?=\/)/.exec(location.pathname) || [])[1] || 'en';
   var pagePath = location.pathname.replace(/^\/[a-z]{2}(?=\/)/, '').replace(/(index)?\.html$/, '').replace(/^\/|\/$/g, '');
   function pageType() {
     if (!pagePath) return 'home';
     var first = pagePath.split('/')[0];
     return TYPES.indexOf(first) >= 0 ? first : 'info';
   }
+  /* Regroupement pour les stores : accueil, outils, guides, pages générées (fiches, marques, ingrédients…), le reste. */
+  var GROUPS = { home: 'home', tools: 'tools', guides: 'guides', blog: 'guides', info: 'other' };
+  function groupOf(type) { return GROUPS[type] || 'pages'; }
   function placeOf(a) {
     for (var i = 0; i < PLACES.length; i++) if (a.closest(PLACES[i][0])) return PLACES[i][1];
     return 'page';
@@ -66,12 +68,12 @@
     var n = $$('a[href*="' + u.hostname + '"]').filter(function (x) { return placeOf(x) === place; }).indexOf(a) + 1;
     if (n > 1) place += n;
     a.dataset.place = place; a.dataset.type = type; // lus par analytics.js
+    var group = groupOf(type);
     if (u.hostname === 'play.google.com') {
-      var page = pageLang + '-' + (pagePath ? pagePath.replace(/[^a-z0-9]+/gi, '-') : 'home');
-      u.searchParams.set('referrer', 'utm_source=acne-track.com&utm_medium=' + place + '&utm_campaign=' + page + '-' + place);
+      u.searchParams.set('referrer', 'utm_source=acne-track.com&utm_medium=web&utm_campaign=web_' + group);
     } else {
       u.searchParams.set('pt', APPLE_PT);
-      u.searchParams.set('ct', 'web_' + (type === 'home' ? pageLang + '_' : '') + type + '_' + place);
+      u.searchParams.set('ct', 'web_' + group);
       u.searchParams.set('mt', '8');
     }
     a.href = u.href;

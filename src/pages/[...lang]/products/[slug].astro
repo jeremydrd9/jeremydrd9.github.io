@@ -2,7 +2,8 @@
 import Article from '../../../layouts/Article.astro';
 import ProductCards from '../../../components/ProductCards.astro';
 import { roleOf } from '../../../programmatic/inci-roles';
-import { FIT, UPDATED, fitOf, keyIngredients, labelsFor, treats, PRODUCTS, PUBLISHED, CAT_NAME, SOURCES_COMEDO, SOURCES_FUNGAL, activeName, alternativesFor, brandUrl, catOf, catUrl, ingredientLink, pairsFor, productUrl, type Product } from '../../../programmatic/products';
+import STUDIES from '../../../data/ingredient-studies.json';
+import { FIT, UPDATED, fitOf, keyIngredients, labelsFor, treats, PRODUCTS, PUBLISHED, CAT_NAME, SOURCES_COMEDO, SOURCES_FUNGAL, activeName, alternativesFor, brandUrl, catOf, catUrl, ingredientLink, pairsFor, productUrl, rankIn, routineFor, type Product } from '../../../programmatic/products';
 
 /* Une page par produit, anglais seulement pour le lot test. Tout le texte est calculé depuis la liste INCI. */
 export async function getStaticPaths() {
@@ -48,21 +49,24 @@ const verdict = p.pore === 'high' || p.pore === 'mid'
   : `${full} has ${poreText}${sting}. It does not treat acne on its own.`;
 
 const USE: Record<string, string[]> = {
-  cleanser: ['Wet your face, massage a small amount for 30 to 60 seconds, then rinse with lukewarm water.', 'Twice a day is enough. Washing more often does not clear acne faster and can dry the skin.'],
-  toner: ['Apply after cleansing, on dry skin, with your hands or a cotton pad.', 'Follow with your treatment and moisturizer.'],
-  exfoliant: ['Apply after cleansing on dry skin, then let it absorb before the next step.', 'Start every other day and build up if your skin is comfortable.'],
-  serum: ['Apply a few drops after cleansing, before moisturizer.'],
-  treatment: ['Apply a thin layer to the whole area where you break out, not only on spots.', 'Start every other day if your skin is sensitive, then move to daily.'],
-  spot: ['Apply on clean, dry skin, directly on the spot.'],
-  moisturizer: ['Apply after your treatment, morning and evening.', 'A moisturizer reduces the dryness that makes people stop their acne treatment.'],
-  sunscreen: ['Apply as the last step of your morning routine, a generous layer, and reapply when you stay outside.'],
+  cleanser: ['Wet your face, massage a small amount for 30 to 60 seconds, then rinse with lukewarm water.', 'Twice a day is enough. Washing more often does not clear acne faster and can dry the skin.', 'Pat your face dry with a clean towel instead of rubbing.', 'Follow with your treatment, then your moisturizer.'],
+  toner: ['Apply after cleansing, on dry skin, with your hands or a cotton pad.', 'Press it in gently rather than rubbing, especially where you have spots.', 'Follow with your treatment and moisturizer.'],
+  exfoliant: ['Apply after cleansing on dry skin, then let it absorb before the next step.', 'Start two or three times a week and build up if your skin is comfortable.', 'Keep it away from the eyes and from broken or peeling skin.', 'Do not use another exfoliant or a retinoid the same evening while your skin gets used to it.'],
+  serum: ['Apply a few drops after cleansing, before moisturizer.', 'Press it into the skin and give it a minute to absorb before the next step.'],
+  treatment: ['Apply a thin layer to the whole area where you break out, not only on spots.', 'Start every other day if your skin is sensitive, then move to daily.', 'Put your moisturizer on after it to limit dryness.', 'Acne treatments usually take 8 to 12 weeks to show their full effect: keep going before you judge it.'],
+  spot: ['Apply on clean, dry skin, directly on the spot, in a thin layer.', 'Do not squeeze or pick the spot before or after: it slows healing and can leave a mark.', 'If the skin around gets dry or flaky, use it less often.'],
+  moisturizer: ['Apply after your treatment, morning and evening.', 'A pea to almond-sized amount is enough for the whole face.', 'Applying it on slightly damp skin helps hold in water.', 'A moisturizer reduces the dryness that makes people stop their acne treatment.'],
+  sunscreen: ['Apply as the last step of your morning routine.', 'Use a generous layer: about two finger lengths for the face and neck.', 'Reapply every two hours when you stay outside, and after sweating or swimming.', 'Let it set for a minute before makeup.'],
 };
+if (p.category === 'moisturizer' && !p.spf) USE.moisturizer.push('In the morning, put your sunscreen on after it.');
+if (p.category === 'moisturizer' && p.spf) USE.moisturizer.splice(1, 0, `It has SPF ${p.spf}: use it as the last step of your morning routine, in a generous layer, and reapply when you stay outside.`);
 const extra: string[] = [];
+if (p.actives.includes('bpo') && p.category === 'cleanser') extra.push('Leave the lather on for one to two minutes before rinsing, so the benzoyl peroxide has time to work.');
 if (p.actives.includes('bpo')) extra.push('Benzoyl peroxide bleaches fabric: use white towels and pillowcases.');
 if (p.actives.some((a) => ['retinol', 'adapalene', 'tretinoin'].includes(a))) extra.push('Retinoids are applied in the evening, and make the skin more sensitive to the sun: wear sunscreen the next morning.');
 if (p.leaveOn && p.actives.includes('aha')) extra.push('AHAs make the skin more sensitive to the sun: wear sunscreen the next morning.');
 if (p.actives.some((a) => ['salicylic', 'aha', 'bpo', 'adapalene', 'retinol'].includes(a))) extra.push('If your skin gets red, dry or stings, use it less often rather than stopping all at once.');
-const use = [...USE[p.category], ...extra];
+const use = [...USE[p.category], ...extra, 'First time? Try it on a small area for a few days before using it on your whole face.'];
 const pairs = pairsFor(p);
 const LEVEL = { split: ['Use at different times', 'high'], care: ['Possible, watch for irritation', 'mid'], ok: ['Works together', 'ok'], nodata: ['Not studied together', 'low'] } as Record<string, [string, string]>;
 const alts = alternativesFor(p, 5);
@@ -75,6 +79,13 @@ const day = (d: string) => new Date(d).toLocaleDateString('en', { year: 'numeric
 const checks = [
   { l: 'Pore clogging', ...PORE }, { l: 'Fungal acne', ...FUNGAL }, { l: 'Treats acne', ...ACT }, { l: 'Irritation', ...IRR },
 ];
+const rank = rankIn(p);
+const catPlural = cat + 's';
+const compare = rank.total < 4 ? '' : rank.better === 0 ? `None of the ${rank.total} ${catPlural} we checked rates higher.` : `${rank.better} of the ${rank.total} ${catPlural} we checked rate higher.`;
+const routine = routineFor(p);
+type Study = { pmid: string; title: string; authors: string; journal: string; year: number; finding: string; verified?: boolean };
+const studies = keys.flatMap((k) => ((STUDIES as Record<string, Study[]>)[k] ?? []).filter((x) => x.verified).map((x) => ({ ...x, ing: k })));
+const pubmed = (id: string) => `https://pubmed.ncbi.nlm.nih.gov/${id}/`;
 const sameBrand = PRODUCTS.filter((x) => x.brandKey === p.brandKey && x.id !== p.id);
 
 const title = full.length <= 38 ? `Is ${full} Good for Acne? Ingredient Check` : `Is ${full} Good for Acne?`;
@@ -82,12 +93,13 @@ const desc = `${full}: pore-clogging ingredients, fungal acne safety, acne activ
 const faq = [
   { q: `Is ${full} comedogenic?`, a: `${PORE.p} The ratings come from rabbit ear tests, which overestimate the risk on human skin.` },
   { q: `Is ${full} fungal acne safe?`, a: `${FUNGAL.p} These results come from lab cultures, not from studies on people with fungal acne.` },
-  { q: `Is ${full} good for acne-prone skin?`, a: verdict },
+  { q: `Is ${full} good for acne-prone skin?`, a: `${verdict} ${compare}`.trim() },
   ...(pairs.length ? [{ q: `Can I use ${full} with ${low(pairs[0].with)}?`, a: `${LEVEL[pairs[0].level][0]}. ${pairs[0].text}` }] : []),
 ];
 const sources = [
   { title: `${full}, official ingredient list`, publisher: p.sourceType === 'brand' ? p.brand : 'Retailer page', url: p.source },
   ...SOURCES_COMEDO, ...(p.fungalHits.length ? SOURCES_FUNGAL : []),
+  ...studies.map((x) => ({ title: `${x.title} (${x.year})`, publisher: `${x.authors}, ${x.journal}`, url: pubmed(x.pmid) })),
 ];
 ---
 <Article lang="en" path={productUrl(p)} alternates={{ en: productUrl(p) }} kind="guide"
@@ -105,7 +117,8 @@ const sources = [
           <p class="pp-word">{FIT[fit].label}</p>
           <div class="pp-bar" role="img" aria-label={`${fit} out of 5`}>{[1, 2, 3, 4, 5].map((i) => <i class={i === fit ? 'on' : ''}></i>)}</div>
         </div>
-        <p class="pp-verdict">{verdict}</p>
+        <p class="pp-verdict">{verdict}{compare && <> <span class="pp-rank">{compare}</span></>}</p>
+        {studies.length > 0 && <ul class="pp-studies">{studies.slice(0, 2).map((x) => <li><a href="#research"><span>PubMed</span>{x.journal}, {x.year}</a></li>)}</ul>}
         <ul class="pp-checks">{checks.map((c) => <li class={'is-' + c.cls}>
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{c.cls === 'ok' ? <path d="M6.5 12.5l3.5 3.5 7.5-8"/> : c.cls === 'plus' ? <path d="M12 7v10M7 12h10"/> : c.cls === 'none' ? <path d="M7.5 12h9"/> : <path d="M12 7v6M12 16.6v.1"/>}</svg>
           <span><b>{c.l}</b>{c.tag}</span></li>)}</ul>
@@ -113,7 +126,7 @@ const sources = [
       </div>
       {keys.length > 0 && <div class="pp-keys"><p>Key ingredients</p><ul>{keys.map((k) => <li>{k}</li>)}</ul></div>}
     </div>
-    <nav class="pp-tabs" aria-label="On this page"><a href="#inside">What's inside</a><a href="#ingredients">Ingredients</a><a href="#routine">How to use it</a>{alts.length > 0 && <a href="#alternatives">Alternatives</a>}<a href="#faq">Questions</a></nav>
+    <nav class="pp-tabs" aria-label="On this page"><a href="#inside">What's inside</a><a href="#ingredients">Ingredients</a><a href="#routine">How to use it</a>{studies.length > 0 && <a href="#research">Research</a>}{alts.length > 0 && <a href="#alternatives">Alternatives</a>}<a href="#faq">Questions</a></nav>
   </header>
 
   <blockquote><p><strong>Does it fit your skin?</strong> This page rates the formula, not your face. Scan your face in <a href="/#download">AcneTrack</a> to see what may be causing your acne, then scan your products.</p></blockquote>
@@ -148,6 +161,22 @@ const sources = [
     <h3>Can you mix it with other actives?</h3>
     <div class="pp-pairs">{pairs.map((x) => <details><summary><span>{activeName(x.with)}</span><span class={'rate rate-' + LEVEL[x.level][1]}>{LEVEL[x.level][0]}</span></summary><p>{x.text}</p></details>)}</div>
     <p class="pp-small">More pairs in the <a href="/tools/can-i-mix-skincare-actives/">active ingredient mixing checker</a>.</p>
+  </>}
+
+  {routine.length > 0 && <>
+    <h2 id="pairs">Pairs well with</h2>
+    <p>A simple routine built around it, from the products we checked. Each one has no known clash with this product's actives.</p>
+    <ProductCards items={routine.map((r) => r.item)} slots={Object.fromEntries(routine.map((r) => [r.item.id, r.slot]))} />
+    <p class="pp-small">Picked by our rating, not paid for. Put them in order with the <a href="/tools/skincare-routine-order/">skincare routine order tool</a>.</p>
+  </>}
+
+  {studies.length > 0 && <>
+    <h2 id="research">What the research says</h2>
+    <p>Published studies on its key ingredients. They tested the ingredient, not this exact product, often at a known dose.</p>
+    {[studies.slice(0, 4), studies.slice(4)].map((part, k) => {
+      const items = <ul class="pp-research">{part.map((x) => <li><b>{x.ing}</b><p>{x.finding}</p><a href={pubmed(x.pmid)} rel="noopener" target="_blank">{x.authors}, {x.journal}, {x.year}</a></li>)}</ul>;
+      return part.length === 0 ? null : k === 0 ? items : <details class="pp-more"><summary><span class="more">{part.length} more {part.length > 1 ? 'studies' : 'study'}</span><span class="less">Show fewer</span></summary>{items}</details>;
+    })}
   </>}
 
   {alts.length > 0 && <>

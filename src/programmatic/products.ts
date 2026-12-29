@@ -6,7 +6,7 @@ import B from '../tools/products/data-b.json';
 import PHOTOS from '../tools/products/photos.json';
 import { check as comedoCheck } from '../tools/comedogenic/match';
 import { check as fungalCheck } from '../tools/fungal/rules';
-import { RULES as MIX_RULES, type Id } from '../tools/mix/rules';
+import { RULES as MIX_RULES, pair as mixPair, type Id } from '../tools/mix/rules';
 import { STRINGS as MIX } from '../tools/mix/strings';
 import { norm } from '../tools/inci';
 import { TOPICS } from './ingredients';
@@ -172,6 +172,40 @@ export function ingredientLink(raw: string): string | null {
 export function alternativesFor(p: Product, n = 4) {
   return PRODUCTS.filter((x) => x.id !== p.id && x.category === p.category)
     .sort((a, b) => fitOf(b) - fitOf(a) || b.score - a.score).slice(0, n);
+}
+
+/** Rang du produit dans sa catégorie : combien de produits de la même catégorie ont une meilleure note. */
+export function rankIn(p: Product) {
+  const same = PRODUCTS.filter((x) => x.category === p.category);
+  return { better: same.filter((x) => fitOf(x) > fitOf(p)).length, total: same.length };
+}
+
+/* « Se marie bien avec » : un produit par étape manquante de la routine (nettoyant, traitement, hydratant, crème solaire).
+   Parmi la meilleure note et le cran juste en dessous (jamais sous « Fair fit »), choix stable selon le produit pour répartir les liens sur tout le catalogue.
+   Jamais deux actifs que l'outil de mélange classe « à utiliser à des moments différents ». */
+const STEPS: { slot: string; cats: Cat[] }[] = [
+  { slot: 'Cleanser', cats: ['cleanser'] }, { slot: 'Treatment', cats: ['treatment', 'exfoliant', 'serum'] },
+  { slot: 'Moisturizer', cats: ['moisturizer'] }, { slot: 'Sunscreen', cats: ['sunscreen'] },
+];
+const hash = (s: string) => [...s].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7);
+const clash = (a: Product, b: Product) => a.actives.some((x) => b.actives.some((y) => x !== y && mixPair(x, y)?.level === 'split'));
+export function routineFor(p: Product): { slot: string; item: Product }[] {
+  const mine = STEPS.find((s) => s.cats.includes(p.category))?.slot ?? 'Treatment';
+  const out: { slot: string; item: Product }[] = [];
+  for (const s of STEPS) {
+    if (s.slot === mine) continue;
+    if (s.slot === 'Sunscreen' && p.spf) continue;
+    let pool = PRODUCTS.filter((x) => s.cats.includes(x.category) && x.id !== p.id && x.brandKey !== p.brandKey && !clash(p, x) && !out.some((o) => clash(o.item, x)));
+    if (s.slot === 'Treatment') {
+      if (treats(p).length) continue; // le produit traite déjà l'acné : pas un deuxième traitement
+      pool = pool.filter((x) => treats(x).length);
+    } else pool = pool.filter((x) => !treats(x).length); // un seul traitement par routine
+    if (!pool.length) continue;
+    const best = Math.max(...pool.map(fitOf));
+    const top = pool.filter((x) => fitOf(x) >= Math.max(best - 1, 3)).sort((a, b) => a.id.localeCompare(b.id));
+    out.push({ slot: s.slot, item: top[hash(p.id + s.slot) % top.length] });
+  }
+  return out;
 }
 
 export const SOURCES_COMEDO = [
