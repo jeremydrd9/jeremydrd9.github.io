@@ -74,6 +74,8 @@ Wir sagen es dir lieber, als dass du ein gutes Produkt wegwirfst.
 
 Nutze das Ergebnis also so, wie es eine Hautärztin tun würde: als Liste von Verdächtigen. Wenn du Pickel bekommst und ein Produkt, das auf der Haut bleibt, zwei Inhaltsstoffe mit 4 oder 5 weit oben in der Liste hat, ist es ein einfacher Test, es ein paar Wochen wegzulassen. Wenn deine Haut mit einem Produkt gut zurechtkommt, ist ein Treffer kein Grund, es abzusetzen.
 
+Du fragst dich, was die Angabe auf der Packung wert ist? Lies, [was nicht komedogen wirklich bedeutet](/de/guides/nicht-komedogen-bedeutung/).
+
 ## Welche Produkte am meisten zählen
 
 - **Produkte, die auf der Haut bleiben**, zählen am meisten: Feuchtigkeitscremes, Sonnencremes, Primer, Foundations und Haaröle, die die Stirn berühren.

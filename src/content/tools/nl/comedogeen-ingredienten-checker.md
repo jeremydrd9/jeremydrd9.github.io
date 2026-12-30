@@ -72,6 +72,8 @@ We vertellen je dit liever dan dat je een goed product weggooit.
 
 Gebruik het resultaat dus zoals een huidarts dat zou doen: als een shortlist van verdachten. Als je puistjes krijgt en een leave-on product heeft twee ingrediënten met een 4 of 5 bovenaan de lijst, is een paar weken stoppen een goedkope test. Als je huid prima op een product reageert, is een markering geen reden om het niet meer te gebruiken.
 
+Vraag je je af wat de tekst op de verpakking waard is? Lees [wat niet comedogeen echt betekent](/nl/guides/niet-comedogeen-betekenis/).
+
 ## Welke producten het zwaarst tellen
 
 - **Leave-on producten** tellen het zwaarst: moisturizers, zonnebrandcrèmes, primers, foundations, haarolie die je voorhoofd raakt.

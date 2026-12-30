@@ -74,6 +74,8 @@ On préfère te le dire plutôt que te faire jeter un bon produit.
 
 Utilise donc le résultat comme le ferait un dermatologue : comme une liste de suspects. Si tu fais des boutons et qu'un produit sans rinçage contient deux ingrédients notés 4 ou 5 en début de liste, l'arrêter quelques semaines est un test qui ne coûte rien. Si ta peau va bien avec un produit, un signalement n'est pas une raison de l'arrêter.
 
+Tu te demandes ce que vaut la mention sur l'emballage ? Lis [ce que veut vraiment dire non comédogène](/fr/guides/non-comedogene-definition/).
+
 ## Les produits qui comptent le plus
 
 - **Les produits sans rinçage** comptent le plus : crèmes hydratantes, crèmes solaires, bases, fonds de teint, huiles capillaires qui touchent le front.

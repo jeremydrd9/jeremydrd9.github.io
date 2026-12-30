@@ -72,6 +72,8 @@ Preferimos decírtelo antes que dejar que tires un buen producto.
 
 Usa entonces el resultado como lo usaría un dermatólogo: como una lista corta de sospechosos. Si te salen granos y un producto que se queda en la piel tiene dos ingredientes con calificación 4 o 5 arriba en su lista, dejar de usarlo unas semanas es una prueba barata. Si tu piel está bien con un producto, una marca no es motivo para dejar de usarlo.
 
+¿Te preguntas cuánto vale la frase del envase? Lee [qué significa realmente no comedogénico](/es/guides/no-comedogenico-significado/).
+
 ## Qué productos importan más
 
 - **Los productos que se quedan en la piel** importan más: cremas hidratantes, protectores solares, primers, bases de maquillaje, aceites para el cabello que tocan la frente.

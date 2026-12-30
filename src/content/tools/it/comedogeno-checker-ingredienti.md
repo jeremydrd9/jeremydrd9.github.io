@@ -72,6 +72,8 @@ Preferiamo dirtelo piuttosto che farti buttare un buon prodotto.
 
 Usa quindi il risultato come lo userebbe un dermatologo: come una lista di sospettati. Se hai sfoghi e un prodotto senza risciacquo ha due ingredienti con punteggio 4 o 5 in cima alla lista, sospenderlo per qualche settimana è un test a basso costo. Se la tua pelle sta bene con un prodotto, un avviso non è un motivo per smettere di usarlo.
 
+Ti chiedi quanto valga la scritta sulla confezione? Leggi [che cosa significa davvero non comedogeno](/it/guides/non-comedogeno-significato/).
+
 ## Quali prodotti contano di più
 
 - **I prodotti senza risciacquo** contano di più: creme idratanti, protezioni solari, primer, fondotinta, oli per capelli che toccano la fronte.

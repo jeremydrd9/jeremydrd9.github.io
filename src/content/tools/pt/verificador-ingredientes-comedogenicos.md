@@ -72,6 +72,8 @@ Preferimos contar isto a deixar você jogar fora um produto bom.
 
 Use o resultado como um dermatologista usaria: como uma lista de suspeitos. Se você está com espinhas e um produto sem enxágue tem dois ingredientes com nota 4 ou 5 perto do início da lista, parar de usá-lo por algumas semanas é um teste barato. Se a sua pele vai bem com um produto, um alerta não é motivo para parar de usá-lo.
 
+Quer saber quanto vale o que está escrito na embalagem? Leia [o que não comedogênico significa de verdade](/pt/guides/nao-comedogenico-o-que-significa/).
+
 ## Quais produtos mais importam
 
 - **Produtos sem enxágue** importam mais: hidratantes, protetores solares, primers, bases e óleos de cabelo que encostam na testa.

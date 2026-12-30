@@ -72,6 +72,8 @@ We would rather tell you this than let you throw away a good product.
 
 So use the result the way a dermatologist would: as a shortlist of suspects. If you break out and a leave-on product has two ingredients rated 4 or 5 near the top of its list, stopping it for a few weeks is a cheap test. If your skin is fine with a product, a flag is not a reason to stop using it.
 
+Wondering what the word on the pack is worth? Read [what non-comedogenic really means](/guides/non-comedogenic-meaning/).
+
 ## Which products matter most
 
 - **Leave-on products** matter most: moisturisers, sunscreens, primers, foundations, hair oils that touch your forehead.

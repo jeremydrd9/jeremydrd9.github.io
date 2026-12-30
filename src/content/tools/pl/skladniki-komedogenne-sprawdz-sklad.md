@@ -72,6 +72,8 @@ Wolimy ci to powiedzieć, niż pozwolić ci wyrzucić dobry kosmetyk.
 
 Używaj więc wyniku tak, jak zrobiłby to dermatolog: jako krótkiej listy podejrzanych. Jeśli masz wypryski, a kosmetyk bez spłukiwania ma dwa składniki z oceną 4 lub 5 blisko początku listy, odstawienie go na kilka tygodni to tani test. Jeśli twoja skóra dobrze znosi produkt, oznaczenie nie jest powodem, żeby go rzucać.
 
+Zastanawiasz się, ile jest warty napis na opakowaniu? Przeczytaj, [co naprawdę znaczy niekomedogenny](/pl/guides/niekomedogenny-co-to-znaczy/).
+
 ## Które produkty mają największe znaczenie
 
 - **Produkty bez spłukiwania** mają największe znaczenie: kremy nawilżające, kremy z filtrem, bazy, podkłady, olejki do włosów, które dotykają czoła.
