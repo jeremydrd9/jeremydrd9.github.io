@@ -118,7 +118,7 @@
       "topic": "Non-comedogenic sunscreen, makeup, moisturizer: what the label means and how to check",
       "queries": "non comedogenic spf; non comedogenic makeup; non comedogenic moisturizers for acne; fond de teint non comédogène; nicht komedogene gesichtscreme; non comedogenic meaning; comedogenic meaning; what ingredients clog pores; pore clogging ingredients list",
       "cluster": "tool",
-      "status": "todo",
+      "status": "done",
       "semrush": {
         "us": [
           8100,
@@ -126,7 +126,18 @@
         ]
       },
       "langs_with_demand": "us 8100+4400+2900, fr 2200, de 1600, it 720, br 720",
-      "note": "Monté en tête le 17 déc 2026 (revue hebdo) : l'outil comédogène reçoit des impressions dans 6 langues (EN 412 à la position 29,7 ; ES 204 et 8 clics à la position 10 ; IT, PT, FI, DE) et « pore clogging ingredients checker » donne 2 clics. Guide relié à l'outil. Relié à l outil comédogène. Pas de classement « meilleur produit ». Le 20 déc 2026 : le sujet non-comedogenic-meaning y est fusionné (même requête), commencer par la définition. 27 déc 2026 (revue hebdo) : reste en tête. Le vérificateur comédogène passe de 741 à 3 085 impressions sur 28 jours, et « pore clogging checker » fait 422 impressions (position 11,2). Suggestions Google nettes sur « what ingredients clog pores in skincare / sunscreen / makeup » : à traiter ici, pas dans une page à part."
+      "note": "Monté en tête le 17 déc 2026 (revue hebdo) : l'outil comédogène reçoit des impressions dans 6 langues (EN 412 à la position 29,7 ; ES 204 et 8 clics à la position 10 ; IT, PT, FI, DE) et « pore clogging ingredients checker » donne 2 clics. Guide relié à l'outil. Relié à l outil comédogène. Pas de classement « meilleur produit ». Le 20 déc 2026 : le sujet non-comedogenic-meaning y est fusionné (même requête), commencer par la définition. 27 déc 2026 (revue hebdo) : reste en tête. Le vérificateur comédogène passe de 741 à 3 085 impressions sur 28 jours, et « pore clogging checker » fait 422 impressions (position 11,2). Suggestions Google nettes sur « what ingredients clog pores in skincare / sunscreen / makeup » : à traiter ici, pas dans une page à part.",
+      "done": "2026-12-30",
+      "urls": [
+        "/guides/non-comedogenic-meaning/",
+        "/fr/guides/non-comedogene-definition/",
+        "/de/guides/nicht-komedogen-bedeutung/",
+        "/es/guides/no-comedogenico-significado/",
+        "/it/guides/non-comedogeno-significato/",
+        "/pt/guides/nao-comedogenico-o-que-significa/",
+        "/pl/guides/niekomedogenny-co-to-znaczy/",
+        "/nl/guides/niet-comedogeen-betekenis/"
+      ]
     },
     {
       "key": "fungal-acne-treatment",
