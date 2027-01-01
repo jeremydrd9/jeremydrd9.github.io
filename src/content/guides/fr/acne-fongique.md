@@ -152,7 +152,7 @@ Le traitement, ce sont les antifongiques, sur la peau ou par la bouche, choisis 
 - **Par la bouche :** fluconazole ou itraconazole. Dans la synthèse de 15 études, les antifongiques par la bouche ont marché dans 92 % des cas, les traitements sur la peau dans 81,6 %. Les recommandations danoises jugent les comprimés probablement plus efficaces, et une association peut-être meilleure.
 - **Les deux maladies à la fois :** traitement antifongique plus traitement de l'acné, comme dans les études ci-dessus.
 
-L'acné fongique a tendance à revenir. DermNet et une synthèse de 2025 décrivent toutes deux des rechutes fréquentes. DermNet propose une application antifongique chaque semaine en entretien pour les personnes qui rechutent souvent. La chaleur, la transpiration et les crèmes ou protections solaires riches sont des déclencheurs à réduire.
+L'acné fongique a tendance à revenir. DermNet et une synthèse de 2025 décrivent toutes deux des rechutes fréquentes. DermNet propose une application antifongique chaque semaine en entretien pour les personnes qui rechutent souvent. La chaleur, la transpiration et les crèmes ou protections solaires riches sont des déclencheurs à réduire. Notre guide sur le [traitement de l'acné fongique](/fr/guides/acne-fongique-traitement/) détaille la durée de chaque option et comment espacer les rechutes.
 
 > **Une rechute se repère mieux tôt.** AcneTrack garde tes scans du visage pour comparer avant et après un traitement, et son journal de peau enregistre chaque jour comment va ta peau. Une nouvelle poussée de boutons identiques saute vite aux yeux.
 

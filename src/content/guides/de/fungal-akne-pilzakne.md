@@ -152,7 +152,7 @@ Die Behandlung sind Antimykotika, auf der Haut oder zum Einnehmen, von einer Är
 - **Zum Einnehmen:** Fluconazol oder Itraconazol. In der Übersicht über 15 Studien wirkten Antimykotika zum Einnehmen in 92 % der Fälle, Behandlungen auf der Haut in 81,6 %. Die dänischen Leitlinien halten Tabletten für wahrscheinlich wirksamer und eine Kombination für möglicherweise besser.
 - **Beide Krankheiten gleichzeitig:** antimykotische Behandlung plus Aknebehandlung, wie in den Studien oben.
 
-Fungal Akne kommt gern wieder. DermNet und eine Übersicht von 2025 beschreiben häufige Rückfälle. DermNet schlägt für Menschen mit häufigen Rückfällen eine wöchentliche antimykotische Anwendung zur Erhaltung vor. Hitze, Schweiß und reichhaltige Cremes oder Sonnenschutz sind Auslöser, die du reduzieren kannst.
+Fungal Akne kommt gern wieder. DermNet und eine Übersicht von 2025 beschreiben häufige Rückfälle. DermNet schlägt für Menschen mit häufigen Rückfällen eine wöchentliche antimykotische Anwendung zur Erhaltung vor. Hitze, Schweiß und reichhaltige Cremes oder Sonnenschutz sind Auslöser, die du reduzieren kannst. Unser Ratgeber zur [Behandlung von Fungal Akne](/de/guides/fungal-akne-behandlung/) zeigt, wie lange jede Option dauert und wie Rückfälle seltener werden.
 
 > **Rückfälle erkennst du besser früh.** AcneTrack speichert deine Gesichtsscans, damit du vor und nach einer Behandlung vergleichen kannst, und das tägliche Hauttagebuch hält fest, wie es deiner Haut jeden Tag geht. Eine neue Gruppe identischer Pickel fällt so schnell auf.
 

@@ -152,7 +152,7 @@ The treatment is antifungal medicine, on the skin or by mouth, chosen by a docto
 - **By mouth:** fluconazole or itraconazole. In the review of 15 studies, oral antifungals worked in 92% of cases, treatments on the skin in 81.6%. Danish guidelines judge tablets probably more effective, and a combination possibly better.
 - **Both conditions at once:** antifungal treatment plus acne treatment, as in the studies above.
 
-Fungal acne tends to come back. DermNet and a 2025 review both describe frequent relapses. DermNet suggests a weekly antifungal application as maintenance for people who relapse often. Heat, sweat and heavy creams or sunscreens are triggers worth reducing.
+Fungal acne tends to come back. DermNet and a 2025 review both describe frequent relapses. DermNet suggests a weekly antifungal application as maintenance for people who relapse often. Heat, sweat and heavy creams or sunscreens are triggers worth reducing. Our guide to [fungal acne treatment](/guides/fungal-acne-treatment/) covers how long each option takes and how to space out relapses.
 
 > **Relapses are easier to catch early.** AcneTrack keeps your face scans so you can compare before and after a treatment, and its daily skin diary records how your skin is doing each day. A new crop of identical bumps stands out quickly.
 
