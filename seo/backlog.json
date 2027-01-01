@@ -144,7 +144,7 @@
       "topic": "How to get rid of fungal acne: which treatments have evidence, how long it takes, and why it comes back",
       "queries": "fungal acne treatment; how to get rid of fungal acne; fungal acne routine; fungal acne treatment at home; fungal acne on forehead; acné fongique traitement; fungal akne behandlung",
       "cluster": "condition",
-      "status": "todo",
+      "status": "done",
       "semrush": {
         "us": [
           6600,
@@ -166,7 +166,15 @@
           "acne fúngica tratamento"
         ]
       },
-      "note": "Ajouté le 27 déc 2026 (revue hebdo) : « fungal acne checker » est la première recherche hors marque (3 373 impressions, 48 clics, position 7,3). Le guide fungal-acne-vs-acne a déjà une section courte sur le traitement : y mettre un lien vers cette page, ne pas répéter. Volumes de l'étude du 10 déc 2026. fr et de : volume mesuré sous 300, mais suggestions nettes en français (10), plus faibles en allemand (3), à vérifier avant d'écrire. Antifongiques par voie orale : sur ordonnance, renvoi vers un médecin."
+      "note": "Ajouté le 27 déc 2026 (revue hebdo) : « fungal acne checker » est la première recherche hors marque (3 373 impressions, 48 clics, position 7,3). Le guide fungal-acne-vs-acne a déjà une section courte sur le traitement : y mettre un lien vers cette page, ne pas répéter. Volumes de l'étude du 10 déc 2026. fr et de : volume mesuré sous 300, mais suggestions nettes en français (10), plus faibles en allemand (3), à vérifier avant d'écrire. Antifongiques par voie orale : sur ordonnance, renvoi vers un médecin.",
+      "done": "2027-01-02",
+      "urls": [
+        "/guides/fungal-acne-treatment/",
+        "/fr/guides/acne-fongique-traitement/",
+        "/de/guides/fungal-akne-behandlung/",
+        "/es/guides/acne-fungico-tratamiento/",
+        "/pt/guides/acne-fungica-tratamento/"
+      ]
     },
     {
       "key": "tretinoin-timeline",
